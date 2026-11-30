@@ -1,0 +1,1502 @@
+{
+  "run_id": "2026-11-30T15:46-03:00",
+  "started_at": "2026-11-30T15:46:28-03:00",
+  "currency": "USD",
+  "period": {
+    "current": {
+      "start": "2026-11-01",
+      "end": "2026-11-30"
+    },
+    "previous": {
+      "start": "2026-10-02",
+      "end": "2026-10-31"
+    }
+  },
+  "sources": {
+    "escalafy": {
+      "status": "ok",
+      "detail": "Dashboard 1–30/11 vs 2–31/10, reporte por anuncio y por campaña con días, catálogo (1 campaña, 1 conjunto y 17 anuncios activos), cuentas (token OK) y activos. Última sincronización de Meta 30/11 18:40 UTC; cifras provisionales desde el 28/11."
+    },
+    "shopify": {
+      "status": "ok",
+      "detail": "Embudo 1–30/11, pedidos (0), productos (Hidrolavadora XS-003 nueva y activa), envíos, políticas, #D1 (OPEN) y tema principal ('Flubberhome — 01 Cubeta · revisión privada', 26/11) leídos."
+    },
+    "competencia_web": {
+      "status": "partial",
+      "detail": "Gadnic, Lena Vegetal y AUREVIA revisados el 30/11. El registro sigue siendo de masajeadores capilares; no hay competidores de hidrolavadoras todavía."
+    },
+    "meta_ad_library": {
+      "status": "blocked",
+      "detail": "facebook.com no resuelve desde la nube (política de red)."
+    },
+    "meta_ads_manager_pixel_facturacion": {
+      "status": "partial",
+      "detail": "Activos vía Escalafy (token OK, 2 píxeles 'FLUBBERHOMME PIXEL', 0 páginas, IG 17841447093080625 en 200 creatividades). Estado de revisión de anuncios, facturación y eventos del píxel sin acceso."
+    }
+  },
+  "unavailable_metrics": [
+    "frecuencia por anuncio",
+    "CTR de enlace nativo de Meta",
+    "retención de video 25/50/75/95%",
+    "ventana de atribución",
+    "estado de revisión de anuncios",
+    "estado de facturación",
+    "historial de cambios de configuración",
+    "desglose por ubicación, dispositivo, edad"
+  ],
+  "data_quality": [
+    "Los presupuestos que informa Escalafy (10.000 y 15.400 ARS diarios) no se pudieron confirmar en Ads Manager; la unidad (pesos o centavos) queda sin verificar.",
+    "El período previo tiene 1.289 clics en enlace y 0 visitas a la página: esa métrica no se registró entonces, no significa que no hubo visitas (Shopify contó 1.633 sesiones).",
+    "Shopify reporta la zona horaria como EDT y Escalafy usa la de la organización; las cifras diarias pueden correrse un día.",
+    "Moneda: tienda en USD; cuenta publicitaria en ARS; métricas convertidas por Escalafy a USD con su tasa diaria.",
+    "Gasto de Meta = meta_ad_spend. El ad_spend combinado ya no está inflado: el costo manual duplicado se corrigió el 17/10 (1–17/09: ARS 158.144,39).",
+    "Pedido de prueba #D1 (USD 0) todavía abierto: no cuenta como venta.",
+    "26/10 (entre 15:46 y 23:46): +39 sesiones, +2 con carrito y +2 al checkout sin gasto en Meta y sin pedidos; coincide con los cambios en la tienda (probablemente pruebas del dueño). No confirmado.",
+    "26–27/10: 657 sesiones en el período, 10 con carrito y 8 al checkout, sin gasto en Meta y sin pedidos; probablemente pruebas del dueño mientras editaba la tienda. No confirmado.",
+    "09/11: Escalafy informa la última sincronización de Meta el 16/10 02:30 UTC; el gasto en 0 y los 0 objetos activos desde entonces no están confirmados con datos frescos de Meta.",
+    "10/11 15:46: Escalafy volvió a sincronizar Meta (last_synced_at 2026-11-10T15:46Z, provisional_from 08/11). Gasto en 0 desde el 15/10 y 0 objetos activos confirmados con datos frescos.",
+    "13/11: la ventana de 30 días (15/10–13/11) ya no tiene gasto en Meta. El hallazgo 'EE. UU. con el peor costo por visita' se cierra por falta de datos en la ventana; la recomendación de no reactivar US sin una venta en LatAm sigue en el plan.",
+    "30/11: ejecución de recuperación. Las 40 ejecuciones programadas entre el 17/11 15:46 y el 30/11 07:46 no se procesaron a tiempo (la sesión estuvo inactiva); no hay snapshots de esos 13 días.",
+    "30/11: el período previo (2–31/10) no trae agregados al carrito ni checkouts de Meta en el dashboard: quedan como no disponibles.",
+    "Escalafy marca como provisionales las cifras de Meta desde el 28/11."
+  ],
+  "store": {
+    "current": {
+      "sessions": 400,
+      "sessions_with_cart": 5,
+      "sessions_reached_checkout": 12,
+      "sessions_completed_checkout": 0,
+      "orders": 0,
+      "revenue": 0
+    },
+    "previous": {
+      "sessions": 475,
+      "sessions_with_cart": 12,
+      "sessions_reached_checkout": 9,
+      "sessions_completed_checkout": 0,
+      "orders": 0,
+      "revenue": 0
+    },
+    "risky_titles": []
+  },
+  "economics": {
+    "products": [
+      {
+        "name": "ScalpCare Pro 1 unidad",
+        "price": 41.93,
+        "unit_cost": 18.91,
+        "compare_at": null,
+        "free_shipping": false
+      },
+      {
+        "name": "ScalpCare Pro Pack Dúo",
+        "price": 71.88,
+        "unit_cost": 37.82,
+        "compare_at": null,
+        "free_shipping": true
+      },
+      {
+        "name": "ScalpCare Pro Pack Familiar",
+        "price": 89.85,
+        "unit_cost": 56.73,
+        "compare_at": null,
+        "free_shipping": true
+      },
+      {
+        "name": "Hidrolavadora inalámbrica XS-003 (Black)",
+        "price": 99.9,
+        "unit_cost": 57.54,
+        "compare_at": null,
+        "free_shipping": null
+      }
+    ]
+  },
+  "summary": [
+    "Campaña nueva ACTIVA en Meta: Hidrolavadora XS-003 en EE. UU. (30.000 ARS/día, 17 anuncios). Gastó USD 12,52, casi todo el 26/11; desde el 28/11 casi no entrega.",
+    "Tienda 1–30/11: 400 sesiones, 5 con carrito, 12 al checkout, 0 compras. Producto nuevo activo: Hidrolavadora XS-003 a USD 99,90 (costo USD 57,54). Tema principal nuevo: 'Flubberhome — 01 Cubeta'.",
+    "Ejecución de recuperación: las ejecuciones del 17/11 al 30/11 no corrieron a tiempo (13 días sin informe).",
+    "Competencia: Gadnic, Lena Vegetal (sin stock) y AUREVIA (sin cambios) revisados; el registro sigue siendo de masajeadores capilares."
+  ],
+  "funnel_notes": [
+    "1–30/11 (todo desde la campaña XS-003 en EE. UU.): 6.618 impresiones → 125 clics en enlace (1,9%) → 107 visitas (86%) → 1 agregado al carrito → 0 checkouts de Meta.",
+    "Shopify 1–30/11: 400 sesiones, 5 con carrito, 12 en checkout, 0 compras. Hay más checkouts que carritos: probablemente pruebas con compra directa o con el borrador #D1. No confirmado.",
+    "Con USD 12,52 gastados no hay datos suficientes para juzgar anuncios (umbral USD 15)."
+  ],
+  "findings": [
+    {
+      "key": "xs003-campaign-launched",
+      "category": "anomalia",
+      "priority": "P1",
+      "title": "Campaña nueva activa en Meta: Hidrolavadora XS-003 en Estados Unidos",
+      "evidence": "Campaña 52627997999664 'Flubberhomme | XS-003 | Estados Unidos | Ventas web' (ACTIVE, 30.000 ARS diarios, 1 conjunto, 17 anuncios Auto/Boquilla/Patio en EN y ES, imagen y video). Gasto 1–30/11: USD 12,52 (25/11 USD 0,00; 26/11 USD 11,75; 27/11 USD 0,77; 30/11 USD 0,00). 6.618 impresiones, 125 clics en enlace, 107 visitas, 1 agregado al carrito, 0 compras.",
+      "diagnosis": "HECHO: se terminó la pausa intencional y el producto anunciado ya no es ScalpCare sino la hidrolavadora (USD 99,90, costo USD 57,54). El monitor no la creó. INFERENCIA: la lanzó el dueño (u otra sesión con su aprobación). Cambia el foco del negocio: el registro de competidores y el plan siguen pensados para ScalpCare.",
+      "confidence": "alta (hecho) / baja (quién la creó)",
+      "impact": "Gasto real nuevo; el límite aprobado en la configuración era USD 0 (pausa) o USD 6/día en fase 1. El presupuesto cargado (30.000 ARS/día) supera ese límite.",
+      "action": "El dueño confirma que la campaña es suya e intencional, y el límite de gasto nuevo. El monitor no la pausa ni la modifica.",
+      "needs_approval": true
+    },
+    {
+      "key": "xs003-delivery-stalled",
+      "category": "anomalia",
+      "priority": "P1",
+      "title": "La campaña XS-003 está activa pero casi no gasta desde el 28/11",
+      "evidence": "Con 30.000 ARS diarios de presupuesto: 26/11 USD 11,75 y 6.333 impresiones; 27/11 USD 0,77; 28 y 29/11 USD 0; 30/11 USD 0,00 (3 impresiones). Escalafy sincronizó Meta el 30/11 18:40 UTC; cifras provisionales desde el 28/11.",
+      "diagnosis": "HIPÓTESIS (sin poder verificar desde la nube): anuncios rechazados o en revisión, un problema de facturación o de pago, una programación con fecha de fin o un límite de gasto de la cuenta. También puede ser un retraso de datos de Meta.",
+      "confidence": "media",
+      "impact": "Si es un rechazo o un problema de pago, la campaña no aprende y la cuenta puede acumular rechazos.",
+      "action": "El dueño revisa en Ads Manager el estado de entrega de los 17 anuncios y la sección de Facturación.",
+      "needs_approval": false
+    },
+    {
+      "key": "xs003-landing-before-product",
+      "category": "anomalia",
+      "priority": "P2",
+      "title": "El gasto fuerte del 26/11 fue antes de que existiera la ficha activa del producto",
+      "evidence": "USD 11,75 y 102 visitas el 26/11. La ficha activa 'Hidrolavadora inalámbrica XS-003' se creó el 27/11 15:51 UTC; la anterior (24/11) sigue en DRAFT. El tema principal 'Flubberhome — 01 Cubeta · revisión privada' se guardó el 26/11 15:01 UTC.",
+      "diagnosis": "INFERENCIA: si los anuncios llevaban a la ficha del producto, el 26/11 los visitantes pudieron encontrar una página no disponible o un tema a medio publicar. No se pudo ver la URL de destino de los anuncios.",
+      "confidence": "baja",
+      "impact": "Explicaría 107 visitas con 1 solo agregado al carrito.",
+      "action": "El dueño confirma la URL de destino de los anuncios y abre la ficha desde un celular.",
+      "needs_approval": false
+    },
+    {
+      "key": "store-conversion-gap",
+      "category": "debilidad",
+      "priority": "P1",
+      "title": "Tráfico sin ventas: 0 pedidos en 365 días",
+      "evidence": "1–30/11: 400 sesiones, 5 con carrito, 12 en checkout, 0 completadas. 2–31/10: 475, 12, 9, 0. Shopify: 0 pedidos históricos.",
+      "diagnosis": "La fuga está en la tienda y la oferta, no en el anuncio. Sin una compra de prueba no se puede descartar una falla técnica del checkout o del pago.",
+      "confidence": "alta (hecho) / media (causa)",
+      "impact": "Todo gasto en anuncios es improductivo hasta resolverlo.",
+      "action": "EXP-001 (compra de prueba) antes de cualquier gasto nuevo; después EXP-002 y EXP-003.",
+      "needs_approval": true
+    },
+    {
+      "key": "competitors-claims-gap",
+      "category": "oportunidad",
+      "priority": "P3",
+      "title": "Casi todos los competidores prometen crecimiento o anticaída: hay lugar para una marca honesta",
+      "evidence": "Ver sección F: Lena Vegetal ('control caída'), Beltronic ('anticaída y densidad'), AUREVIA ('frenar la caída'), Hairrova ('clinically proven… 56 days'), Anyra ('93% saw thicker hair growth').",
+      "diagnosis": "Esas promesas atraen clics pero son riesgo de rechazo en Meta y de desconfianza. Flubberhome no puede ni debe usarlas.",
+      "confidence": "media",
+      "impact": "Diferenciación posible en confianza y uso real.",
+      "action": "Probar ángulo 'aplicá tu tónico sin ensuciarte las manos' (EXP-004).",
+      "needs_approval": true
+    },
+    {
+      "key": "mp-currency-risk",
+      "category": "anomalia",
+      "priority": "P1",
+      "title": "Posible cobro en pesos del monto en dólares con Mercado Pago",
+      "evidence": "Tienda solo en USD; la ficha ofrece Mercado Pago. Varios hilos de la comunidad de Shopify reportan que MP cobra el mismo número en moneda local (USD 41,93 → ARS 41,93). Sin documentación oficial. 27/10 19:37: se quitó de la ficha la pregunta frecuente sobre la conversión de moneda.",
+      "diagnosis": "PROBABLE causa de 6 checkouts y 0 compras, o de ventas a pérdida. No verificado.",
+      "confidence": "baja",
+      "impact": "Bloquea o arruina las ventas en Argentina.",
+      "action": "Compra real con Mercado Pago (reembolsable). Si cobra en ARS, desactivarlo.",
+      "needs_approval": true
+    },
+    {
+      "key": "refund-policy-legal",
+      "category": "debilidad",
+      "priority": "P1",
+      "title": "La política de devoluciones no cumple la Ley 24.240",
+      "evidence": "Excluye productos abiertos o usados, cobra el envío de vuelta y limita fallas a 72 h. La ley da 10 días de arrepentimiento sin costo (art. 34, CCyC 1115) y 6 meses de garantía (art. 11). Falta el Botón de Arrepentimiento (Disp. 954/2025). 27/10 19:37: la ficha ya no menciona garantía, fallas ni devoluciones; la política publicada sigue siendo la del 31/08.",
+      "diagnosis": "Riesgo legal y de confianza; los competidores ofrecen 6–12 meses.",
+      "confidence": "alta",
+      "impact": "Multas, reclamos y menor conversión.",
+      "action": "Publicar la política elegida por la arena (necesita razón social, CUIT y domicilio).",
+      "needs_approval": true
+    },
+    {
+      "key": "pdp-rewrite-oct27",
+      "category": "fortaleza",
+      "priority": "P3",
+      "title": "Ficha de ScalpCare reescrita: beneficio claro, envío y soporte visibles, sin claims médicos",
+      "evidence": "27/10 05:08 y 19:37: dos reescrituras. La última pasa a español neutro (tú, 'pieza', 'cabello'), agrega 'Inalámbrico, carga USB-C', mantiene beneficio, modo de uso con cabello seco o apenas húmedo, precio por unidad y 'no es un dispositivo médico'. Sin 'Más elegido' ni tachados.",
+      "diagnosis": "Cubre varias objeciones del embudo (envío, moneda, confianza). Falta la garantía legal y el arrepentimiento.",
+      "confidence": "alta",
+      "impact": "Puede mejorar carrito → compra cuando vuelva el tráfico.",
+      "action": "Completar con la política legal cuando esté publicada.",
+      "needs_approval": false
+    },
+    {
+      "key": "pdp-trust-removed",
+      "category": "debilidad",
+      "priority": "P2",
+      "title": "La ficha nueva quitó envío, soporte y preguntas frecuentes",
+      "evidence": "La versión de las 19:37 ya no tiene: envío USD 10 / gratis desde USD 70 con plazos, contacto por WhatsApp y email, qué pasa si llega fallado o no llega, ni la aclaración de que el precio está en USD. La versión de las 05:08 sí lo tenía.",
+      "diagnosis": "Puede que esos bloques se hayan pasado al tema (no se ve desde el panel) o que se borraran. Si se borraron, vuelven las objeciones de envío, moneda y confianza que frenan el checkout.",
+      "confidence": "media",
+      "impact": "Menor conversión de carrito a compra cuando vuelva el tráfico.",
+      "action": "El dueño confirma si esos datos se ven en la página publicada; si no, volver a agregarlos.",
+      "needs_approval": true
+    },
+    {
+      "key": "duplicate-pixels",
+      "category": "anomalia",
+      "priority": "P2",
+      "title": "La cuenta publicitaria tiene 2 píxeles con el mismo nombre",
+      "evidence": "Escalafy (lectura en vivo de Meta, 28/10): \"FLUBBERHOMME PIXEL\" id 1619735073111741 y \"FLUBBERHOMME PIXEL\" id 1992478898822629.",
+      "diagnosis": "Si la tienda manda eventos a uno y las campañas optimizan con el otro, Meta no ve las compras ni los carritos. Podría explicar parte del desfase de carritos entre Meta y Shopify. No verificado: no se puede ver desde acá qué píxel está instalado en Shopify ni cuál usan los conjuntos.",
+      "confidence": "media",
+      "impact": "Optimización y medición rotas cuando vuelvan las campañas.",
+      "action": "En Events Manager: ver cuál de los dos recibe eventos de flubberhomme.com y usar solo ese en los conjuntos. No borrar nada sin revisar.",
+      "needs_approval": true
+    },
+    {
+      "key": "no-page-in-escalafy",
+      "category": "debilidad",
+      "priority": "P3",
+      "title": "Escalafy no ve ninguna página de Facebook",
+      "evidence": "list_ad_assets: pages vacío con status ok; Instagram 17841447093080625 vinculado a la página 1271494552714994 aparece en 196 creatividades.",
+      "diagnosis": "Al conectar Meta en Escalafy no se marcó la página. Solo importa si en el futuro se crean anuncios desde Escalafy.",
+      "confidence": "alta",
+      "impact": "Bajo hoy.",
+      "action": "Si se quiere usar Escalafy para crear anuncios: reconectar Meta y tildar la página.",
+      "needs_approval": true
+    },
+    {
+      "key": "new-product-cuadernos-live",
+      "category": "anomalia",
+      "priority": "P2",
+      "title": "Producto nuevo publicado con etiqueta de borrador: Cuadernos Mágicos de Caligrafía (México)",
+      "evidence": "Creado el 31/10 02:28 UTC, estado ACTIVE, etiquetas 'borrador-claude' y 'mexico-lanzamiento'. Publicado en Tienda online, catálogo de Meta y Microsoft Copilot. USD 34,90 (1 kit) / USD 55,90 (2 kits), sin precio tachado. Perfil de envío propio 'Kit Tinta Mágica – México envío gratis' (solo México, 10–20 días). Inventario sin seguimiento (se puede comprar). La ficha aclara que el abecedario viene en inglés y que el precio está en USD. 01/11 03:04 UTC: el producto se volvió a guardar (precios y etiquetas iguales; sigue ACTIVE con 'borrador-claude').",
+      "diagnosis": "La etiqueta dice borrador pero el producto ya está a la venta y en el catálogo de Meta. Puede ser intencional (lanzamiento en México) o haber quedado publicado antes de revisarlo. Es el primer producto fuera de ScalpCare; la política de devoluciones y los datos legales pendientes también le aplican.",
+      "confidence": "alta",
+      "impact": "Si no era intencional, se vende algo sin revisar; si lo es, suma un segundo producto con la misma política de devoluciones que hay que corregir.",
+      "action": "El dueño confirma si el lanzamiento en México es intencional. El monitor no lo despublica ni lo modifica.",
+      "needs_approval": true
+    }
+  ],
+  "competitors": [
+    {
+      "id": "gadnic-ar",
+      "name": "Gadnic (vía Bidcom)",
+      "domain": "bidcom.com.ar",
+      "category": "Masajeador capilar eléctrico con depósito e infrarrojo",
+      "market": "AR",
+      "verified_at": "2026-11-30",
+      "price": "No visible en la página consultada; ya no figura 'preventa'. Envío en el día en AMBA, envío gratis a todo el país, 10 disponibles.",
+      "value_prop": "Marca local conocida; 3 modos + luz infrarroja, temporizador 10 min, depósito <6 ml, USB-C, 1400 mAh.",
+      "claims": "Rutina doméstica; sin promesas de crecimiento en el texto leído. Garantía de fábrica 12 meses.",
+      "formats": "No obtenido (sin acceso a la Biblioteca de anuncios).",
+      "facts": [
+        "Ofrece 12 meses de garantía y envío gratis.",
+        "Ficha técnica completa y medible (batería, potencia, tiempos).",
+        "22/10: desapareció el aviso de preventa; agrega 'envío en el día en AMBA'.",
+        "30/10: la página muestra '12 meses de garantía de fábrica', '1 vendidos', temporizador de 10 min, batería 1400 mAh (~3 h) y depósito de menos de 6 ml; precio sigue sin aparecer en el extracto.",
+        "02/11: pasó de '1 vendidos' a '2 vendidos'; sigue con 12 meses de garantía, envío gratis y 10 disponibles; precio no visible en el extracto.",
+        "05/11: pasó de '2 vendidos' (02/11) a '10 vendidos' con calificación 4.5; ahora dice 'Envío a todo el país' (ya no 'gratis') y la línea de 12 meses de garantía no apareció en el extracto. Precio sigue sin verse.",
+        "08/11: pasó de '10 vendidos' (05/11) a '21 vendidos', calificación 4.5, 10 disponibles; precio sigue sin verse en el extracto.",
+        "11/11: pasó de '21 vendidos' (08/11) a '23 vendidos'; 4.5, 10 disponibles, envío en el día en AMBA; precio sin verse en el extracto.",
+        "14/11: sigue en '23 vendidos', 4.5, 10 disponibles; vuelve a verse 'Garantía: 12 meses'. Precio sin verse en el extracto.",
+        "30/11: ficha en Bidcom accesible; 23 vendidos, 4,5 estrellas, 10 disponibles, envío en el día en AMBA. Precio no visible en el extracto."
+      ],
+      "inferences": [
+        "Compite en confianza de marca local y garantía, no en precio.",
+        "Una marca local ofrece 12 meses de garantía y envío gratis a todo el país; ScalpCare hoy no muestra garantía en la ficha."
+      ],
+      "hypotheses": [
+        "La garantía larga es un argumento que Flubberhome no puede igualar hoy."
+      ],
+      "unknowns": [
+        "Anuncios activos, presupuesto, ventas."
+      ],
+      "sources": [
+        "https://home-test.bidcom.com.ar/masajeador-capilar/masajeador-capilar-electrico-gadnic-con-luz-infrarroja-3-modos-deposito-para-liquidos-1400-mah-5w-tipo-c"
+      ]
+    },
+    {
+      "id": "lena-vegetal-ar",
+      "name": "Lena Vegetal",
+      "domain": "lenacosmetica.com.ar",
+      "category": "Kit masajeador + tónico capilar",
+      "market": "AR",
+      "verified_at": "2026-11-30",
+      "price": "ARS 25.600 (tachado ARS 32.000, '20% OFF'); ARS 20.480 con transferencia (20% off); 3 cuotas sin interés. Envío gratis desde ARS 60.000.",
+      "value_prop": "Kit masajeador + tónico de romero y salvia (60 ml).",
+      "claims": "'Control caída', 'frena la caída', 'estimula el crecimiento', 'activar el chi'.",
+      "formats": "No obtenido.",
+      "facts": [
+        "Vende el aparato junto con un tónico propio.",
+        "Descuento extra por transferencia (20%).",
+        "22/10: la página muestra a la vez 'Sin stock' y 'Solo quedan 3 en stock' con botón de compra; el estado real no se puede determinar.",
+        "La página dice '+70 vendidos' (dato del vendedor, no verificado).",
+        "30/10: sin cambio de precio (ARS 25.600, tachado ARS 32.000); suma urgencia por stock ('¡Solo quedan 3 en stock!', 'es el último') y cupón BIENVENIDA 10%.",
+        "02/11: sin cambios (ARS 25.600, tachado ARS 32.000; 'Solo quedan 3 en stock').",
+        "05/11: sin cambios (ARS 25.600, tachado ARS 32.000).",
+        "08/11: sin cambios de precio (ARS 25.600, tachado ARS 32.000); muestra '+70 vendidos'. La plantilla incluye el texto 'Sin stock', pero no se puede confirmar si aplica a este producto.",
+        "11/11: el extracto leído cortó antes del precio; no se pudo verificar (último dato: ARS 25.600 el 08/11).",
+        "14/11: precio igual (ARS 25.600, tachado ARS 32.000; ARS 20.480 por transferencia); '+70 vendidos' y ahora '¡Solo quedan 3 en stock!'; ofrece cupón 'BIENVENIDA' 10% off.",
+        "30/11: la ficha muestra el aviso de sin stock para agregar al carrito; envío gratis desde ARS 60.000. Precio no visible en el extracto."
+      ],
+      "inferences": [
+        "El bundle con líquido resuelve la pregunta '¿qué le pongo al depósito?'."
+      ],
+      "hypotheses": [
+        "Un kit con tónico podría subir el valor percibido; requiere proveedor y verificar claims."
+      ],
+      "unknowns": [
+        "Anuncios, ventas."
+      ],
+      "sources": [
+        "https://www.lenacosmetica.com.ar/productos/scalp-masajeador-capilar-tonico-capilar-control-caida/"
+      ]
+    },
+    {
+      "id": "aurevia-co",
+      "name": "AUREVIA (en Farmatodo)",
+      "domain": "farmatodo.com.co",
+      "category": "Aplicador de tónico vibratorio",
+      "market": "CO",
+      "verified_at": "2026-11-30",
+      "price": "COP 89.900, sin precio tachado visible; 8 unidades; despacho 4–5 días.",
+      "value_prop": "Venta dentro de una cadena de farmacias (confianza del canal).",
+      "claims": "'Rejuvenecedor de folículos', 'ideal para frenar la caída'.",
+      "formats": "No obtenido.",
+      "facts": [
+        "Producto similar vendido en farmacia en Colombia.",
+        "22/10: el precio subió de COP 37.425 (lista 49.900) a COP 89.900.",
+        "30/10: sin cambios (COP 89.900, 8 unidades, despacho 4–5 días, sin reseñas).",
+        "02/11: sin cambios (COP 89.900, 8 unidades, sin reseñas).",
+        "05/11: sin cambios (COP 89.900, 8 unidades, sin reseñas).",
+        "08/11: precio igual (COP 89.900); pasó de 8 a 7 unidades disponibles; sigue sin reseñas.",
+        "11/11: sin cambios (COP 89.900, 7 unidades, sin reseñas).",
+        "14/11: sin cambios (COP 89.900, 7 unidades, sin reseñas).",
+        "30/11: sin cambios de precio (COP 89.900, 7 unidades, despacho 4–5 días)."
+      ],
+      "inferences": [
+        "En CO el canal farmacia da confianza que una tienda nueva no tiene."
+      ],
+      "hypotheses": [],
+      "unknowns": [
+        "Anuncios, ventas."
+      ],
+      "sources": [
+        "https://www.farmatodo.com.co/producto/500031920-rejuvenecedor-de-foliculos-capilares-y-aplicador-de-tonico-aurevia-caja-x-1"
+      ]
+    }
+  ],
+  "competitive_patterns": [
+    "HECHO: 7 de las 9 fichas del registro muestran precio tachado o '% OFF' (Gadnic y los genéricos de Amazon no); en Argentina además hay 10–20% de descuento por transferencia.",
+    "HECHO: la mayoría promete anticaída o crecimiento; solo Gadnic y los genéricos de Amazon se quedan en masaje y aplicación.",
+    "HECHO: los que más destacan confianza la apoyan en garantía (12 meses, 1 año, 120 días) o en el canal (farmacia, marca local).",
+    "HECHO: tres vendedores venden el aparato junto con un tónico o serum.",
+    "INFERENCIA: el beneficio funcional más repetido y verificable es 'aplicar el producto en la raíz sin ensuciarse las manos'.",
+    "NO OBTENIBLE: qué anuncios corren, desde cuándo y con qué formato (Biblioteca de anuncios bloqueada).",
+    "30/11: el producto anunciado ahora es la Hidrolavadora XS-003. El registro de competidores todavía no tiene vendedores de hidrolavadoras; hace falta armarlo si este va a ser el producto principal."
+  ],
+  "experiments": [
+    {
+      "id": "EXP-001",
+      "titulo": "Compra de prueba de punta a punta",
+      "prioridad": "P1",
+      "estado": "en ejecución",
+      "problema": "0 compras con 6 checkouts en 30 días; no sabemos si el checkout o el pago funcionan.",
+      "evidencia": "Pedido de prueba #D1 (USD 0) creado el 17/10, link enviado al dueño; todavía abierto.",
+      "hipotesis": "Si el checkout o un medio de pago falla para compradores de AR/CO, ninguna mejora de anuncio va a vender.",
+      "variable": "Ninguna (diagnóstico).",
+      "constantes": "Tienda, precios y campañas pausadas.",
+      "metrica_principal": "Pedido creado en Shopify + evento Purchase recibido por Meta.",
+      "metricas_secundarias": "Medios de pago ofrecidos en AR y CO; costo de envío mostrado para 1 unidad; moneda del checkout.",
+      "presupuesto_max_usd": "0 en anuncios; el costo de una compra real reembolsable (USD 41,93) o un pedido con la pasarela en modo prueba.",
+      "duracion": "Una sesión, desde un celular con datos de Argentina y otro de Colombia si es posible.",
+      "exito": "Pedido completo y Purchase en Meta.",
+      "fracaso": "Error, medio de pago ausente o Purchase que no llega: corregir antes de gastar.",
+      "inconcluso": "No aplica.",
+      "riesgos": "Ninguno sobre la cuenta publicitaria. Lo hace el dueño: Claude no carga tarjetas."
+    },
+    {
+      "id": "EXP-002",
+      "titulo": "Reactivación controlada CO + MX con los videos ganadores",
+      "prioridad": "P2",
+      "estado": "propuesto",
+      "problema": "Cuando hubo gasto, 42% se fue a EE. UU. con USD 7,97 por visita.",
+      "evidencia": "AR USD 0,19 y CO USD 0,15 por visita; videos V10/V02 los mejores.",
+      "hipotesis": "Con el mismo presupuesto en AR+CO y solo video, conseguimos suficientes carritos e inicios de pago para saber si la tienda convierte.",
+      "variable": "Mercados (CO y MX; AR después de resolver Mercado Pago) y formato (V10 y V02)",
+      "constantes": "Objetivo Ventas/Compra, oferta, página de destino.",
+      "metrica_principal": "Inicios de pago (Shopify) por cada USD 10.",
+      "metricas_secundarias": "Costo por visita ≤ USD 0,40; visitas/clic ≥ 70%; carritos ≥ 1,5% de las sesiones.",
+      "presupuesto_max_usd": "USD 6/día, tope USD 180/mes (arena 17/10), sujeto a aprobación",
+      "duracion": "7 días seguidos sin pausar (las pausas reinician el aprendizaje).",
+      "exito": "≥ 3 compras con CPA ≤ USD 10",
+      "fracaso": "USD 50 con ≥ 3 checkouts y 0 compras (revisar pago) o USD 120 con < 3 compras (pausar todo)",
+      "inconcluso": "Menos de 400 visitas.",
+      "riesgos": "Gastar sin resolver EXP-001. Solo después de EXP-001."
+    },
+    {
+      "id": "EXP-003",
+      "titulo": "Política legal y garantía clara",
+      "prioridad": "P2",
+      "estado": "pendiente de aprobación",
+      "problema": "786 sesiones → 10 carritos (1,3%).",
+      "evidencia": "Competidores destacan garantía de 12 meses / 1 año / 120 días; Flubberhome ofrece cambios 30 días sin abrir.",
+      "hipotesis": "Una política que cumple la ley (10 días de arrepentimiento sin costo, 6 meses de garantía) y una línea clara en la ficha suben el paso visita → carrito.",
+      "variable": "Política de reembolso + línea de garantía en la ficha",
+      "constantes": "Precio, anuncios, tráfico.",
+      "metrica_principal": "Sesiones con carrito / sesiones.",
+      "metricas_secundarias": "Llegada al checkout; consultas por WhatsApp/Instagram.",
+      "presupuesto_max_usd": "0 extra (se mide con el tráfico de EXP-002).",
+      "duracion": "Comparación antes/después con ≥ 400 sesiones en cada tramo.",
+      "exito": "Carrito ≥ 2,5% de las sesiones.",
+      "fracaso": "Sin cambio con ≥ 400 sesiones.",
+      "inconcluso": "Menos sesiones.",
+      "riesgos": "Comparación antes/después, no A/B: estacionalidad. La política la decide el dueño."
+    },
+    {
+      "id": "EXP-004",
+      "titulo": "Ángulo creativo: 'tu tónico en la raíz, no en tus manos'",
+      "prioridad": "P3",
+      "estado": "propuesto",
+      "problema": "Necesitamos un mensaje diferenciado sin claims médicos.",
+      "evidencia": "Competidores prometen crecimiento; los genéricos de Amazon venden 'zero mess'. Nuestro producto tiene depósito real (bible/product).",
+      "hipotesis": "Mostrar el problema cotidiano (aplicar el tónico con los dedos, se ensucia el pelo y las manos) genera clics con más intención que 'masaje relajante'.",
+      "variable": "Gancho y guion (un video nuevo).",
+      "constantes": "Mercado, presupuesto y destino iguales a EXP-002; control = V10.",
+      "metrica_principal": "Costo por inicio de pago vs control.",
+      "metricas_secundarias": "Retención de video (ThruPlay / reproducción 3 s), CTR de enlace, costo por visita.",
+      "presupuesto_max_usd": "30, dentro de EXP-002 como segundo anuncio, sujeto a aprobación.",
+      "duracion": "Hasta 2.000 impresiones por anuncio.",
+      "exito": "≥ 20% menos costo por visita con igual o mejor tasa de carrito.",
+      "fracaso": "Peor que el control en costo por visita y carrito.",
+      "inconcluso": "Menos de 2.000 impresiones.",
+      "riesgos": "Usar el producto mal en el video (sin agua, sin espuma). Revisar con la skill creativa.",
+      "concepto": "Microdrama Edificio Flubber: Juli le explica a Rama, que se pone el tónico con los dedos frente al espejo, cómo cargar el depósito y aplicarlo con el pelo seco.",
+      "gancho": "Primer plano: dedos pegoteados de tónico y Rama diciendo '¿otra vez el pelo grasoso?'. Texto: '¿Te ponés el tónico con los dedos?'",
+      "guion": "0–2 s dedos y frustración · 2–6 s Juli aparece con el ScalpCare · 6–14 s carga el depósito, intensidad suave, círculos lentos con pelo seco · 14–20 s Rama mira sus manos limpias · 20–25 s producto + 'Conocé ScalpCare Pro™'.",
+      "texto_principal": "Tu tónico va a la raíz, no a tus dedos. ScalpCare Pro™ tiene un depósito atrás: lo cargás, elegís una de sus 3 intensidades y lo pasás suave sobre el pelo seco. Recargable por USB-C.",
+      "titular": "Aplicá tu tónico sin ensuciarte",
+      "cta": "Conocé ScalpCare Pro™",
+      "formato": "Video vertical 9:16, 20–25 s, subtítulos, etiqueta de contenido con IA."
+    }
+  ],
+  "plan": [
+    {
+      "action": "Completar el pedido de prueba #D1 y anotar envío y medios de pago",
+      "impact": "alto",
+      "confidence": "alta",
+      "urgency": "alta",
+      "cost": "0",
+      "difficulty": "baja",
+      "needs_approval": false
+    },
+    {
+      "action": "Compras reales reembolsables con Mercado Pago y PayPal; verificar Purchase en Events Manager",
+      "impact": "alto",
+      "confidence": "alta",
+      "urgency": "alta",
+      "cost": "≈ USD 42 c/u, reembolsable",
+      "difficulty": "baja",
+      "needs_approval": true
+    },
+    {
+      "action": "Quitar 'Envío Gratis Prioritario' y dejar USD 10 bajo USD 70 / gratis desde 70",
+      "impact": "alto (margen)",
+      "confidence": "media",
+      "urgency": "alta",
+      "cost": "0",
+      "difficulty": "baja",
+      "needs_approval": true
+    },
+    {
+      "action": "Publicar la política nueva + Botón de Arrepentimiento",
+      "impact": "medio",
+      "confidence": "alta",
+      "urgency": "alta",
+      "cost": "~6% de reserva por pedido (estimado)",
+      "difficulty": "media",
+      "needs_approval": true
+    },
+    {
+      "action": "Pedir a CJ la cotización real de envío por país y por 1/2/3 unidades",
+      "impact": "medio",
+      "confidence": "alta",
+      "urgency": "media",
+      "cost": "0",
+      "difficulty": "baja",
+      "needs_approval": false
+    },
+    {
+      "action": "Recién después: EXP-002 (CO+MX, USD 6/día)",
+      "impact": "alto",
+      "confidence": "media",
+      "urgency": "baja",
+      "cost": "hasta USD 180/mes",
+      "difficulty": "media",
+      "needs_approval": true
+    }
+  ],
+  "pending_decisions": [
+    "Confirmar que la campaña XS-003 es tuya e intencional, y qué límite de gasto diario querés (la configuración aprobaba USD 0 o USD 6/día).",
+    "Revisar en Ads Manager por qué la campaña casi no entrega desde el 28/11 (anuncios rechazados o facturación).",
+    "Definir el producto principal: ScalpCare, Cuadernos Mágicos o la Hidrolavadora XS-003.",
+    "Publicar la política de garantía y devoluciones de la arena: pasar razón social, CUIT, domicilio legal, dirección de devoluciones y horario.",
+    "Completar el pedido de prueba #D1 (link enviado el 17/10).",
+    "Compras reales con Mercado Pago y PayPal, y reembolsarlas.",
+    "Permitir facebook.com y graph.facebook.com en la red del entorno, o reconectar Adspirer."
+  ],
+  "execution": {
+    "completed": [
+      "Escalafy: dashboard, reporte por anuncio y campaña, catálogo, cuentas y activos",
+      "Shopify: embudo, pedidos (0), productos (XS-003 nuevo), envíos, políticas, #D1 (OPEN) y tema principal",
+      "Competencia: Gadnic, Lena Vegetal y AUREVIA"
+    ],
+    "partial": [
+      "Ejecución de recuperación: 40 ejecuciones programadas entre el 17/11 y el 30/11 no corrieron a tiempo"
+    ],
+    "failed": [
+      "Customer Journey de Escalafy: no habilitado para la organización",
+      "Biblioteca de anuncios de Meta: bloqueada por la red"
+    ],
+    "next_run": "2026-11-30 23:46 (America/Argentina/Buenos_Aires) — tarea trig_01W98gbW1v5HysUuvdqXiFXe"
+  },
+  "objects": [
+    {
+      "level": "campaign",
+      "id": "52627997999664",
+      "name": "Flubberhomme | XS-003 | Estados Unidos | Ventas web",
+      "status": "ACTIVE",
+      "state": "active",
+      "budget": 30000,
+      "budget_type": "daily",
+      "budget_currency": "ARS"
+    },
+    {
+      "level": "adset",
+      "id": "52627997999864",
+      "name": "Nuevo conjunto de anuncios de Ventas",
+      "status": "ACTIVE",
+      "state": "active"
+    },
+    {
+      "level": "ad",
+      "id": "52627998000064",
+      "name": "Auto · EN · Imagen",
+      "status": "ACTIVE",
+      "state": "active"
+    },
+    {
+      "level": "ad",
+      "id": "52628184240464",
+      "name": "Patio · ES · Imagen - Copia 1",
+      "status": "ACTIVE",
+      "state": "active"
+    },
+    {
+      "level": "ad",
+      "id": "52628166761064",
+      "name": "Boquilla · EN · Imagen",
+      "status": "ACTIVE",
+      "state": "active"
+    },
+    {
+      "level": "ad",
+      "id": "52628166761664",
+      "name": "Patio · ES · Imagen",
+      "status": "ACTIVE",
+      "state": "active"
+    },
+    {
+      "level": "ad",
+      "id": "52628184239664",
+      "name": "Boquilla · EN · Imagen - Copia 1",
+      "status": "ACTIVE",
+      "state": "active"
+    },
+    {
+      "level": "ad",
+      "id": "52628176547664",
+      "name": "Patio · EN · Video",
+      "status": "ACTIVE",
+      "state": "active"
+    },
+    {
+      "level": "ad",
+      "id": "52628166328464",
+      "name": "Auto · ES · Imagen",
+      "status": "ACTIVE",
+      "state": "active"
+    },
+    {
+      "level": "ad",
+      "id": "52628184240264",
+      "name": "Boquilla · ES · Imagen - Copia 1",
+      "status": "ACTIVE",
+      "state": "active"
+    },
+    {
+      "level": "ad",
+      "id": "52628176547864",
+      "name": "Patio · ES · Video",
+      "status": "ACTIVE",
+      "state": "active"
+    },
+    {
+      "level": "ad",
+      "id": "52628176547464",
+      "name": "Boquilla · ES · Video",
+      "status": "ACTIVE",
+      "state": "active"
+    },
+    {
+      "level": "ad",
+      "id": "52628184239864",
+      "name": "Patio · EN · Imagen - Copia 1",
+      "status": "ACTIVE",
+      "state": "active"
+    },
+    {
+      "level": "ad",
+      "id": "52628166761264",
+      "name": "Boquilla · ES · Imagen",
+      "status": "ACTIVE",
+      "state": "active"
+    },
+    {
+      "level": "ad",
+      "id": "52628176547064",
+      "name": "Auto · ES · Video",
+      "status": "ACTIVE",
+      "state": "active"
+    },
+    {
+      "level": "ad",
+      "id": "52628166761464",
+      "name": "Patio · EN · Imagen",
+      "status": "ACTIVE",
+      "state": "active"
+    },
+    {
+      "level": "ad",
+      "id": "52628166191864",
+      "name": "Auto · EN · Video",
+      "status": "ACTIVE",
+      "state": "active"
+    },
+    {
+      "level": "ad",
+      "id": "52628184240064",
+      "name": "Patio · EN · Imagen - Copia 2",
+      "status": "ACTIVE",
+      "state": "active"
+    },
+    {
+      "level": "ad",
+      "id": "52628176547264",
+      "name": "Boquilla · EN · Video",
+      "status": "ACTIVE",
+      "state": "active"
+    },
+    {
+      "level": "campaign",
+      "id": "52611520179664",
+      "name": "Ventas AR - Compra - Pixel tienda - Sep 2026",
+      "status": "PAUSED",
+      "state": "paused",
+      "budget": 10000,
+      "budget_type": "daily",
+      "budget_currency": "ARS"
+    },
+    {
+      "level": "campaign",
+      "id": "52611566792664",
+      "name": "Ventas CO - Compra - Pixel tienda - Sep 2026",
+      "status": "PAUSED",
+      "state": "paused",
+      "budget": 10000,
+      "budget_type": "daily",
+      "budget_currency": "ARS"
+    },
+    {
+      "level": "campaign",
+      "id": "52611561196664",
+      "name": "Ventas MX - Compra - Pixel tienda - Sep 2026",
+      "status": "PAUSED",
+      "state": "paused",
+      "budget": 10000,
+      "budget_type": "daily",
+      "budget_currency": "ARS"
+    },
+    {
+      "level": "campaign",
+      "id": "52611566930864",
+      "name": "Ventas US - Purchase - Pixel tienda - Sep 2026",
+      "status": "PAUSED",
+      "state": "paused",
+      "budget": 15400,
+      "budget_type": "daily",
+      "budget_currency": "ARS"
+    },
+    {
+      "level": "adset",
+      "id": "52611520179864",
+      "parent_id": "52611520179664",
+      "status": "CAMPAIGN_PAUSED",
+      "state": "paused"
+    },
+    {
+      "level": "adset",
+      "id": "52611561197264",
+      "parent_id": "52611561196664",
+      "status": "CAMPAIGN_PAUSED",
+      "state": "paused"
+    },
+    {
+      "level": "adset",
+      "id": "52611566793264",
+      "parent_id": "52611566792664",
+      "status": "CAMPAIGN_PAUSED",
+      "state": "paused"
+    },
+    {
+      "level": "adset",
+      "id": "52611566930664",
+      "parent_id": "52611566930864",
+      "status": "CAMPAIGN_PAUSED",
+      "state": "paused"
+    },
+    {
+      "level": "ad",
+      "id": "52611570448264",
+      "name": "US - VID Demo (V02)",
+      "status": "CAMPAIGN_PAUSED",
+      "state": "paused"
+    },
+    {
+      "level": "ad",
+      "id": "52611566930464",
+      "name": "US - IMG Hook",
+      "status": "CAMPAIGN_PAUSED",
+      "state": "paused"
+    },
+    {
+      "level": "ad",
+      "id": "52611569096864",
+      "name": "AR - VID Pack Dúo (V10)",
+      "status": "CAMPAIGN_PAUSED",
+      "state": "paused"
+    },
+    {
+      "level": "ad",
+      "id": "52611569551464",
+      "name": "MX - VID Pack Dúo (V10)",
+      "status": "CAMPAIGN_PAUSED",
+      "state": "paused"
+    },
+    {
+      "level": "ad",
+      "id": "52611570408464",
+      "name": "CO - VID Pack Dúo (V10)",
+      "status": "CAMPAIGN_PAUSED",
+      "state": "paused"
+    },
+    {
+      "level": "ad",
+      "id": "52611561197464",
+      "name": "MX - IMG Hero",
+      "status": "CAMPAIGN_PAUSED",
+      "state": "paused"
+    },
+    {
+      "level": "ad",
+      "id": "52611567263464",
+      "name": "AR - VID Demo (V02)",
+      "status": "CAMPAIGN_PAUSED",
+      "state": "paused"
+    },
+    {
+      "level": "ad",
+      "id": "52611566793064",
+      "name": "CO - IMG Pack Dúo",
+      "status": "CAMPAIGN_PAUSED",
+      "state": "paused"
+    },
+    {
+      "level": "ad",
+      "id": "52611561196864",
+      "name": "MX - IMG Hook",
+      "status": "CAMPAIGN_PAUSED",
+      "state": "paused"
+    },
+    {
+      "level": "ad",
+      "id": "52611566930264",
+      "name": "US - IMG Duo Pack",
+      "status": "CAMPAIGN_PAUSED",
+      "state": "paused"
+    },
+    {
+      "level": "ad",
+      "id": "52611554302064",
+      "name": "AR - IMG Hook",
+      "status": "CAMPAIGN_PAUSED",
+      "state": "paused"
+    },
+    {
+      "level": "ad",
+      "id": "52611554780664",
+      "name": "AR - IMG Pack Dúo",
+      "status": "CAMPAIGN_PAUSED",
+      "state": "paused"
+    },
+    {
+      "level": "ad",
+      "id": "52611566792464",
+      "name": "CO - IMG Hero",
+      "status": "CAMPAIGN_PAUSED",
+      "state": "paused"
+    },
+    {
+      "level": "ad",
+      "id": "52611566792864",
+      "name": "CO - IMG Hook",
+      "status": "CAMPAIGN_PAUSED",
+      "state": "paused"
+    },
+    {
+      "level": "ad",
+      "id": "52611566930064",
+      "name": "US - IMG Hero",
+      "status": "CAMPAIGN_PAUSED",
+      "state": "paused"
+    },
+    {
+      "level": "ad",
+      "id": "52611570448064",
+      "name": "US - VID Duo Pack (V10)",
+      "status": "CAMPAIGN_PAUSED",
+      "state": "paused"
+    },
+    {
+      "level": "ad",
+      "id": "52611561197064",
+      "name": "MX - IMG Pack Dúo",
+      "status": "CAMPAIGN_PAUSED",
+      "state": "paused"
+    },
+    {
+      "level": "ad",
+      "id": "52611520180064",
+      "name": "AR - IMG Hero",
+      "status": "CAMPAIGN_PAUSED",
+      "state": "paused"
+    },
+    {
+      "level": "ad",
+      "id": "52611570408664",
+      "name": "CO - VID Demo (V02)",
+      "status": "CAMPAIGN_PAUSED",
+      "state": "paused"
+    },
+    {
+      "level": "ad",
+      "id": "52611569551664",
+      "name": "MX - VID Demo (V02)",
+      "status": "CAMPAIGN_PAUSED",
+      "state": "paused"
+    }
+  ],
+  "ads": [
+    {
+      "id": "52627998000064",
+      "name": "Auto · EN · Imagen",
+      "market": "US",
+      "format": "image",
+      "state": "active",
+      "metrics": {
+        "spend": 4.1324,
+        "impressions": 2415,
+        "reach": 2067,
+        "clicks": 53,
+        "link_clicks": 51,
+        "landing_page_views": 46,
+        "adds_to_cart": 0,
+        "checkouts_initiated": 0,
+        "purchases": 0,
+        "video_plays": 0,
+        "thruplays": 0,
+        "purchase_value": 0
+      }
+    },
+    {
+      "id": "52628184240464",
+      "name": "Patio · ES · Imagen - Copia 1",
+      "market": "US",
+      "format": "image",
+      "state": "active",
+      "metrics": {
+        "spend": 2.2497,
+        "impressions": 1130,
+        "reach": 1083,
+        "clicks": 14,
+        "link_clicks": 13,
+        "landing_page_views": 10,
+        "adds_to_cart": 1,
+        "checkouts_initiated": 0,
+        "purchases": 0,
+        "video_plays": 3,
+        "thruplays": 1,
+        "purchase_value": 0
+      }
+    },
+    {
+      "id": "52628166761064",
+      "name": "Boquilla · EN · Imagen",
+      "market": "US",
+      "format": "image",
+      "state": "active",
+      "metrics": {
+        "spend": 1.8343,
+        "impressions": 408,
+        "reach": 354,
+        "clicks": 15,
+        "link_clicks": 13,
+        "landing_page_views": 9,
+        "adds_to_cart": 0,
+        "checkouts_initiated": 0,
+        "purchases": 0,
+        "video_plays": 0,
+        "thruplays": 0,
+        "purchase_value": 0
+      }
+    },
+    {
+      "id": "52628166761664",
+      "name": "Patio · ES · Imagen",
+      "market": "US",
+      "format": "image",
+      "state": "active",
+      "metrics": {
+        "spend": 1.1642,
+        "impressions": 552,
+        "reach": 531,
+        "clicks": 7,
+        "link_clicks": 9,
+        "landing_page_views": 6,
+        "adds_to_cart": 0,
+        "checkouts_initiated": 0,
+        "purchases": 0,
+        "video_plays": 0,
+        "thruplays": 0,
+        "purchase_value": 0
+      }
+    },
+    {
+      "id": "52628184239664",
+      "name": "Boquilla · EN · Imagen - Copia 1",
+      "market": "US",
+      "format": "image",
+      "state": "active",
+      "metrics": {
+        "spend": 0.6867,
+        "impressions": 637,
+        "reach": 611,
+        "clicks": 10,
+        "link_clicks": 10,
+        "landing_page_views": 9,
+        "adds_to_cart": 0,
+        "checkouts_initiated": 0,
+        "purchases": 0,
+        "video_plays": 0,
+        "thruplays": 0,
+        "purchase_value": 0
+      }
+    },
+    {
+      "id": "52628176547664",
+      "name": "Patio · EN · Video",
+      "market": "US",
+      "format": "video",
+      "state": "active",
+      "metrics": {
+        "spend": 0.4221,
+        "impressions": 271,
+        "reach": 268,
+        "clicks": 3,
+        "link_clicks": 3,
+        "landing_page_views": 3,
+        "adds_to_cart": 0,
+        "checkouts_initiated": 0,
+        "purchases": 0,
+        "video_plays": 35,
+        "thruplays": 18,
+        "purchase_value": 0
+      }
+    },
+    {
+      "id": "52628166328464",
+      "name": "Auto · ES · Imagen",
+      "market": "US",
+      "format": "image",
+      "state": "active",
+      "metrics": {
+        "spend": 0.3183,
+        "impressions": 257,
+        "reach": 245,
+        "clicks": 7,
+        "link_clicks": 7,
+        "landing_page_views": 7,
+        "adds_to_cart": 0,
+        "checkouts_initiated": 0,
+        "purchases": 0,
+        "video_plays": 0,
+        "thruplays": 0,
+        "purchase_value": 0
+      }
+    },
+    {
+      "id": "52628184240264",
+      "name": "Boquilla · ES · Imagen - Copia 1",
+      "market": "US",
+      "format": "image",
+      "state": "active",
+      "metrics": {
+        "spend": 0.3024,
+        "impressions": 86,
+        "reach": 71,
+        "clicks": 5,
+        "link_clicks": 5,
+        "landing_page_views": 5,
+        "adds_to_cart": 0,
+        "checkouts_initiated": 0,
+        "purchases": 0,
+        "video_plays": 0,
+        "thruplays": 0,
+        "purchase_value": 0
+      }
+    },
+    {
+      "id": "52628176547864",
+      "name": "Patio · ES · Video",
+      "market": "US",
+      "format": "video",
+      "state": "active",
+      "metrics": {
+        "spend": 0.301,
+        "impressions": 138,
+        "reach": 132,
+        "clicks": 0,
+        "link_clicks": 0,
+        "landing_page_views": 0,
+        "adds_to_cart": 0,
+        "checkouts_initiated": 0,
+        "purchases": 0,
+        "video_plays": 30,
+        "thruplays": 12,
+        "purchase_value": 0
+      }
+    },
+    {
+      "id": "52628176547464",
+      "name": "Boquilla · ES · Video",
+      "market": "US",
+      "format": "video",
+      "state": "active",
+      "metrics": {
+        "spend": 0.2309,
+        "impressions": 91,
+        "reach": 86,
+        "clicks": 1,
+        "link_clicks": 1,
+        "landing_page_views": 1,
+        "adds_to_cart": 0,
+        "checkouts_initiated": 0,
+        "purchases": 0,
+        "video_plays": 7,
+        "thruplays": 2,
+        "purchase_value": 0
+      }
+    },
+    {
+      "id": "52628184239864",
+      "name": "Patio · EN · Imagen - Copia 1",
+      "market": "US",
+      "format": "image",
+      "state": "active",
+      "metrics": {
+        "spend": 0.2013,
+        "impressions": 110,
+        "reach": 108,
+        "clicks": 1,
+        "link_clicks": 1,
+        "landing_page_views": 1,
+        "adds_to_cart": 0,
+        "checkouts_initiated": 0,
+        "purchases": 0,
+        "video_plays": 1,
+        "thruplays": 1,
+        "purchase_value": 0
+      }
+    },
+    {
+      "id": "52628166761264",
+      "name": "Boquilla · ES · Imagen",
+      "market": "US",
+      "format": "image",
+      "state": "active",
+      "metrics": {
+        "spend": 0.1857,
+        "impressions": 98,
+        "reach": 94,
+        "clicks": 2,
+        "link_clicks": 2,
+        "landing_page_views": 2,
+        "adds_to_cart": 0,
+        "checkouts_initiated": 0,
+        "purchases": 0,
+        "video_plays": 0,
+        "thruplays": 0,
+        "purchase_value": 0
+      }
+    },
+    {
+      "id": "52628176547064",
+      "name": "Auto · ES · Video",
+      "market": "US",
+      "format": "video",
+      "state": "active",
+      "metrics": {
+        "spend": 0.1503,
+        "impressions": 140,
+        "reach": 137,
+        "clicks": 2,
+        "link_clicks": 2,
+        "landing_page_views": 2,
+        "adds_to_cart": 0,
+        "checkouts_initiated": 0,
+        "purchases": 0,
+        "video_plays": 20,
+        "thruplays": 10,
+        "purchase_value": 0
+      }
+    },
+    {
+      "id": "52628166761464",
+      "name": "Patio · EN · Imagen",
+      "market": "US",
+      "format": "image",
+      "state": "active",
+      "metrics": {
+        "spend": 0.1365,
+        "impressions": 54,
+        "reach": 52,
+        "clicks": 2,
+        "link_clicks": 2,
+        "landing_page_views": 2,
+        "adds_to_cart": 0,
+        "checkouts_initiated": 0,
+        "purchases": 0,
+        "video_plays": 0,
+        "thruplays": 0,
+        "purchase_value": 0
+      }
+    },
+    {
+      "id": "52628166191864",
+      "name": "Auto · EN · Video",
+      "market": "US",
+      "format": "video",
+      "state": "active",
+      "metrics": {
+        "spend": 0.118,
+        "impressions": 187,
+        "reach": 183,
+        "clicks": 3,
+        "link_clicks": 3,
+        "landing_page_views": 1,
+        "adds_to_cart": 0,
+        "checkouts_initiated": 0,
+        "purchases": 0,
+        "video_plays": 14,
+        "thruplays": 4,
+        "purchase_value": 0
+      }
+    },
+    {
+      "id": "52628184240064",
+      "name": "Patio · EN · Imagen - Copia 2",
+      "market": "US",
+      "format": "image",
+      "state": "active",
+      "metrics": {
+        "spend": 0.0675,
+        "impressions": 37,
+        "reach": 36,
+        "clicks": 3,
+        "link_clicks": 3,
+        "landing_page_views": 3,
+        "adds_to_cart": 0,
+        "checkouts_initiated": 0,
+        "purchases": 0,
+        "video_plays": 0,
+        "thruplays": 0,
+        "purchase_value": 0
+      }
+    },
+    {
+      "id": "52628176547264",
+      "name": "Boquilla · EN · Video",
+      "market": "US",
+      "format": "video",
+      "state": "active",
+      "metrics": {
+        "spend": 0.0151,
+        "impressions": 7,
+        "reach": 7,
+        "clicks": 0,
+        "link_clicks": 0,
+        "landing_page_views": 0,
+        "adds_to_cart": 0,
+        "checkouts_initiated": 0,
+        "purchases": 0,
+        "video_plays": 0,
+        "thruplays": 0,
+        "purchase_value": 0
+      }
+    }
+  ],
+  "daily": [
+    {
+      "date": "2026-11-01",
+      "spend": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "landing_page_views": 0
+    },
+    {
+      "date": "2026-11-02",
+      "spend": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "landing_page_views": 0
+    },
+    {
+      "date": "2026-11-03",
+      "spend": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "landing_page_views": 0
+    },
+    {
+      "date": "2026-11-04",
+      "spend": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "landing_page_views": 0
+    },
+    {
+      "date": "2026-11-05",
+      "spend": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "landing_page_views": 0
+    },
+    {
+      "date": "2026-11-06",
+      "spend": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "landing_page_views": 0
+    },
+    {
+      "date": "2026-11-07",
+      "spend": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "landing_page_views": 0
+    },
+    {
+      "date": "2026-11-08",
+      "spend": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "landing_page_views": 0
+    },
+    {
+      "date": "2026-11-09",
+      "spend": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "landing_page_views": 0
+    },
+    {
+      "date": "2026-11-10",
+      "spend": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "landing_page_views": 0
+    },
+    {
+      "date": "2026-11-11",
+      "spend": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "landing_page_views": 0
+    },
+    {
+      "date": "2026-11-12",
+      "spend": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "landing_page_views": 0
+    },
+    {
+      "date": "2026-11-13",
+      "spend": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "landing_page_views": 0
+    },
+    {
+      "date": "2026-11-14",
+      "spend": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "landing_page_views": 0
+    },
+    {
+      "date": "2026-11-15",
+      "spend": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "landing_page_views": 0
+    },
+    {
+      "date": "2026-11-16",
+      "spend": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "landing_page_views": 0
+    },
+    {
+      "date": "2026-11-17",
+      "spend": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "landing_page_views": 0
+    },
+    {
+      "date": "2026-11-18",
+      "spend": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "landing_page_views": 0
+    },
+    {
+      "date": "2026-11-19",
+      "spend": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "landing_page_views": 0
+    },
+    {
+      "date": "2026-11-20",
+      "spend": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "landing_page_views": 0
+    },
+    {
+      "date": "2026-11-21",
+      "spend": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "landing_page_views": 0
+    },
+    {
+      "date": "2026-11-22",
+      "spend": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "landing_page_views": 0
+    },
+    {
+      "date": "2026-11-23",
+      "spend": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "landing_page_views": 0
+    },
+    {
+      "date": "2026-11-24",
+      "spend": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "landing_page_views": 0
+    },
+    {
+      "date": "2026-11-25",
+      "spend": 0.0034,
+      "impressions": 78,
+      "link_clicks": 1,
+      "landing_page_views": 0
+    },
+    {
+      "date": "2026-11-26",
+      "spend": 11.7465,
+      "impressions": 6333,
+      "link_clicks": 120,
+      "landing_page_views": 102
+    },
+    {
+      "date": "2026-11-27",
+      "spend": 0.7656,
+      "impressions": 204,
+      "link_clicks": 4,
+      "landing_page_views": 5
+    },
+    {
+      "date": "2026-11-28",
+      "spend": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "landing_page_views": 0
+    },
+    {
+      "date": "2026-11-29",
+      "spend": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "landing_page_views": 0
+    },
+    {
+      "date": "2026-11-30",
+      "spend": 0.0011,
+      "impressions": 3,
+      "link_clicks": 0,
+      "landing_page_views": 0
+    }
+  ],
+  "totals": {
+    "current": {
+      "spend": 12.5166,
+      "impressions": 6618,
+      "reach": 6065,
+      "clicks": 128,
+      "link_clicks": 125,
+      "landing_page_views": 107,
+      "video_plays": 110,
+      "thruplays": 48,
+      "adds_to_cart": 1,
+      "checkouts_initiated": 0,
+      "purchases": 0,
+      "purchase_value": 0
+    },
+    "previous": {
+      "spend": 123.7862,
+      "impressions": 12454,
+      "reach": 11380,
+      "clicks": 658,
+      "link_clicks": 471,
+      "landing_page_views": 396,
+      "video_plays": 3150,
+      "thruplays": 911,
+      "adds_to_cart": null,
+      "checkouts_initiated": null,
+      "purchases": 0,
+      "purchase_value": 0
+    }
+  },
+  "resolved_findings": []
+}

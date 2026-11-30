@@ -214,7 +214,7 @@
     "category": "debilidad",
     "priority": "P1",
     "title": "Tráfico sin ventas: 0 pedidos en 365 días",
-    "evidence": "30 días: 786 sesiones, 10 con carrito, 6 en checkout, 0 completadas. 30 días previos: 1.633 sesiones, 14, 7, 0. Shopify 365 días: 0 pedidos, USD 0.",
+    "evidence": "1–30/11: 400 sesiones, 5 con carrito, 12 en checkout, 0 completadas. 2–31/10: 475, 12, 9, 0. Shopify: 0 pedidos históricos.",
     "diagnosis": "La fuga está en la tienda y la oferta, no en el anuncio. Sin una compra de prueba no se puede descartar una falla técnica del checkout o del pago.",
     "confidence": "alta (hecho) / media (causa)",
     "impact": "Todo gasto en anuncios es improductivo hasta resolverlo.",
@@ -225,9 +225,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-17T14:21-03:00",
-    "occurrences": 92,
+    "occurrences": 93,
     "status": "abierta",
-    "last_seen": "2026-11-17T07:47-03:00"
+    "last_seen": "2026-11-30T15:46-03:00"
   },
   "d26d8144ca22": {
     "key": "trust-guarantee-gap",
@@ -267,8 +267,9 @@
     "source": "regla",
     "first_seen": "2026-10-17T23:46-03:00",
     "occurrences": 91,
-    "status": "abierta",
-    "last_seen": "2026-11-17T07:47-03:00"
+    "status": "resuelta",
+    "last_seen": "2026-11-17T07:47-03:00",
+    "resolved_at": "2026-11-30T15:46-03:00"
   },
   "47a7339447da": {
     "key": "shipping-free-unconditional",
@@ -307,9 +308,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-17T23:46-03:00",
-    "occurrences": 91,
+    "occurrences": 92,
     "status": "abierta",
-    "last_seen": "2026-11-17T07:47-03:00"
+    "last_seen": "2026-11-30T15:46-03:00"
   },
   "22f9e5d57bc7": {
     "key": "refund-policy-legal",
@@ -327,9 +328,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-17T23:46-03:00",
-    "occurrences": 91,
+    "occurrences": 92,
     "status": "abierta",
-    "last_seen": "2026-11-17T07:47-03:00"
+    "last_seen": "2026-11-30T15:46-03:00"
   },
   "58ac1ee3d240": {
     "fingerprint": "58ac1ee3d240",
@@ -368,9 +369,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-27T23:46-03:00",
-    "occurrences": 61,
+    "occurrences": 62,
     "status": "abierta",
-    "last_seen": "2026-11-17T07:47-03:00"
+    "last_seen": "2026-11-30T15:46-03:00"
   },
   "d3edac1cbdb0": {
     "key": "duplicate-pixels",
@@ -388,9 +389,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-28T15:46-03:00",
-    "occurrences": 59,
+    "occurrences": 60,
     "status": "abierta",
-    "last_seen": "2026-11-17T07:47-03:00"
+    "last_seen": "2026-11-30T15:46-03:00"
   },
   "b354b77a1305": {
     "key": "new-product-cuadernos-live",
@@ -408,9 +409,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-31T23:46-03:00",
-    "occurrences": 50,
+    "occurrences": 51,
     "status": "abierta",
-    "last_seen": "2026-11-17T07:47-03:00"
+    "last_seen": "2026-11-30T15:46-03:00"
   },
   "cad834c128f7": {
     "key": "escalafy-meta-sync-stale",
@@ -432,5 +433,85 @@
     "status": "resuelta",
     "last_seen": "2026-11-10T07:47-03:00",
     "resolved_at": "2026-11-10T15:46-03:00"
+  },
+  "89d3f6d03522": {
+    "fingerprint": "89d3f6d03522",
+    "rule": "spend_during_pause",
+    "object": "account",
+    "priority": "P1",
+    "category": "anomalia",
+    "title": "Hay gasto o campañas activas durante la pausa intencional",
+    "evidence": "Pausa decidida el 2026-10-17. Campañas activas: 1. Gasto desde esa fecha: USD 12.52.",
+    "diagnosis": "Alguien reactivó algo o hay una campaña que no se pausó. Contradice la decisión del dueño.",
+    "confidence": "alta",
+    "impact": "Gasto no aprobado.",
+    "action": "Confirmar con el dueño quién lo activó y si estaba aprobado.",
+    "needs_approval": true,
+    "value": 12.516599999999999,
+    "source": "regla",
+    "first_seen": "2026-11-30T15:46-03:00",
+    "occurrences": 1,
+    "status": "abierta",
+    "last_seen": "2026-11-30T15:46-03:00"
+  },
+  "d56fc470fb93": {
+    "key": "xs003-campaign-launched",
+    "category": "anomalia",
+    "priority": "P1",
+    "title": "Campaña nueva activa en Meta: Hidrolavadora XS-003 en Estados Unidos",
+    "evidence": "Campaña 52627997999664 'Flubberhomme | XS-003 | Estados Unidos | Ventas web' (ACTIVE, 30.000 ARS diarios, 1 conjunto, 17 anuncios Auto/Boquilla/Patio en EN y ES, imagen y video). Gasto 1–30/11: USD 12,52 (25/11 USD 0,00; 26/11 USD 11,75; 27/11 USD 0,77; 30/11 USD 0,00). 6.618 impresiones, 125 clics en enlace, 107 visitas, 1 agregado al carrito, 0 compras.",
+    "diagnosis": "HECHO: se terminó la pausa intencional y el producto anunciado ya no es ScalpCare sino la hidrolavadora (USD 99,90, costo USD 57,54). El monitor no la creó. INFERENCIA: la lanzó el dueño (u otra sesión con su aprobación). Cambia el foco del negocio: el registro de competidores y el plan siguen pensados para ScalpCare.",
+    "confidence": "alta (hecho) / baja (quién la creó)",
+    "impact": "Gasto real nuevo; el límite aprobado en la configuración era USD 0 (pausa) o USD 6/día en fase 1. El presupuesto cargado (30.000 ARS/día) supera ese límite.",
+    "action": "El dueño confirma que la campaña es suya e intencional, y el límite de gasto nuevo. El monitor no la pausa ni la modifica.",
+    "needs_approval": true,
+    "fingerprint": "d56fc470fb93",
+    "source": "analista",
+    "rule": "analista",
+    "object": "",
+    "first_seen": "2026-11-30T15:46-03:00",
+    "occurrences": 1,
+    "status": "abierta",
+    "last_seen": "2026-11-30T15:46-03:00"
+  },
+  "44100ed85541": {
+    "key": "xs003-delivery-stalled",
+    "category": "anomalia",
+    "priority": "P1",
+    "title": "La campaña XS-003 está activa pero casi no gasta desde el 28/11",
+    "evidence": "Con 30.000 ARS diarios de presupuesto: 26/11 USD 11,75 y 6.333 impresiones; 27/11 USD 0,77; 28 y 29/11 USD 0; 30/11 USD 0,00 (3 impresiones). Escalafy sincronizó Meta el 30/11 18:40 UTC; cifras provisionales desde el 28/11.",
+    "diagnosis": "HIPÓTESIS (sin poder verificar desde la nube): anuncios rechazados o en revisión, un problema de facturación o de pago, una programación con fecha de fin o un límite de gasto de la cuenta. También puede ser un retraso de datos de Meta.",
+    "confidence": "media",
+    "impact": "Si es un rechazo o un problema de pago, la campaña no aprende y la cuenta puede acumular rechazos.",
+    "action": "El dueño revisa en Ads Manager el estado de entrega de los 17 anuncios y la sección de Facturación.",
+    "needs_approval": false,
+    "fingerprint": "44100ed85541",
+    "source": "analista",
+    "rule": "analista",
+    "object": "",
+    "first_seen": "2026-11-30T15:46-03:00",
+    "occurrences": 1,
+    "status": "abierta",
+    "last_seen": "2026-11-30T15:46-03:00"
+  },
+  "e58d86f6bb82": {
+    "key": "xs003-landing-before-product",
+    "category": "anomalia",
+    "priority": "P2",
+    "title": "El gasto fuerte del 26/11 fue antes de que existiera la ficha activa del producto",
+    "evidence": "USD 11,75 y 102 visitas el 26/11. La ficha activa 'Hidrolavadora inalámbrica XS-003' se creó el 27/11 15:51 UTC; la anterior (24/11) sigue en DRAFT. El tema principal 'Flubberhome — 01 Cubeta · revisión privada' se guardó el 26/11 15:01 UTC.",
+    "diagnosis": "INFERENCIA: si los anuncios llevaban a la ficha del producto, el 26/11 los visitantes pudieron encontrar una página no disponible o un tema a medio publicar. No se pudo ver la URL de destino de los anuncios.",
+    "confidence": "baja",
+    "impact": "Explicaría 107 visitas con 1 solo agregado al carrito.",
+    "action": "El dueño confirma la URL de destino de los anuncios y abre la ficha desde un celular.",
+    "needs_approval": false,
+    "fingerprint": "e58d86f6bb82",
+    "source": "analista",
+    "rule": "analista",
+    "object": "",
+    "first_seen": "2026-11-30T15:46-03:00",
+    "occurrences": 1,
+    "status": "abierta",
+    "last_seen": "2026-11-30T15:46-03:00"
   }
 }

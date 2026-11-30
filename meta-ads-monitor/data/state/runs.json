@@ -1522,5 +1522,28 @@
       "meta_ad_library": "blocked",
       "meta_ads_manager_pixel_facturacion": "partial"
     }
+  },
+  {
+    "run_id": "2026-11-30T15:46-03:00",
+    "started_at": "2026-11-30T15:46:28-03:00",
+    "finished_at": "2026-11-30T15:49:18-03:00",
+    "report": "2026-11-30T15-46-03-00.md",
+    "alerts_open": 10,
+    "alerts_notify": [
+      "[P1] Hay gasto o campañas activas durante la pausa intencional (nueva)",
+      "[P1] Campaña nueva activa en Meta: Hidrolavadora XS-003 en Estados Unidos (nueva)",
+      "[P1] La campaña XS-003 está activa pero casi no gasta desde el 28/11 (nueva)",
+      "[P2] El gasto fuerte del 26/11 fue antes de que existiera la ficha activa del producto (nueva)"
+    ],
+    "resolved": [
+      "Campañas en pausa intencional (decisión del dueño)"
+    ],
+    "sources": {
+      "escalafy": "ok",
+      "shopify": "ok",
+      "competencia_web": "partial",
+      "meta_ad_library": "blocked",
+      "meta_ads_manager_pixel_facturacion": "partial"
+    }
   }
 ]
