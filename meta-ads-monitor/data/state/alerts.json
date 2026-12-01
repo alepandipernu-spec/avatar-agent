@@ -225,9 +225,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-17T14:21-03:00",
-    "occurrences": 93,
+    "occurrences": 94,
     "status": "abierta",
-    "last_seen": "2026-11-30T15:46-03:00"
+    "last_seen": "2026-11-30T23:46-03:00"
   },
   "d26d8144ca22": {
     "key": "trust-guarantee-gap",
@@ -308,9 +308,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-17T23:46-03:00",
-    "occurrences": 92,
+    "occurrences": 93,
     "status": "abierta",
-    "last_seen": "2026-11-30T15:46-03:00"
+    "last_seen": "2026-11-30T23:46-03:00"
   },
   "22f9e5d57bc7": {
     "key": "refund-policy-legal",
@@ -328,9 +328,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-17T23:46-03:00",
-    "occurrences": 92,
+    "occurrences": 93,
     "status": "abierta",
-    "last_seen": "2026-11-30T15:46-03:00"
+    "last_seen": "2026-11-30T23:46-03:00"
   },
   "58ac1ee3d240": {
     "fingerprint": "58ac1ee3d240",
@@ -369,9 +369,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-27T23:46-03:00",
-    "occurrences": 62,
+    "occurrences": 63,
     "status": "abierta",
-    "last_seen": "2026-11-30T15:46-03:00"
+    "last_seen": "2026-11-30T23:46-03:00"
   },
   "d3edac1cbdb0": {
     "key": "duplicate-pixels",
@@ -389,9 +389,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-28T15:46-03:00",
-    "occurrences": 60,
+    "occurrences": 61,
     "status": "abierta",
-    "last_seen": "2026-11-30T15:46-03:00"
+    "last_seen": "2026-11-30T23:46-03:00"
   },
   "b354b77a1305": {
     "key": "new-product-cuadernos-live",
@@ -409,9 +409,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-31T23:46-03:00",
-    "occurrences": 51,
+    "occurrences": 52,
     "status": "abierta",
-    "last_seen": "2026-11-30T15:46-03:00"
+    "last_seen": "2026-11-30T23:46-03:00"
   },
   "cad834c128f7": {
     "key": "escalafy-meta-sync-stale",
@@ -441,25 +441,25 @@
     "priority": "P1",
     "category": "anomalia",
     "title": "Hay gasto o campañas activas durante la pausa intencional",
-    "evidence": "Pausa decidida el 2026-10-17. Campañas activas: 1. Gasto desde esa fecha: USD 12.52.",
+    "evidence": "Pausa decidida el 2026-10-17. Campañas activas: 1. Gasto desde esa fecha: USD 14.25.",
     "diagnosis": "Alguien reactivó algo o hay una campaña que no se pausó. Contradice la decisión del dueño.",
     "confidence": "alta",
     "impact": "Gasto no aprobado.",
     "action": "Confirmar con el dueño quién lo activó y si estaba aprobado.",
     "needs_approval": true,
-    "value": 12.516599999999999,
+    "value": 14.2464,
     "source": "regla",
     "first_seen": "2026-11-30T15:46-03:00",
-    "occurrences": 1,
+    "occurrences": 2,
     "status": "abierta",
-    "last_seen": "2026-11-30T15:46-03:00"
+    "last_seen": "2026-11-30T23:46-03:00"
   },
   "d56fc470fb93": {
     "key": "xs003-campaign-launched",
     "category": "anomalia",
     "priority": "P1",
     "title": "Campaña nueva activa en Meta: Hidrolavadora XS-003 en Estados Unidos",
-    "evidence": "Campaña 52627997999664 'Flubberhomme | XS-003 | Estados Unidos | Ventas web' (ACTIVE, 30.000 ARS diarios, 1 conjunto, 17 anuncios Auto/Boquilla/Patio en EN y ES, imagen y video). Gasto 1–30/11: USD 12,52 (25/11 USD 0,00; 26/11 USD 11,75; 27/11 USD 0,77; 30/11 USD 0,00). 6.618 impresiones, 125 clics en enlace, 107 visitas, 1 agregado al carrito, 0 compras.",
+    "evidence": "Campaña 52627997999664 'Flubberhomme | XS-003 | Estados Unidos | Ventas web' (ACTIVE, 30.000 ARS diarios, 17 anuncios). Gasto 1–30/11: USD 14,25 (26/11 USD 11,75; 27/11 USD 0,77; 30/11 USD 1,73). 7.315 impresiones, 155 clics en enlace, 124 visitas, 1 agregado al carrito, 0 compras.",
     "diagnosis": "HECHO: se terminó la pausa intencional y el producto anunciado ya no es ScalpCare sino la hidrolavadora (USD 99,90, costo USD 57,54). El monitor no la creó. INFERENCIA: la lanzó el dueño (u otra sesión con su aprobación). Cambia el foco del negocio: el registro de competidores y el plan siguen pensados para ScalpCare.",
     "confidence": "alta (hecho) / baja (quién la creó)",
     "impact": "Gasto real nuevo; el límite aprobado en la configuración era USD 0 (pausa) o USD 6/día en fase 1. El presupuesto cargado (30.000 ARS/día) supera ese límite.",
@@ -470,29 +470,29 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-11-30T15:46-03:00",
-    "occurrences": 1,
+    "occurrences": 2,
     "status": "abierta",
-    "last_seen": "2026-11-30T15:46-03:00"
+    "last_seen": "2026-11-30T23:46-03:00"
   },
   "44100ed85541": {
     "key": "xs003-delivery-stalled",
     "category": "anomalia",
-    "priority": "P1",
-    "title": "La campaña XS-003 está activa pero casi no gasta desde el 28/11",
-    "evidence": "Con 30.000 ARS diarios de presupuesto: 26/11 USD 11,75 y 6.333 impresiones; 27/11 USD 0,77; 28 y 29/11 USD 0; 30/11 USD 0,00 (3 impresiones). Escalafy sincronizó Meta el 30/11 18:40 UTC; cifras provisionales desde el 28/11.",
-    "diagnosis": "HIPÓTESIS (sin poder verificar desde la nube): anuncios rechazados o en revisión, un problema de facturación o de pago, una programación con fecha de fin o un límite de gasto de la cuenta. También puede ser un retraso de datos de Meta.",
+    "priority": "P2",
+    "title": "La campaña XS-003 entrega de forma intermitente (volvió el 30/11)",
+    "evidence": "Con 30.000 ARS diarios: 26/11 USD 11,75; 27/11 USD 0,77; 28 y 29/11 USD 0; 30/11 USD 1,73 (700 impresiones, 30 clics en enlace, 17 visitas). Presupuesto restante del día según Escalafy: 27.418,78 ARS. Cifras provisionales desde el 29/11.",
+    "diagnosis": "HECHO: la entrega volvió el 30/11, pero muy por debajo del presupuesto. HIPÓTESIS (sin verificar): anuncios en revisión o con rechazos parciales, fase de aprendizaje, o un problema de pago que se resolvió.",
     "confidence": "media",
     "impact": "Si es un rechazo o un problema de pago, la campaña no aprende y la cuenta puede acumular rechazos.",
-    "action": "El dueño revisa en Ads Manager el estado de entrega de los 17 anuncios y la sección de Facturación.",
+    "action": "El dueño revisa en Ads Manager el estado de entrega de los 17 anuncios y Facturación.",
     "needs_approval": false,
     "fingerprint": "44100ed85541",
     "source": "analista",
     "rule": "analista",
     "object": "",
     "first_seen": "2026-11-30T15:46-03:00",
-    "occurrences": 1,
+    "occurrences": 2,
     "status": "abierta",
-    "last_seen": "2026-11-30T15:46-03:00"
+    "last_seen": "2026-11-30T23:46-03:00"
   },
   "e58d86f6bb82": {
     "key": "xs003-landing-before-product",
@@ -510,8 +510,8 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-11-30T15:46-03:00",
-    "occurrences": 1,
+    "occurrences": 2,
     "status": "abierta",
-    "last_seen": "2026-11-30T15:46-03:00"
+    "last_seen": "2026-11-30T23:46-03:00"
   }
 }
