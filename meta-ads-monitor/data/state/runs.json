@@ -1577,5 +1577,27 @@
       "meta_ad_library": "blocked",
       "meta_ads_manager_pixel_facturacion": "partial"
     }
+  },
+  {
+    "run_id": "2026-12-01T15:46-03:00",
+    "started_at": "2026-12-01T15:46:51-03:00",
+    "finished_at": "2026-12-01T15:47:43-03:00",
+    "report": "2026-12-01T15-46-03-00.md",
+    "alerts_open": 14,
+    "alerts_notify": [
+      "[P1] Hay gasto o campañas activas durante la pausa intencional (cambio material)",
+      "[P0] Gasto del 2026-12-01 muy por encima de lo habitual (nueva)",
+      "[P2] Cambio fuerte de gasto desde la ejecución anterior (nueva)",
+      "[P1] La campaña XS-003 gastó USD 22,24 el 01/12: casi 4 veces el límite diario aprobado (nueva)",
+      "[P2] Primeros checkouts de la campaña XS-003, sin compra (nueva)"
+    ],
+    "resolved": [],
+    "sources": {
+      "escalafy": "ok",
+      "shopify": "ok",
+      "competencia_web": "failed",
+      "meta_ad_library": "blocked",
+      "meta_ads_manager_pixel_facturacion": "partial"
+    }
   }
 ]
