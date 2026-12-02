@@ -1599,5 +1599,26 @@
       "meta_ad_library": "blocked",
       "meta_ads_manager_pixel_facturacion": "partial"
     }
+  },
+  {
+    "run_id": "2026-12-01T23:46-03:00",
+    "started_at": "2026-12-01T23:46:44-03:00",
+    "finished_at": "2026-12-01T23:47:42-03:00",
+    "report": "2026-12-01T23-46-03-00.md",
+    "alerts_open": 14,
+    "alerts_notify": [
+      "[P0] Gasto del 2026-12-01 muy por encima de lo habitual (cambio material)",
+      "[P1] Se cumple la condición de corte: 3 checkouts y 0 compras, a USD 6 de los USD 50 (nueva)"
+    ],
+    "resolved": [
+      "Cambio fuerte de gasto desde la ejecución anterior"
+    ],
+    "sources": {
+      "escalafy": "ok",
+      "shopify": "ok",
+      "competencia_web": "partial",
+      "meta_ad_library": "blocked",
+      "meta_ads_manager_pixel_facturacion": "partial"
+    }
   }
 ]
