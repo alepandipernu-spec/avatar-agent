@@ -225,9 +225,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-17T14:21-03:00",
-    "occurrences": 97,
+    "occurrences": 98,
     "status": "abierta",
-    "last_seen": "2026-12-01T23:46-03:00"
+    "last_seen": "2026-12-02T07:46-03:00"
   },
   "d26d8144ca22": {
     "key": "trust-guarantee-gap",
@@ -308,9 +308,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-17T23:46-03:00",
-    "occurrences": 96,
+    "occurrences": 97,
     "status": "abierta",
-    "last_seen": "2026-12-01T23:46-03:00"
+    "last_seen": "2026-12-02T07:46-03:00"
   },
   "22f9e5d57bc7": {
     "key": "refund-policy-legal",
@@ -328,9 +328,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-17T23:46-03:00",
-    "occurrences": 96,
+    "occurrences": 97,
     "status": "abierta",
-    "last_seen": "2026-12-01T23:46-03:00"
+    "last_seen": "2026-12-02T07:46-03:00"
   },
   "58ac1ee3d240": {
     "fingerprint": "58ac1ee3d240",
@@ -369,9 +369,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-27T23:46-03:00",
-    "occurrences": 66,
+    "occurrences": 67,
     "status": "abierta",
-    "last_seen": "2026-12-01T23:46-03:00"
+    "last_seen": "2026-12-02T07:46-03:00"
   },
   "d3edac1cbdb0": {
     "key": "duplicate-pixels",
@@ -389,9 +389,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-28T15:46-03:00",
-    "occurrences": 64,
+    "occurrences": 65,
     "status": "abierta",
-    "last_seen": "2026-12-01T23:46-03:00"
+    "last_seen": "2026-12-02T07:46-03:00"
   },
   "b354b77a1305": {
     "key": "new-product-cuadernos-live",
@@ -409,9 +409,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-31T23:46-03:00",
-    "occurrences": 55,
+    "occurrences": 56,
     "status": "abierta",
-    "last_seen": "2026-12-01T23:46-03:00"
+    "last_seen": "2026-12-02T07:46-03:00"
   },
   "cad834c128f7": {
     "key": "escalafy-meta-sync-stale",
@@ -441,25 +441,25 @@
     "priority": "P1",
     "category": "anomalia",
     "title": "Hay gasto o campañas activas durante la pausa intencional",
-    "evidence": "Pausa decidida el 2026-10-17. Campañas activas: 1. Gasto desde esa fecha: USD 44.14.",
+    "evidence": "Pausa decidida el 2026-10-17. Campañas activas: 1. Gasto desde esa fecha: USD 44.46.",
     "diagnosis": "Alguien reactivó algo o hay una campaña que no se pausó. Contradice la decisión del dueño.",
     "confidence": "alta",
     "impact": "Gasto no aprobado.",
     "action": "Confirmar con el dueño quién lo activó y si estaba aprobado.",
     "needs_approval": true,
-    "value": 44.1419,
+    "value": 44.4649,
     "source": "regla",
     "first_seen": "2026-11-30T15:46-03:00",
-    "occurrences": 5,
+    "occurrences": 6,
     "status": "abierta",
-    "last_seen": "2026-12-01T23:46-03:00"
+    "last_seen": "2026-12-02T07:46-03:00"
   },
   "d56fc470fb93": {
     "key": "xs003-campaign-launched",
     "category": "anomalia",
     "priority": "P1",
     "title": "Campaña nueva activa en Meta: Hidrolavadora XS-003 en Estados Unidos",
-    "evidence": "Campaña 52627997999664 'Flubberhomme | XS-003 | Estados Unidos | Ventas web' (ACTIVE, 30.000 ARS diarios, 17 anuncios). Gasto 2/11–1/12: USD 44,14. 14.351 impresiones, 276 clics en enlace, 232 visitas, 5 agregados al carrito, 3 checkouts iniciados, 0 compras.",
+    "evidence": "Campaña 52627997999664 'Flubberhomme | XS-003 | Estados Unidos | Ventas web' (ACTIVE, 30.000 ARS diarios, 17 anuncios). Gasto 3/11–2/12: USD 44,46. 14.534 impresiones, 278 clics en enlace, 235 visitas, 5 agregados al carrito, 3 checkouts iniciados, 0 compras.",
     "diagnosis": "HECHO: se terminó la pausa intencional y el producto anunciado ya no es ScalpCare sino la hidrolavadora (USD 99,90, costo USD 57,54). El monitor no la creó. INFERENCIA: la lanzó el dueño (u otra sesión con su aprobación). Cambia el foco del negocio: el registro de competidores y el plan siguen pensados para ScalpCare.",
     "confidence": "alta (hecho) / baja (quién la creó)",
     "impact": "Gasto real nuevo; el límite aprobado en la configuración era USD 0 (pausa) o USD 6/día en fase 1. El presupuesto cargado (30.000 ARS/día) supera ese límite.",
@@ -470,9 +470,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-11-30T15:46-03:00",
-    "occurrences": 5,
+    "occurrences": 6,
     "status": "abierta",
-    "last_seen": "2026-12-01T23:46-03:00"
+    "last_seen": "2026-12-02T07:46-03:00"
   },
   "44100ed85541": {
     "key": "xs003-delivery-stalled",
@@ -510,9 +510,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-11-30T15:46-03:00",
-    "occurrences": 5,
+    "occurrences": 6,
     "status": "abierta",
-    "last_seen": "2026-12-01T23:46-03:00"
+    "last_seen": "2026-12-02T07:46-03:00"
   },
   "39d6e568dddd": {
     "fingerprint": "39d6e568dddd",
@@ -531,8 +531,9 @@
     "source": "regla",
     "first_seen": "2026-12-01T15:46-03:00",
     "occurrences": 2,
-    "status": "abierta",
-    "last_seen": "2026-12-01T23:46-03:00"
+    "status": "resuelta",
+    "last_seen": "2026-12-01T23:46-03:00",
+    "resolved_at": "2026-12-02T07:46-03:00"
   },
   "a72b6317dd99": {
     "fingerprint": "a72b6317dd99",
@@ -559,8 +560,8 @@
     "key": "xs003-spend-over-limit",
     "category": "anomalia",
     "priority": "P1",
-    "title": "La campaña XS-003 gastó USD 29,81 el 01/12: 5 veces el límite diario aprobado",
-    "evidence": "01/12 completo: USD 29,81, 6.987 impresiones, 119 clics en enlace, 108 visitas, 4 agregados al carrito, 3 checkouts iniciados, 0 compras. Presupuesto de 30.000 ARS agotado. Límite aprobado: USD 6/día y USD 180/mes (fase 1), o USD 0 con la pausa intencional.",
+    "title": "La campaña XS-003 gastó USD 29,94 el 01/12: 5 veces el límite diario aprobado",
+    "evidence": "01/12 completo: USD 29,94, 7.092 impresiones, 121 clics en enlace, 111 visitas, 4 agregados al carrito, 3 checkouts iniciados, 0 compras. Presupuesto de 30.000 ARS agotado. 02/12 hasta las 10:40 UTC: USD 0,20. Límite aprobado: USD 6/día y USD 180/mes (fase 1), o USD 0 con la pausa intencional.",
     "diagnosis": "HECHO: la campaña gasta el presupuesto completo. INFERENCIA: ~USD 30/día serían ~USD 900/mes, 5 veces el techo mensual aprobado.",
     "confidence": "alta (hecho) / media (proyección)",
     "impact": "Gasto real por encima de lo aprobado, sin ninguna compra todavía y sin la compra de prueba (EXP-001) hecha.",
@@ -571,9 +572,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-01T15:46-03:00",
-    "occurrences": 2,
+    "occurrences": 3,
     "status": "abierta",
-    "last_seen": "2026-12-01T23:46-03:00"
+    "last_seen": "2026-12-02T07:46-03:00"
   },
   "74e8f75de5af": {
     "key": "xs003-checkouts-no-purchase",
@@ -591,16 +592,16 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-01T15:46-03:00",
-    "occurrences": 2,
+    "occurrences": 3,
     "status": "abierta",
-    "last_seen": "2026-12-01T23:46-03:00"
+    "last_seen": "2026-12-02T07:46-03:00"
   },
   "284cb2283d7b": {
     "key": "xs003-stop-rule-reached",
     "category": "anomalia",
     "priority": "P1",
-    "title": "Se cumple la condición de corte: 3 checkouts y 0 compras, a USD 6 de los USD 50",
-    "evidence": "Gasto acumulado de la campaña XS-003: USD 44,14. Checkouts iniciados (Meta): 3. Compras: 0 (Meta y Shopify). Regla de la configuración: 'USD 50 con ≥ 3 checkouts y 0 compras → pausar y revisar checkout/pago'. Con USD 30/día, los USD 50 se pasan en las primeras horas del 02/12.",
+    "title": "Se cumple la condición de corte: 3 checkouts y 0 compras, a USD 5,54 de los USD 50",
+    "evidence": "Gasto acumulado de la campaña XS-003: USD 44,46 (02/12 recién empieza: USD 0,20 y 29.669,85 ARS de presupuesto restante). Checkouts iniciados (Meta): 3. Compras: 0 (Meta y Shopify). Regla: 'USD 50 con ≥ 3 checkouts y 0 compras → pausar y revisar checkout/pago'. Al ritmo del 01/12 (~USD 30/día) los USD 50 se pasan durante la mañana del 02/12.",
     "diagnosis": "HECHO: ya se cumple la condición de checkouts; falta el monto. La regla apunta a un posible problema del checkout o del pago, que nunca se probó (EXP-001 pendiente).",
     "confidence": "alta",
     "impact": "A partir de los USD 50, cada día sin pausa suma ~USD 30 que la regla aprobada dice no gastar.",
@@ -611,8 +612,8 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-01T23:46-03:00",
-    "occurrences": 1,
+    "occurrences": 2,
     "status": "abierta",
-    "last_seen": "2026-12-01T23:46-03:00"
+    "last_seen": "2026-12-02T07:46-03:00"
   }
 }
