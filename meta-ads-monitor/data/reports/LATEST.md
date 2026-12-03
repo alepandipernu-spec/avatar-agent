@@ -1,26 +1,25 @@
-# Flubberhome · Meta Ads Monitor · 2026-12-02T23:46-03:00
+# Flubberhome · Meta Ads Monitor · 2026-12-03T07:46-03:00
 
-Período: 2026-11-03 → 2026-12-02 · comparado con 2026-10-04 → 2026-11-02 · moneda USD · zona America/Argentina/Buenos_Aires · modo read_only
+Período: 2026-11-04 → 2026-12-03 · comparado con 2026-10-05 → 2026-11-03 · moneda USD · zona America/Argentina/Buenos_Aires · modo read_only
 
 ## A. Resumen ejecutivo
 
-- La campaña XS-003 está PAUSADA y no hay nada activo en Meta. Gasto total USD 44,49, 3 checkouts, 0 compras; se frenó antes de los USD 50 de la regla de corte.
-- La tienda quedó con un solo producto activo: la Hidrolavadora XS-003 (USD 99,90). ScalpCare y Cuadernos Mágicos pasaron a borrador.
-- Tema principal nuevo desde el 03/12 00:42 UTC: 'FH 03-12 Ficha y carrito (revisar)'. 612 sesiones, 10 con carrito, 19 al checkout, 0 compras (el salto de la noche parece de pruebas).
-- Competencia: próxima revisión el 03/12 a las 15:46.
-- Alertas abiertas: 10 (4 P0/P1). Nuevas o con cambio en esta ejecución: 1. Resueltas: 4.
+- Sin cambios desde las 23:46: la campaña XS-003 sigue PAUSADA y no hay nada activo en Meta. Gasto total USD 44,49, 3 checkouts, 0 compras.
+- Tienda 4/11–3/12: 612 sesiones, 10 con carrito, 19 al checkout, 0 compras. Solo la Hidrolavadora XS-003 está activa; tema 'FH 03-12 Ficha y carrito (revisar)'.
+- Competencia: próxima revisión hoy a las 15:46.
+- Alertas abiertas: 10 (4 P0/P1). Nuevas o con cambio en esta ejecución: 0. Resueltas: 0.
 
 ## B. Estado técnico
 
 | Fuente | Estado | Detalle |
 | --- | --- | --- |
-| escalafy | ok | Reporte por campaña (con días) 3/11–2/12 y catálogo: la campaña XS-003 figura PAUSED y no hay ningún objeto activo en la cuenta. Última sincronización de Meta 03/12 02:40 UTC; cifras provisionales desde el 01/12. Desglose por anuncio: el de las 10:40 UTC del 02/12 (sin cambios relevantes). |
-| shopify | ok | Embudo 3/11–2/12, pedidos (0), productos (ScalpCare y Cuadernos Mágicos pasaron a borrador; XS-003 sigue activo), #D1 (OPEN) y tema principal nuevo ('FH 03-12 Ficha y carrito (revisar)', 03/12 00:42 UTC) leídos. |
+| escalafy | ok | Dashboard 4/11–3/12 vs 5/10–3/11, reporte por campaña (con días) y catálogo: campaña XS-003 PAUSED, 0 objetos activos. Última sincronización de Meta 03/12 10:31 UTC; cifras provisionales desde el 01/12. |
+| shopify | ok | Embudo 4/11–3/12, pedidos (0), productos (solo XS-003 activo), #D1 (OPEN) y tema principal ('FH 03-12 Ficha y carrito (revisar)', sin cambios desde 00:42 UTC) leídos. |
 | competencia_web | partial | Sin revisión en esta ejecución; próxima 03/12 15:46 (Microshop, Anyra, genéricos de Amazon). |
 | meta_ad_library | blocked | facebook.com no resuelve desde la nube (política de red). |
 | meta_ads_manager_pixel_facturacion | partial | Activos vía Escalafy (token OK, 2 píxeles 'FLUBBERHOMME PIXEL', 0 páginas, IG 17841447093080625 en 200 creatividades). Estado de revisión de anuncios, facturación y eventos del píxel sin acceso. |
 
-- los últimos días hasta 2026-12-02 todavía pueden cambiar (pedidos tardíos, reexpresión de Meta)
+- los últimos días hasta 2026-12-03 todavía pueden cambiar (pedidos tardíos, reexpresión de Meta)
 - Los presupuestos que informa Escalafy (10.000 y 15.400 ARS diarios) no se pudieron confirmar en Ads Manager; la unidad (pesos o centavos) queda sin verificar.
 - El período previo tiene 1.289 clics en enlace y 0 visitas a la página: esa métrica no se registró entonces, no significa que no hubo visitas (Shopify contó 1.633 sesiones).
 - Shopify reporta la zona horaria como EDT y Escalafy usa la de la organización; las cifras diarias pueden correrse un día.
@@ -34,9 +33,9 @@ Período: 2026-11-03 → 2026-12-02 · comparado con 2026-10-04 → 2026-11-02 �
 - 13/11: la ventana de 30 días (15/10–13/11) ya no tiene gasto en Meta. El hallazgo 'EE. UU. con el peor costo por visita' se cierra por falta de datos en la ventana; la recomendación de no reactivar US sin una venta en LatAm sigue en el plan.
 - 30/11: ejecución de recuperación. Las 40 ejecuciones programadas entre el 17/11 15:46 y el 30/11 07:46 no se procesaron a tiempo (la sesión estuvo inactiva); no hay snapshots de esos 13 días.
 - Escalafy marca como provisionales las cifras de Meta desde el 28/11.
-- 02/12: el período previo (4/10–2/11) no trae agregados al carrito ni checkouts de Meta en el dashboard: quedan como no disponibles.
 - 02/12 15:46: el desglose por anuncio es el de la sincronización de las 10:40 UTC; entre esa hora y las 18:40 UTC la campaña sumó USD 0,03 y 7 impresiones.
 - 02/12 23:46: 612 sesiones, 10 con carrito y 19 al checkout en el período (+56, +3 y +2 desde las 15:46) sin gasto en Meta; coinciden con el cambio de tema y de productos (probablemente pruebas del dueño). No confirmado.
+- 03/12: el período previo (5/10–3/11) no trae agregados al carrito ni checkouts de Meta en el dashboard: quedan como no disponibles.
 - Métricas no disponibles en esta ejecución: frecuencia por anuncio, CTR de enlace nativo de Meta, retención de video 25/50/75/95%, ventana de atribución, estado de revisión de anuncios, estado de facturación, historial de cambios de configuración, desglose por ubicación, dispositivo, edad.
 
 ## C. Rendimiento publicitario
@@ -237,20 +236,16 @@ Nota: las sesiones de Shopify incluyen tráfico orgánico y directo; el paso Met
 
 ## J. Alertas
 
-- **[P1] Tráfico sin ventas: 0 pedidos en 365 días** · ya conocida · detectada 2026-10-17T14:21-03:00 · veces: 100 · confianza alta (hecho) / media (causa) · impacto: Todo gasto en anuncios es improductivo hasta resolverlo. · acción: EXP-001 (compra de prueba) antes de cualquier gasto nuevo; después EXP-002 y EXP-003. · requiere aprobación
-- **[P1] Posible cobro en pesos del monto en dólares con Mercado Pago** · ya conocida · detectada 2026-10-17T23:46-03:00 · veces: 99 · confianza baja · impacto: Bloquea o arruina las ventas en Argentina. · acción: Compra real con Mercado Pago (reembolsable). Si cobra en ARS, desactivarlo. · requiere aprobación
-- **[P1] La política de devoluciones no cumple la Ley 24.240** · ya conocida · detectada 2026-10-17T23:46-03:00 · veces: 99 · confianza alta · impacto: Multas, reclamos y menor conversión. · acción: Publicar la política elegida por la arena (necesita razón social, CUIT y domicilio). · requiere aprobación
-- **[P1] Hay gasto o campañas activas durante la pausa intencional** · ya conocida · detectada 2026-11-30T15:46-03:00 · veces: 8 · confianza alta · impacto: Gasto no aprobado. · acción: Confirmar con el dueño quién lo activó y si estaba aprobado. · requiere aprobación
-- **[P2] La ficha nueva quitó envío, soporte y preguntas frecuentes** · ya conocida · detectada 2026-10-27T23:46-03:00 · veces: 69 · confianza media · impacto: Menor conversión de carrito a compra cuando vuelva el tráfico. · acción: El dueño confirma si esos datos se ven en la página publicada; si no, volver a agregarlos. · requiere aprobación
-- **[P2] La cuenta publicitaria tiene 2 píxeles con el mismo nombre** · ya conocida · detectada 2026-10-28T15:46-03:00 · veces: 67 · confianza media · impacto: Optimización y medición rotas cuando vuelvan las campañas. · acción: En Events Manager: ver cuál de los dos recibe eventos de flubberhomme.com y usar solo ese en los conjuntos. No borrar nada sin revisar. · requiere aprobación
-- **[P2] Campaña XS-003 pausada antes de llegar a los USD 50 de corte** · ya conocida · detectada 2026-11-30T15:46-03:00 · veces: 8 · confianza alta (hecho) / baja (quién la creó) · impacto: Gasto real nuevo; el límite aprobado en la configuración era USD 0 (pausa) o USD 6/día en fase 1. El presupuesto cargado (30.000 ARS/día) supera ese límite. · acción: Antes de reactivar: compra de prueba de punta a punta con la ficha y el carrito nuevos, y presupuesto acorde al límite aprobado (USD 6/día en fase 1) o un límite nuevo que fije el dueño. · requiere aprobación
-- **[P2] El gasto fuerte del 26/11 fue antes de que existiera la ficha activa del producto** · ya conocida · detectada 2026-11-30T15:46-03:00 · veces: 8 · confianza baja · impacto: Explicaría 107 visitas con 1 solo agregado al carrito. · acción: El dueño confirma la URL de destino de los anuncios y abre la ficha desde un celular.
-- **[P2] 3 checkouts de la campaña XS-003, sin compra** · ya conocida · detectada 2026-12-01T15:46-03:00 · veces: 5 · confianza baja · impacto: Si el checkout falla, todo el gasto de la campaña se pierde. · acción: Hacer la compra de prueba (EXP-001) antes de que la campaña llegue a USD 50.
-- **[P2] La tienda quedó con un solo producto activo (Hidrolavadora XS-003) y un tema nuevo** · nueva · detectada 2026-12-02T23:46-03:00 · veces: 1 · confianza alta (hecho) / media (intención) · impacto: Cambia el foco del monitor: los hallazgos y la competencia de ScalpCare dejan de ser prioritarios. · acción: El dueño confirma que XS-003 es el producto principal y que el tema nuevo está listo para clientes. Con eso, el registro de competencia pasa a hidrolavadoras inalámbricas.
-- RESUELTA: La campaña XS-003 gastó USD 29,94 el 01/12: 5 veces el límite diario aprobado (abierta desde 2026-12-01T15:46-03:00)
-- RESUELTA: La campaña XS-003 volvió a frenar: USD 0,20 en el 02/12 con todo activo (abierta desde 2026-11-30T15:46-03:00)
-- RESUELTA: Se cumple la condición de corte: 3 checkouts y 0 compras, a USD 5,51 de los USD 50 (abierta desde 2026-12-01T23:46-03:00)
-- RESUELTA: Producto nuevo publicado con etiqueta de borrador: Cuadernos Mágicos de Caligrafía (México) (abierta desde 2026-10-31T23:46-03:00)
+- **[P1] Tráfico sin ventas: 0 pedidos en 365 días** · ya conocida · detectada 2026-10-17T14:21-03:00 · veces: 101 · confianza alta (hecho) / media (causa) · impacto: Todo gasto en anuncios es improductivo hasta resolverlo. · acción: EXP-001 (compra de prueba) antes de cualquier gasto nuevo; después EXP-002 y EXP-003. · requiere aprobación
+- **[P1] Posible cobro en pesos del monto en dólares con Mercado Pago** · ya conocida · detectada 2026-10-17T23:46-03:00 · veces: 100 · confianza baja · impacto: Bloquea o arruina las ventas en Argentina. · acción: Compra real con Mercado Pago (reembolsable). Si cobra en ARS, desactivarlo. · requiere aprobación
+- **[P1] La política de devoluciones no cumple la Ley 24.240** · ya conocida · detectada 2026-10-17T23:46-03:00 · veces: 100 · confianza alta · impacto: Multas, reclamos y menor conversión. · acción: Publicar la política elegida por la arena (necesita razón social, CUIT y domicilio). · requiere aprobación
+- **[P1] Hay gasto o campañas activas durante la pausa intencional** · ya conocida · detectada 2026-11-30T15:46-03:00 · veces: 9 · confianza alta · impacto: Gasto no aprobado. · acción: Confirmar con el dueño quién lo activó y si estaba aprobado. · requiere aprobación
+- **[P2] La ficha nueva quitó envío, soporte y preguntas frecuentes** · ya conocida · detectada 2026-10-27T23:46-03:00 · veces: 70 · confianza media · impacto: Menor conversión de carrito a compra cuando vuelva el tráfico. · acción: El dueño confirma si esos datos se ven en la página publicada; si no, volver a agregarlos. · requiere aprobación
+- **[P2] La cuenta publicitaria tiene 2 píxeles con el mismo nombre** · ya conocida · detectada 2026-10-28T15:46-03:00 · veces: 68 · confianza media · impacto: Optimización y medición rotas cuando vuelvan las campañas. · acción: En Events Manager: ver cuál de los dos recibe eventos de flubberhomme.com y usar solo ese en los conjuntos. No borrar nada sin revisar. · requiere aprobación
+- **[P2] Campaña XS-003 pausada antes de llegar a los USD 50 de corte** · ya conocida · detectada 2026-11-30T15:46-03:00 · veces: 9 · confianza alta (hecho) / baja (quién la creó) · impacto: Gasto real nuevo; el límite aprobado en la configuración era USD 0 (pausa) o USD 6/día en fase 1. El presupuesto cargado (30.000 ARS/día) supera ese límite. · acción: Antes de reactivar: compra de prueba de punta a punta con la ficha y el carrito nuevos, y presupuesto acorde al límite aprobado (USD 6/día en fase 1) o un límite nuevo que fije el dueño. · requiere aprobación
+- **[P2] El gasto fuerte del 26/11 fue antes de que existiera la ficha activa del producto** · ya conocida · detectada 2026-11-30T15:46-03:00 · veces: 9 · confianza baja · impacto: Explicaría 107 visitas con 1 solo agregado al carrito. · acción: El dueño confirma la URL de destino de los anuncios y abre la ficha desde un celular.
+- **[P2] 3 checkouts de la campaña XS-003, sin compra** · ya conocida · detectada 2026-12-01T15:46-03:00 · veces: 6 · confianza baja · impacto: Si el checkout falla, todo el gasto de la campaña se pierde. · acción: Hacer la compra de prueba (EXP-001) antes de que la campaña llegue a USD 50.
+- **[P2] La tienda quedó con un solo producto activo (Hidrolavadora XS-003) y un tema nuevo** · ya conocida · detectada 2026-12-02T23:46-03:00 · veces: 2 · confianza alta (hecho) / media (intención) · impacto: Cambia el foco del monitor: los hallazgos y la competencia de ScalpCare dejan de ser prioritarios. · acción: El dueño confirma que XS-003 es el producto principal y que el tema nuevo está listo para clientes. Con eso, el registro de competencia pasa a hidrolavadoras inalámbricas.
 
 ## K. Decisiones pendientes (requieren aprobación expresa)
 
@@ -263,10 +258,10 @@ Nota: las sesiones de Shopify incluyen tráfico orgánico y directo; el paso Met
 
 ## L. Estado de la ejecución
 
-- Inicio: 2026-12-02T23:46:41-03:00 · Fin del análisis: 2026-12-02T23:47:37-03:00
-- Completado: Escalafy: reporte por campaña y catálogo (0 activos)
+- Inicio: 2026-12-03T07:46:57-03:00 · Fin del análisis: 2026-12-03T07:47:27-03:00
+- Completado: Escalafy: dashboard, reporte por campaña y catálogo (0 activos)
 - Completado: Shopify: embudo, pedidos (0), productos, #D1 (OPEN) y tema principal
 - Parcial: Competencia: no toca en esta ejecución (próxima 03/12 15:46)
 - Falló: Biblioteca de anuncios de Meta: bloqueada por la red
-- Próxima ejecución programada: 2026-12-03 07:46 (America/Argentina/Buenos_Aires) — tarea trig_01W98gbW1v5HysUuvdqXiFXe
-- Snapshot: data/snapshots/2026-12-02T23-46-03-00.json
+- Próxima ejecución programada: 2026-12-03 15:46 (America/Argentina/Buenos_Aires) — tarea trig_01W98gbW1v5HysUuvdqXiFXe
+- Snapshot: data/snapshots/2026-12-03T07-46-03-00.json
