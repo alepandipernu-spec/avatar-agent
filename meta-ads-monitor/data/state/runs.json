@@ -1654,5 +1654,28 @@
       "meta_ad_library": "blocked",
       "meta_ads_manager_pixel_facturacion": "partial"
     }
+  },
+  {
+    "run_id": "2026-12-02T23:46-03:00",
+    "started_at": "2026-12-02T23:46:41-03:00",
+    "finished_at": "2026-12-02T23:47:37-03:00",
+    "report": "2026-12-02T23-46-03-00.md",
+    "alerts_open": 10,
+    "alerts_notify": [
+      "[P2] La tienda quedó con un solo producto activo (Hidrolavadora XS-003) y un tema nuevo (nueva)"
+    ],
+    "resolved": [
+      "La campaña XS-003 gastó USD 29,94 el 01/12: 5 veces el límite diario aprobado",
+      "La campaña XS-003 volvió a frenar: USD 0,20 en el 02/12 con todo activo",
+      "Se cumple la condición de corte: 3 checkouts y 0 compras, a USD 5,51 de los USD 50",
+      "Producto nuevo publicado con etiqueta de borrador: Cuadernos Mágicos de Caligrafía (México)"
+    ],
+    "sources": {
+      "escalafy": "ok",
+      "shopify": "ok",
+      "competencia_web": "partial",
+      "meta_ad_library": "blocked",
+      "meta_ads_manager_pixel_facturacion": "partial"
+    }
   }
 ]
