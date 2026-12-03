@@ -225,9 +225,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-17T14:21-03:00",
-    "occurrences": 101,
+    "occurrences": 102,
     "status": "abierta",
-    "last_seen": "2026-12-03T07:46-03:00"
+    "last_seen": "2026-12-03T15:46-03:00"
   },
   "d26d8144ca22": {
     "key": "trust-guarantee-gap",
@@ -308,29 +308,29 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-17T23:46-03:00",
-    "occurrences": 100,
+    "occurrences": 101,
     "status": "abierta",
-    "last_seen": "2026-12-03T07:46-03:00"
+    "last_seen": "2026-12-03T15:46-03:00"
   },
   "22f9e5d57bc7": {
     "key": "refund-policy-legal",
     "category": "debilidad",
-    "priority": "P1",
-    "title": "La política de devoluciones no cumple la Ley 24.240",
-    "evidence": "Excluye productos abiertos o usados, cobra el envío de vuelta y limita fallas a 72 h. La ley da 10 días de arrepentimiento sin costo (art. 34, CCyC 1115) y 6 meses de garantía (art. 11). Falta el Botón de Arrepentimiento (Disp. 954/2025). 27/10 19:37: la ficha ya no menciona garantía, fallas ni devoluciones; la política publicada sigue siendo la del 31/08.",
-    "diagnosis": "Riesgo legal y de confianza; los competidores ofrecen 6–12 meses.",
-    "confidence": "alta",
-    "impact": "Multas, reclamos y menor conversión.",
-    "action": "Publicar la política elegida por la arena (necesita razón social, CUIT y domicilio).",
+    "priority": "P2",
+    "title": "Políticas reescritas para la XS-003 (03/12); falta identificar al vendedor",
+    "evidence": "03/12 00:36–00:38 UTC: se reescribieron Envío (depósito en EE. UU., 1–3 días de preparación + 2–5 de tránsito, gratis desde USD 70), Reembolso (30 días desde la entrega, producto sin uso y con sellos, el cliente paga el envío de regreso, aviso de defectos en 72 h), Términos y Aviso legal (uso seguro de la XS-003, leyes de Argentina y, para EE. UU., las federales y estatales). No figuran razón social ni identificación fiscal del vendedor; Contacto y Privacidad no cambiaron.",
+    "diagnosis": "HECHO: las políticas ya no son de ScalpCare y están alineadas con la venta en EE. UU. INFERENCIA: el pedido de 'sin uso y con sellos intactos' para devolver puede chocar con normas de consumo que dan derecho a arrepentimiento aunque el producto se haya abierto. No es asesoramiento legal.",
+    "confidence": "alta (hecho) / baja (riesgo legal)",
+    "impact": "Menor que antes: las políticas existen y son coherentes con el producto.",
+    "action": "Revisar con un profesional si hace falta identificar al vendedor y suavizar la condición de 'sin uso'.",
     "needs_approval": true,
     "fingerprint": "22f9e5d57bc7",
     "source": "analista",
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-17T23:46-03:00",
-    "occurrences": 100,
+    "occurrences": 101,
     "status": "abierta",
-    "last_seen": "2026-12-03T07:46-03:00"
+    "last_seen": "2026-12-03T15:46-03:00"
   },
   "58ac1ee3d240": {
     "fingerprint": "58ac1ee3d240",
@@ -370,8 +370,9 @@
     "object": "",
     "first_seen": "2026-10-27T23:46-03:00",
     "occurrences": 70,
-    "status": "abierta",
-    "last_seen": "2026-12-03T07:46-03:00"
+    "status": "resuelta",
+    "last_seen": "2026-12-03T07:46-03:00",
+    "resolved_at": "2026-12-03T15:46-03:00"
   },
   "d3edac1cbdb0": {
     "key": "duplicate-pixels",
@@ -389,9 +390,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-28T15:46-03:00",
-    "occurrences": 68,
+    "occurrences": 69,
     "status": "abierta",
-    "last_seen": "2026-12-03T07:46-03:00"
+    "last_seen": "2026-12-03T15:46-03:00"
   },
   "b354b77a1305": {
     "key": "new-product-cuadernos-live",
@@ -451,9 +452,9 @@
     "value": 44.4916,
     "source": "regla",
     "first_seen": "2026-11-30T15:46-03:00",
-    "occurrences": 9,
+    "occurrences": 10,
     "status": "abierta",
-    "last_seen": "2026-12-03T07:46-03:00"
+    "last_seen": "2026-12-03T15:46-03:00"
   },
   "d56fc470fb93": {
     "key": "xs003-campaign-launched",
@@ -471,9 +472,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-11-30T15:46-03:00",
-    "occurrences": 9,
+    "occurrences": 10,
     "status": "abierta",
-    "last_seen": "2026-12-03T07:46-03:00"
+    "last_seen": "2026-12-03T15:46-03:00"
   },
   "44100ed85541": {
     "key": "xs003-delivery-stalled",
@@ -512,9 +513,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-11-30T15:46-03:00",
-    "occurrences": 9,
+    "occurrences": 10,
     "status": "abierta",
-    "last_seen": "2026-12-03T07:46-03:00"
+    "last_seen": "2026-12-03T15:46-03:00"
   },
   "39d6e568dddd": {
     "fingerprint": "39d6e568dddd",
@@ -595,9 +596,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-01T15:46-03:00",
-    "occurrences": 6,
+    "occurrences": 7,
     "status": "abierta",
-    "last_seen": "2026-12-03T07:46-03:00"
+    "last_seen": "2026-12-03T15:46-03:00"
   },
   "284cb2283d7b": {
     "key": "xs003-stop-rule-reached",
@@ -636,8 +637,8 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-02T23:46-03:00",
-    "occurrences": 2,
+    "occurrences": 3,
     "status": "abierta",
-    "last_seen": "2026-12-03T07:46-03:00"
+    "last_seen": "2026-12-03T15:46-03:00"
   }
 }
