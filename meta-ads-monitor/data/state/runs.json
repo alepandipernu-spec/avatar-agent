@@ -1750,5 +1750,23 @@
       "meta_ad_library": "blocked",
       "meta_ads_manager_pixel_facturacion": "partial"
     }
+  },
+  {
+    "run_id": "2026-12-04T15:46-03:00",
+    "started_at": "2026-12-04T15:47:31-03:00",
+    "finished_at": "2026-12-04T15:48:10-03:00",
+    "report": "2026-12-04T15-46-03-00.md",
+    "alerts_open": 12,
+    "alerts_notify": [
+      "[P2] La XS-003 volvió a frenar el 04/12 con todo activo (reabierta)"
+    ],
+    "resolved": [],
+    "sources": {
+      "escalafy": "ok",
+      "shopify": "ok",
+      "competencia_web": "partial",
+      "meta_ad_library": "blocked",
+      "meta_ads_manager_pixel_facturacion": "partial"
+    }
   }
 ]
