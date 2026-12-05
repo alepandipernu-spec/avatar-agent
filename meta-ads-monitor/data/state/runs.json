@@ -1784,5 +1784,23 @@
       "meta_ad_library": "blocked",
       "meta_ads_manager_pixel_facturacion": "partial"
     }
+  },
+  {
+    "run_id": "2026-12-05T07:46-03:00",
+    "started_at": "2026-12-05T07:47:24-03:00",
+    "finished_at": "2026-12-05T07:48:17-03:00",
+    "report": "2026-12-05T07-46-03-00.md",
+    "alerts_open": 13,
+    "alerts_notify": [
+      "[P2] Tres productos nuevos publicados sin costo cargado ni compra de prueba (nueva)"
+    ],
+    "resolved": [],
+    "sources": {
+      "escalafy": "ok",
+      "shopify": "partial",
+      "competencia_web": "partial",
+      "meta_ad_library": "blocked",
+      "meta_ads_manager_pixel_facturacion": "partial"
+    }
   }
 ]
