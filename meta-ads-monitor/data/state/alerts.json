@@ -5,19 +5,19 @@
     "object": "account",
     "priority": "P1",
     "category": "debilidad",
-    "title": "USD 56.84 gastados en el período sin compras",
-    "evidence": "Gasto Meta USD 56.84; compras Shopify 0; compras atribuidas por Meta 0.",
+    "title": "USD 67.12 gastados en el período sin compras",
+    "evidence": "Gasto Meta USD 67.12; compras Shopify 0; compras atribuidas por Meta 0.",
     "diagnosis": "El embudo no llega a compra. No alcanza para culpar al anuncio: también pueden fallar oferta, precio, confianza o checkout.",
     "confidence": "media",
     "impact": "Gasto sin retorno verificable.",
     "action": "Antes de reactivar gasto, probar el checkout de punta a punta y revisar la oferta (ver experimentos).",
     "needs_approval": false,
-    "value": 56.8351,
+    "value": 67.1215,
     "source": "regla",
     "first_seen": "2026-12-03T23:46-03:00",
-    "occurrences": 5,
+    "occurrences": 6,
     "status": "abierta",
-    "last_seen": "2026-12-05T07:46-03:00"
+    "last_seen": "2026-12-05T15:46-03:00"
   },
   "8e71a9a45d79": {
     "fingerprint": "8e71a9a45d79",
@@ -224,9 +224,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-17T14:21-03:00",
-    "occurrences": 107,
+    "occurrences": 108,
     "status": "abierta",
-    "last_seen": "2026-12-05T07:46-03:00"
+    "last_seen": "2026-12-05T15:46-03:00"
   },
   "d26d8144ca22": {
     "key": "trust-guarantee-gap",
@@ -307,9 +307,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-17T23:46-03:00",
-    "occurrences": 106,
+    "occurrences": 107,
     "status": "abierta",
-    "last_seen": "2026-12-05T07:46-03:00"
+    "last_seen": "2026-12-05T15:46-03:00"
   },
   "22f9e5d57bc7": {
     "key": "refund-policy-legal",
@@ -327,9 +327,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-17T23:46-03:00",
-    "occurrences": 106,
+    "occurrences": 107,
     "status": "abierta",
-    "last_seen": "2026-12-05T07:46-03:00"
+    "last_seen": "2026-12-05T15:46-03:00"
   },
   "58ac1ee3d240": {
     "fingerprint": "58ac1ee3d240",
@@ -389,9 +389,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-28T15:46-03:00",
-    "occurrences": 74,
+    "occurrences": 75,
     "status": "abierta",
-    "last_seen": "2026-12-05T07:46-03:00"
+    "last_seen": "2026-12-05T15:46-03:00"
   },
   "b354b77a1305": {
     "key": "new-product-cuadernos-live",
@@ -442,18 +442,18 @@
     "priority": "P1",
     "category": "anomalia",
     "title": "Hay gasto o campañas activas durante la pausa intencional",
-    "evidence": "Pausa decidida el 2026-10-17. Campañas activas: 1. Gasto desde esa fecha: USD 56.84.",
+    "evidence": "Pausa decidida el 2026-10-17. Campañas activas: 1. Gasto desde esa fecha: USD 67.12.",
     "diagnosis": "Alguien reactivó algo o hay una campaña que no se pausó. Contradice la decisión del dueño.",
     "confidence": "alta",
     "impact": "Gasto no aprobado.",
     "action": "Confirmar con el dueño quién lo activó y si estaba aprobado.",
     "needs_approval": true,
-    "value": 56.835100000000004,
+    "value": 67.1215,
     "source": "regla",
     "first_seen": "2026-11-30T15:46-03:00",
-    "occurrences": 15,
+    "occurrences": 16,
     "status": "abierta",
-    "last_seen": "2026-12-05T07:46-03:00"
+    "last_seen": "2026-12-05T15:46-03:00"
   },
   "d56fc470fb93": {
     "key": "xs003-campaign-launched",
@@ -471,16 +471,16 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-11-30T15:46-03:00",
-    "occurrences": 15,
+    "occurrences": 16,
     "status": "abierta",
-    "last_seen": "2026-12-05T07:46-03:00"
+    "last_seen": "2026-12-05T15:46-03:00"
   },
   "44100ed85541": {
     "key": "xs003-delivery-stalled",
     "category": "anomalia",
     "priority": "P2",
     "title": "La XS-003 volvió a frenar el 04/12 con todo activo",
-    "evidence": "04/12 completo (sincronización 05/12 10:30 UTC): USD 0,25, 51 impresiones, 1 clic en enlace; sin fila del 05/12 todavía. Campaña, conjunto y 21 anuncios en ACTIVE. Patrón: días de gasto fuerte (26/11, 01/12, 03/12) seguidos de días casi sin entrega (27–29/11, 02/12, 04/12).",
+    "evidence": "05/12 hasta las 18:40 UTC: volvió a entregar (USD 10,29, 1.343 impresiones). Patrón: días de gasto fuerte (26/11, 01/12, 03/12, 05/12) alternados con días casi sin entrega (27–29/11, 02/12, 04/12). Campaña, conjunto y 21 anuncios en ACTIVE.",
     "diagnosis": "HIPÓTESIS (sin verificar desde la nube): límite de gasto de la cuenta, problema de pago o anuncios en revisión. El patrón de un día sí y uno no sugiere un límite o un cobro pendiente.",
     "confidence": "media",
     "impact": "La entrega intermitente impide que Meta aprenda y concentra el gasto en pocos días.",
@@ -491,9 +491,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-04T15:46-03:00",
-    "occurrences": 3,
+    "occurrences": 4,
     "status": "abierta",
-    "last_seen": "2026-12-05T07:46-03:00"
+    "last_seen": "2026-12-05T15:46-03:00"
   },
   "e58d86f6bb82": {
     "key": "xs003-landing-before-product",
@@ -511,9 +511,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-11-30T15:46-03:00",
-    "occurrences": 15,
+    "occurrences": 16,
     "status": "abierta",
-    "last_seen": "2026-12-05T07:46-03:00"
+    "last_seen": "2026-12-05T15:46-03:00"
   },
   "39d6e568dddd": {
     "fingerprint": "39d6e568dddd",
@@ -594,9 +594,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-01T15:46-03:00",
-    "occurrences": 12,
+    "occurrences": 13,
     "status": "abierta",
-    "last_seen": "2026-12-05T07:46-03:00"
+    "last_seen": "2026-12-05T15:46-03:00"
   },
   "284cb2283d7b": {
     "key": "xs003-stop-rule-reached",
@@ -624,7 +624,7 @@
     "category": "anomalia",
     "priority": "P2",
     "title": "La tienda pasó de un solo producto (XS-003) a cuatro activos, con un tema nuevo",
-    "evidence": "02/12 22:50 UTC: 'ScalpCare Pro™ — Masajeador capilar eléctrico con depósito' y 'Cuadernos Mágicos de Caligrafía' pasaron a DRAFT. 03/12 01:01 UTC: se guardó la ficha 'Hidrolavadora inalámbrica XS-003' (USD 99,90, sin precio tachado). 03/12 00:42 UTC: tema principal nuevo 'FH 03-12 Ficha y carrito (revisar)'. 05/12 04:29 UTC: se publicaron tres productos nuevos (dos cámaras y un rizador).",
+    "evidence": "02/12 22:50 UTC: 'ScalpCare Pro™ — Masajeador capilar eléctrico con depósito' y 'Cuadernos Mágicos de Caligrafía' pasaron a DRAFT. 03/12 01:01 UTC: se guardó la ficha 'Hidrolavadora inalámbrica XS-003' (USD 99,90, sin precio tachado). 03/12 00:42 UTC: tema principal nuevo 'FH 03-12 Ficha y carrito (revisar)'. 05/12 04:29 UTC: se publicaron tres productos nuevos (dos cámaras y un rizador). 05/12 14:52 UTC: nuevo tema principal 'FH 05-12 Productos aparte (revisar)'.",
     "diagnosis": "INFERENCIA: el dueño concentró la tienda en la hidrolavadora y está rehaciendo la ficha y el carrito. El nombre del tema dice 'revisar': puede estar publicado antes de terminar de revisarlo. La política de devoluciones y los datos legales pendientes siguen aplicando al producto nuevo.",
     "confidence": "alta (hecho) / media (intención)",
     "impact": "Cambia el foco del monitor: los hallazgos y la competencia de ScalpCare dejan de ser prioritarios.",
@@ -635,9 +635,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-02T23:46-03:00",
-    "occurrences": 8,
+    "occurrences": 9,
     "status": "abierta",
-    "last_seen": "2026-12-05T07:46-03:00"
+    "last_seen": "2026-12-05T15:46-03:00"
   },
   "9f10c7ff6716": {
     "fingerprint": "9f10c7ff6716",
@@ -665,7 +665,7 @@
     "category": "anomalia",
     "priority": "P1",
     "title": "XS-003 activa otra vez y ya pasó los USD 50 de la regla de corte, sin compras",
-    "evidence": "Gasto total de la campaña: USD 56,84 (03/12: USD 12,10, 47 visitas, 1 agregado al carrito, 0 checkouts; 04/12 hasta las 18:30 UTC: USD 0,25, 29.595 de 30.000 ARS sin gastar). Acumulado: 288 visitas, 6 agregados al carrito, 3 checkouts, 0 compras. Regla: 'USD 50 con ≥ 3 checkouts y 0 compras → pausar y revisar checkout/pago'.",
+    "evidence": "Gasto total de la campaña: USD 67,12 (05/12 hasta las 18:40 UTC: USD 10,29, 19 visitas, 0 agregados al carrito). Acumulado: 307 visitas, 6 agregados al carrito, 3 checkouts, 0 compras. Supera en USD 17,12 la regla 'USD 50 con ≥ 3 checkouts y 0 compras → pausar y revisar checkout/pago'.",
     "diagnosis": "HECHO: la condición de la regla de corte se cumple completa. INFERENCIA: si el dueño cambió ficha, carrito y políticas, puede querer probar la versión nueva; aun así la compra de prueba sigue sin hacerse y no hay ninguna venta en el historial de la tienda.",
     "confidence": "alta",
     "impact": "Cada día activa suma hasta ~USD 30 sin evidencia de que el checkout funcione.",
@@ -676,16 +676,16 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-03T23:46-03:00",
-    "occurrences": 5,
+    "occurrences": 6,
     "status": "abierta",
-    "last_seen": "2026-12-05T07:46-03:00"
+    "last_seen": "2026-12-05T15:46-03:00"
   },
   "34529f3ce201": {
     "key": "new-products-published-dec05",
     "category": "anomalia",
     "priority": "P2",
     "title": "Tres productos nuevos publicados sin costo cargado ni compra de prueba",
-    "evidence": "05/12 04:29 UTC: 'Retro Screen-Free Digital Camera' (USD 69,90), 'Kids Digital Camera 1080P HD' (USD 59,90) y 'Cordless Automatic Hair Curler' (USD 49,90) pasaron a ACTIVE y están publicados en la tienda online. Sin costo unitario en Shopify, sin seguimiento de inventario (0 unidades). Ningún anuncio de Meta apunta a ellos todavía.",
+    "evidence": "05/12 04:29 UTC: 'Retro Screen-Free Digital Camera' (USD 69,90), 'Kids Digital Camera 1080P HD' (USD 59,90) y 'Cordless Automatic Hair Curler' (USD 49,90) pasaron a ACTIVE y están publicados en la tienda online. Sin costo unitario en Shopify, sin seguimiento de inventario (0 unidades). Ningún anuncio de Meta apunta a ellos todavía. 05/12 ~13:00 UTC: la cámara retro y el rizador se volvieron a editar; siguen sin costo.",
     "diagnosis": "INFERENCIA: el dueño amplía el catálogo más allá de la XS-003. Sin costo cargado, Escalafy calculará margen y ganancia inflados si se venden; no hay evidencia de compra de prueba ni de proveedor confirmado.",
     "confidence": "alta (hecho) / media (intención)",
     "impact": "Riesgo de margen mal medido y de vender sin poder cumplir (envío, plazos, política) si llegan pedidos.",
@@ -696,8 +696,28 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-05T07:46-03:00",
+    "occurrences": 2,
+    "status": "abierta",
+    "last_seen": "2026-12-05T15:46-03:00"
+  },
+  "13c98d1e567f": {
+    "fingerprint": "13c98d1e567f",
+    "rule": "daily_spend_spike",
+    "object": "2026-12-05",
+    "priority": "P0",
+    "category": "anomalia",
+    "title": "Gasto del 2026-12-05 muy por encima de lo habitual",
+    "evidence": "USD 10.29 vs mediana USD 1.81.",
+    "diagnosis": "Cambio de presupuesto o campaña nueva.",
+    "confidence": "alta",
+    "impact": "Gasto no previsto.",
+    "action": "Verificar cambios recientes en Ads Manager.",
+    "needs_approval": true,
+    "value": 10.2864,
+    "source": "regla",
+    "first_seen": "2026-12-05T15:46-03:00",
     "occurrences": 1,
     "status": "abierta",
-    "last_seen": "2026-12-05T07:46-03:00"
+    "last_seen": "2026-12-05T15:46-03:00"
   }
 }
