@@ -1,25 +1,26 @@
-# Flubberhome · Meta Ads Monitor · 2026-12-05T23:46-03:00
+# Flubberhome · Meta Ads Monitor · 2026-12-06T07:46-03:00
 
-Período: 2026-11-06 → 2026-12-05 · comparado con 2026-10-07 → 2026-11-05 · moneda USD · zona America/Argentina/Buenos_Aires · modo read_only
+Período: 2026-11-07 → 2026-12-06 · comparado con 2026-10-08 → 2026-11-06 · moneda USD · zona America/Argentina/Buenos_Aires · modo read_only
 
 ## A. Resumen ejecutivo
 
-- La XS-003 cerró el 05/12 con USD 13,65 (más del doble de los USD 6/día aprobados), 31 visitas y 0 agregados al carrito. Total USD 70,48, 3 checkouts, 0 compras: USD 20 por encima de la regla de corte.
-- Tienda sin cambios desde las 15:46: tema 'FH 05-12 Productos aparte (revisar)', 4 productos activos (3 sin costo cargado), 0 pedidos.
-- Competencia: próxima revisión el 06/12 a las 15:46.
-- Alertas abiertas: 14 (6 P0/P1). Nuevas o con cambio en esta ejecución: 1. Resueltas: 0.
+- La XS-003 cerró el 05/12 con USD 13,65 (casi todo en el anuncio 'Patio · ES · Video', sin agregados al carrito). Total USD 70,48, 3 checkouts, 0 compras: USD 20 por encima de la regla de corte. Sin datos del 06/12 todavía.
+- 30 días vs los 30 anteriores: gasto USD 70,48 vs 64,51; visitas 319 vs 284; ventas 0 en ambos.
+- Tienda sin cambios: tema 'FH 05-12 Productos aparte (revisar)', 4 productos activos (3 sin costo cargado), 0 pedidos. El embudo de sesiones sigue sin poder leerse.
+- Competencia: revisión hoy a las 15:46.
+- Alertas abiertas: 13 (5 P0/P1). Nuevas o con cambio en esta ejecución: 0. Resueltas: 1.
 
 ## B. Estado técnico
 
 | Fuente | Estado | Detalle |
 | --- | --- | --- |
-| escalafy | ok | Reporte por campaña (con días) 6/11–5/12 y catálogo (XS-003 ACTIVE, 7.554,85 de 30.000 ARS sin gastar del 05/12). Última sincronización de Meta 06/12 02:40 UTC; cifras provisionales desde el 04/12. Desglose por anuncio: el de las 10:30 UTC del 05/12. |
-| shopify | partial | Pedidos (0), productos (sin cambios desde las 15:46; 3 productos nuevos activos sin costo), políticas, #D1 (OPEN) y tema principal 'FH 05-12 Productos aparte (revisar)' (sin cambios desde 14:52 UTC) leídos. El embudo de sesiones sigue sin poder leerse. |
+| escalafy | ok | Dashboard 7/11–6/12 vs 8/10–6/11, reporte por campaña (con días), por anuncio y catálogo (XS-003 ACTIVE, 30.000 ARS diarios). Última sincronización de Meta 06/12 10:30 UTC; sin fila del 06/12 todavía; cifras provisionales desde el 04/12. |
+| shopify | partial | Pedidos (0), productos (sin cambios: XS-003 + 3 productos nuevos activos sin costo), políticas, #D1 (OPEN) y tema principal 'FH 05-12 Productos aparte (revisar)' (sin cambios) leídos. El embudo de sesiones sigue sin poder leerse. |
 | competencia_web | partial | Sin revisión en esta ejecución; próxima 06/12 15:46 (Microshop, Anyra, genéricos de Amazon). |
 | meta_ad_library | blocked | facebook.com no resuelve desde la nube (política de red). |
 | meta_ads_manager_pixel_facturacion | partial | Activos vía Escalafy (token OK, 2 píxeles 'FLUBBERHOMME PIXEL', 0 páginas, IG 17841447093080625 en 200 creatividades). Estado de revisión de anuncios, facturación y eventos del píxel sin acceso. |
 
-- los últimos días hasta 2026-12-05 todavía pueden cambiar (pedidos tardíos, reexpresión de Meta)
+- los últimos días hasta 2026-12-06 todavía pueden cambiar (pedidos tardíos, reexpresión de Meta)
 - Los presupuestos que informa Escalafy (10.000 y 15.400 ARS diarios) no se pudieron confirmar en Ads Manager; la unidad (pesos o centavos) queda sin verificar.
 - El período previo tiene 1.289 clics en enlace y 0 visitas a la página: esa métrica no se registró entonces, no significa que no hubo visitas (Shopify contó 1.633 sesiones).
 - Shopify reporta la zona horaria como EDT y Escalafy usa la de la organización; las cifras diarias pueden correrse un día.
@@ -36,32 +37,31 @@ Período: 2026-11-06 → 2026-12-05 · comparado con 2026-10-07 → 2026-11-05 �
 - 02/12 15:46: el desglose por anuncio es el de la sincronización de las 10:40 UTC; entre esa hora y las 18:40 UTC la campaña sumó USD 0,03 y 7 impresiones.
 - 02/12 23:46: 612 sesiones, 10 con carrito y 19 al checkout en el período (+56, +3 y +2 desde las 15:46) sin gasto en Meta; coinciden con el cambio de tema y de productos (probablemente pruebas del dueño). No confirmado.
 - 04/12 23:46: embudo de Shopify no disponible (herramienta de analítica sin conectar); sesiones, carritos y checkouts quedan como no disponibles en esta ejecución.
-- 05/12: el período previo (7/10–5/11) no trae agregados al carrito ni checkouts de Meta en el dashboard: quedan como no disponibles.
-- 05/12 23:46: embudo de Shopify no disponible por cuarta ejecución seguida; sesiones quedan como no disponibles.
-- 05/12 23:46: el desglose por anuncio es el de las 10:30 UTC del 05/12 (antes del gasto del día); la campaña sumó después USD 13,65.
+- 06/12: el período previo (8/10–6/11) no trae agregados al carrito ni checkouts de Meta en el dashboard: quedan como no disponibles.
+- 06/12 07:46: embudo de Shopify no disponible por quinta ejecución seguida; sesiones de ambos períodos quedan como no disponibles.
 - Métricas no disponibles en esta ejecución: frecuencia por anuncio, CTR de enlace nativo de Meta, retención de video 25/50/75/95%, ventana de atribución, estado de revisión de anuncios, estado de facturación, historial de cambios de configuración, desglose por ubicación, dispositivo, edad.
 
 ## C. Rendimiento publicitario
 
 | Métrica | Actual | Anterior | Cambio |
 | --- | --- | --- | --- |
-| Gasto | USD 70.48 | USD 70.43 | +0% |
-| Impresiones | 20,592 | 5,129 | +301% |
-| Alcance (suma diaria) | 19,161 | 4,532 | +323% |
-| Clics (todos) | 396 | 433 | -9% |
-| Clics en enlace | 376 | 347 | +8% |
-| Visitas a la página | 319 | 288 | +11% |
-| Reproducciones 3 s | 778 | 2,079 | -63% |
-| ThruPlays | 368 | 675 | -45% |
+| Gasto | USD 70.48 | USD 64.51 | +9% |
+| Impresiones | 20,592 | 5,020 | +310% |
+| Alcance (suma diaria) | 19,161 | 4,430 | +333% |
+| Clics (todos) | 396 | 429 | -8% |
+| Clics en enlace | 376 | 343 | +10% |
+| Visitas a la página | 319 | 284 | +12% |
+| Reproducciones 3 s | 778 | 2,051 | -62% |
+| ThruPlays | 368 | 669 | -45% |
 | Agregados al carrito (Meta) | 6 | no disponible | sin comparación |
 | Inicios de pago (Meta) | 3 | no disponible | sin comparación |
 | Compras atribuidas (Meta) | 0 | 0 | sin comparación |
 | Valor de compras (Meta) | USD 0.00 | USD 0.00 | sin comparación |
-| CPM | USD 3.42 | USD 13.73 | -75% |
-| CTR de enlace | 1.83% | 6.77% | -73% |
-| CTR total (todos los clics) | 1.92% | 8.44% | -77% |
-| CPC de enlace | USD 0.19 | USD 0.20 | -8% |
-| Costo por visita a la página | USD 0.22 | USD 0.24 | -10% |
+| CPM | USD 3.42 | USD 12.85 | -73% |
+| CTR de enlace | 1.83% | 6.83% | -73% |
+| CTR total (todos los clics) | 1.92% | 8.55% | -77% |
+| CPC de enlace | USD 0.19 | USD 0.19 | -0% |
+| Costo por visita a la página | USD 0.22 | USD 0.23 | -3% |
 | Frecuencia | 1.07 | 1.13 | -5% |
 | CPA (compras Meta) | no disponible | no disponible | sin comparación |
 | ROAS atribuido | 0.00 | 0.00 | sin comparación |
@@ -71,25 +71,25 @@ Por anuncio (ordenado por gasto):
 | Anuncio | Estado | Gasto | Impr. | CPM | CTR enlace | Clics enlace | LPV | LPV/clic | Costo/LPV |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Patio · ES · Imagen - Copia 1 | active | USD 18.47 | 4,955 | USD 3.73 | 1.37% | 68 | 62 | 91.18% | USD 0.30 |
+| Patio · ES · Video | active | USD 14.90 | 1,940 | USD 7.68 | 2.16% | 42 | 34 | 80.95% | USD 0.44 |
 | Auto · EN · Imagen | active | USD 7.29 | 3,580 | USD 2.04 | 2.23% | 80 | 72 | 90.00% | USD 0.10 |
 | Patio · ES · Imagen | active | USD 5.52 | 943 | USD 5.85 | 2.76% | 26 | 20 | 76.92% | USD 0.28 |
-| Patio · ES · Video | active | USD 4.85 | 966 | USD 5.02 | 2.17% | 21 | 17 | 80.95% | USD 0.29 |
-| Boquilla · EN · Imagen | active | USD 4.52 | 1,112 | USD 4.06 | 2.61% | 29 | 21 | 72.41% | USD 0.22 |
-| Patio · EN · Video | active | USD 3.17 | 2,075 | USD 1.53 | 0.96% | 20 | 19 | 95.00% | USD 0.17 |
-| Boquilla · EN · Imagen - Copia 1 | active | USD 2.35 | 879 | USD 2.68 | 1.71% | 15 | 14 | 93.33% | USD 0.17 |
+| Boquilla · EN · Imagen | active | USD 4.87 | 1,228 | USD 3.97 | 2.61% | 32 | 24 | 75.00% | USD 0.20 |
+| Patio · EN · Video | active | USD 3.17 | 2,078 | USD 1.53 | 0.96% | 20 | 19 | 95.00% | USD 0.17 |
+| Auto · ES · Imagen | active | USD 2.91 | 1,024 | USD 2.84 | 2.05% | 21 | 19 | 90.48% | USD 0.15 |
+| Boquilla · EN · Imagen - Copia 1 | active | USD 2.35 | 880 | USD 2.68 | 1.70% | 15 | 14 | 93.33% | USD 0.17 |
 | Patio · EN · Imagen - Copia 1 | active | USD 2.31 | 1,218 | USD 1.89 | 0.33% | 4 | 3 | 75.00% | USD 0.77 |
+| Boquilla · EN · Imagen - Copia | active | USD 1.50 | 221 | USD 6.78 | 6.33% | 14 | 8 | 57.14% | USD 0.19 |
 | Boquilla · ES · Imagen | active | USD 1.32 | 619 | USD 2.14 | 1.78% | 11 | 11 | 100.00% | USD 0.12 |
 | Boquilla · ES · Imagen - Copia 1 | active | USD 1.19 | 273 | USD 4.35 | 2.56% | 7 | 7 | 100.00% | USD 0.17 |
 | Auto · ES · Video | active | USD 0.96 | 271 | USD 3.53 | 1.48% | 4 | 4 | 100.00% | USD 0.24 |
 | Boquilla · ES · Video | active | USD 0.84 | 199 | USD 4.21 | 1.51% | 3 | 2 | 66.67% | USD 0.42 |
-| Auto · EN · Video - Copia | active | USD 0.82 | 153 | USD 5.38 | 0.00% | 0 | 0 | no disponible | no disponible |
-| Boquilla · EN · Imagen - Copia | active | USD 0.76 | 185 | USD 4.09 | 7.03% | 13 | 7 | 53.85% | USD 0.11 |
-| Auto · ES · Imagen | active | USD 0.66 | 539 | USD 1.23 | 2.04% | 11 | 10 | 90.91% | USD 0.07 |
+| Auto · EN · Video - Copia | active | USD 0.82 | 154 | USD 5.35 | 0.00% | 0 | 0 | no disponible | no disponible |
 | Patio · EN · Imagen - Copia 2 | active | USD 0.51 | 236 | USD 2.16 | 1.69% | 4 | 5 | 125.00% | USD 0.10 |
-| Auto · EN · Imagen - Copia | active | USD 0.43 | 117 | USD 3.67 | 1.71% | 2 | 2 | 100.00% | USD 0.21 |
+| Auto · EN · Imagen - Copia | active | USD 0.47 | 125 | USD 3.74 | 3.20% | 4 | 3 | 75.00% | USD 0.16 |
 | Patio · EN · Imagen | active | USD 0.42 | 208 | USD 2.02 | 8.65% | 18 | 11 | 61.11% | USD 0.04 |
+| Boquilla · EN · Video | active | USD 0.37 | 213 | USD 1.76 | 0.00% | 0 | 0 | no disponible | no disponible |
 | Auto · EN · Video | active | USD 0.28 | 227 | USD 1.23 | 1.32% | 3 | 1 | 33.33% | USD 0.28 |
-| Boquilla · EN · Video | active | USD 0.06 | 32 | USD 1.84 | 0.00% | 0 | 0 | no disponible | no disponible |
 
 ## D. Análisis del embudo
 
@@ -109,7 +109,7 @@ Nota: las sesiones de Shopify incluyen tráfico orgánico y directo; el paso Met
 - Campaña XS-003 (25/11–5/12): 20.592 impresiones → 376 clics en enlace (1,8%) → 319 visitas (85%) → 6 agregados al carrito → 3 checkouts → 0 compras. USD 0,22 por visita.
 - 03/12 completo (con ficha, carrito y políticas nuevas): 47 visitas, 1 agregado al carrito, 0 checkouts.
 - Shopify: embudo de sesiones no disponible en esta ejecución.
-- Mejor anuncio: 'Patio · ES · Imagen - Copia 1' (USD 18,47; 62 visitas; 4 agregados al carrito; 1 checkout).
+- Mejor anuncio: 'Patio · ES · Imagen - Copia 1' (USD 18,47; 62 visitas; 4 agregados al carrito; 1 checkout). 'Patio · ES · Video' ya gastó USD 14,90 con 34 visitas y 0 agregados al carrito.
 
 ## E. Fortalezas y debilidades
 
@@ -127,11 +127,10 @@ Nota: las sesiones de Shopify incluyen tráfico orgánico y directo; el paso Met
 
 **ANOMALIA**
 
-- [P0] Gasto del 2026-12-05 muy por encima de lo habitual — Evidencia: USD 13.65 vs mediana USD 1.81. Diagnóstico: Cambio de presupuesto o campaña nueva. Confianza: alta. Acción: Verificar cambios recientes en Ads Manager. (requiere aprobación)
-- [P1] XS-003 activa otra vez y ya pasó los USD 50 de la regla de corte, sin compras — Evidencia: Gasto total de la campaña: USD 70,48 (05/12 hasta las 02:40 UTC del 06/12: USD 13,65, 31 visitas, 0 agregados al carrito). Acumulado: 319 visitas, 6 agregados al carrito, 3 checkouts, 0 compras. Supera en USD 20,48 la regla 'USD 50 con ≥ 3 checkouts y 0 compras → pausar y revisar checkout/pago'. Diagnóstico: HECHO: la condición de la regla de corte se cumple completa. INFERENCIA: si el dueño cambió ficha, carrito y políticas, puede querer probar la versión nueva; aun así la compra de prueba sigue sin hacerse y no hay ninguna venta en el historial de la tienda. Confianza: alta. Acción: El dueño decide: pausar según la regla, o seguir con un límite nuevo explícito. Antes, la compra de prueba. El monitor no pausa ni modifica nada sin aprobación expresa. (requiere aprobación)
+- [P1] XS-003 activa otra vez y ya pasó los USD 50 de la regla de corte, sin compras — Evidencia: Gasto total de la campaña: USD 70,48 (05/12 completo: USD 13,65, 31 visitas, 0 agregados al carrito; 06/12 sin datos todavía). Acumulado: 319 visitas, 6 agregados al carrito, 3 checkouts, 0 compras. Supera en USD 20,48 la regla 'USD 50 con ≥ 3 checkouts y 0 compras → pausar y revisar checkout/pago'. Diagnóstico: HECHO: la condición de la regla de corte se cumple completa. INFERENCIA: si el dueño cambió ficha, carrito y políticas, puede querer probar la versión nueva; aun así la compra de prueba sigue sin hacerse y no hay ninguna venta en el historial de la tienda. Confianza: alta. Acción: El dueño decide: pausar según la regla, o seguir con un límite nuevo explícito. Antes, la compra de prueba. El monitor no pausa ni modifica nada sin aprobación expresa. (requiere aprobación)
 - [P1] Posible cobro en pesos del monto en dólares con Mercado Pago — Evidencia: Tienda solo en USD; la ficha ofrece Mercado Pago. Varios hilos de la comunidad de Shopify reportan que MP cobra el mismo número en moneda local (USD 41,93 → ARS 41,93). Sin documentación oficial. 27/10 19:37: se quitó de la ficha la pregunta frecuente sobre la conversión de moneda. Diagnóstico: PROBABLE causa de 6 checkouts y 0 compras, o de ventas a pérdida. No verificado. Confianza: baja. Acción: Compra real con Mercado Pago (reembolsable). Si cobra en ARS, desactivarlo. (requiere aprobación)
 - [P1] Hay gasto o campañas activas durante la pausa intencional — Evidencia: Pausa decidida el 2026-10-17. Campañas activas: 1. Gasto desde esa fecha: USD 70.48. Diagnóstico: Alguien reactivó algo o hay una campaña que no se pausó. Contradice la decisión del dueño. Confianza: alta. Acción: Confirmar con el dueño quién lo activó y si estaba aprobado. (requiere aprobación)
-- [P2] La XS-003 volvió a frenar el 04/12 con todo activo — Evidencia: 05/12 (casi completo): volvió a entregar (USD 13,65, 1.799 impresiones, 31 visitas). Patrón: días de gasto fuerte (26/11, 01/12, 03/12, 05/12) alternados con días casi sin entrega (27–29/11, 02/12, 04/12). Campaña, conjunto y 21 anuncios en ACTIVE. Diagnóstico: HIPÓTESIS (sin verificar desde la nube): límite de gasto de la cuenta, problema de pago o anuncios en revisión. El patrón de un día sí y uno no sugiere un límite o un cobro pendiente. Confianza: media. Acción: El dueño revisa en Ads Manager el límite de gasto de la cuenta, Facturación y el estado de los anuncios.
+- [P2] La XS-003 volvió a frenar el 04/12 con todo activo — Evidencia: 05/12 completo: USD 13,65, 1.799 impresiones, 31 visitas; el gasto se concentró en 'Patio · ES · Video' (sube a USD 14,90 acumulados, 34 visitas, 0 agregados al carrito). Patrón: días de gasto fuerte (26/11, 01/12, 03/12, 05/12) alternados con días casi sin entrega (27–29/11, 02/12, 04/12). Campaña, conjunto y 21 anuncios en ACTIVE. Diagnóstico: HIPÓTESIS (sin verificar desde la nube): límite de gasto de la cuenta, problema de pago o anuncios en revisión. El patrón de un día sí y uno no sugiere un límite o un cobro pendiente. Confianza: media. Acción: El dueño revisa en Ads Manager el límite de gasto de la cuenta, Facturación y el estado de los anuncios.
 - [P2] La tienda pasó de un solo producto (XS-003) a cuatro activos, con un tema nuevo — Evidencia: 02/12 22:50 UTC: 'ScalpCare Pro™ — Masajeador capilar eléctrico con depósito' y 'Cuadernos Mágicos de Caligrafía' pasaron a DRAFT. 03/12 01:01 UTC: se guardó la ficha 'Hidrolavadora inalámbrica XS-003' (USD 99,90, sin precio tachado). 03/12 00:42 UTC: tema principal nuevo 'FH 03-12 Ficha y carrito (revisar)'. 05/12 04:29 UTC: se publicaron tres productos nuevos (dos cámaras y un rizador). 05/12 14:52 UTC: nuevo tema principal 'FH 05-12 Productos aparte (revisar)'. Diagnóstico: INFERENCIA: el dueño concentró la tienda en la hidrolavadora y está rehaciendo la ficha y el carrito. El nombre del tema dice 'revisar': puede estar publicado antes de terminar de revisarlo. La política de devoluciones y los datos legales pendientes siguen aplicando al producto nuevo. Confianza: alta (hecho) / media (intención). Acción: El dueño confirma que XS-003 es el producto principal y que el tema nuevo está listo para clientes. Con eso, el registro de competencia pasa a hidrolavadoras inalámbricas.
 - [P2] Campaña XS-003 reactivada el 03/12 con 4 anuncios copiados — Evidencia: Campaña 52627997999664: PAUSED en la sincronización del 03/12 18:30 UTC, ACTIVE en la del 04/12 02:40 UTC. 21 anuncios activos: los 17 anteriores y 4 copias nuevas ('Auto · EN · Imagen - Copia', 'Auto · EN · Video - Copia', 'Boquilla · EN · Imagen - Copia', 'Patio · EN · Imagen - Copia'). Presupuesto igual: 30.000 ARS/día. Diagnóstico: HECHO: la reactivó alguien con acceso a la cuenta (no el monitor). INFERENCIA: el dueño la reactivó después de cambiar ficha, carrito y políticas. Confianza: alta (hecho) / baja (quién la creó). Acción: El dueño confirma que la reactivación es intencional y el presupuesto que quiere. (requiere aprobación)
 - [P2] El gasto fuerte del 26/11 fue antes de que existiera la ficha activa del producto — Evidencia: USD 11,75 y 102 visitas el 26/11. La ficha activa 'Hidrolavadora inalámbrica XS-003' se creó el 27/11 15:51 UTC; la anterior (24/11) sigue en DRAFT. El tema principal 'Flubberhome — 01 Cubeta · revisión privada' se guardó el 26/11 15:01 UTC. Diagnóstico: INFERENCIA: si los anuncios llevaban a la ficha del producto, el 26/11 los visitantes pudieron encontrar una página no disponible o un tema a medio publicar. No se pudo ver la URL de destino de los anuncios. Confianza: baja. Acción: El dueño confirma la URL de destino de los anuncios y abre la ficha desde un celular.
@@ -247,20 +246,20 @@ Nota: las sesiones de Shopify incluyen tráfico orgánico y directo; el paso Met
 
 ## J. Alertas
 
-- **[P0] Gasto del 2026-12-05 muy por encima de lo habitual** · cambio material · detectada 2026-12-05T15:46-03:00 · veces: 2 · confianza alta · impacto: Gasto no previsto. · acción: Verificar cambios recientes en Ads Manager. · requiere aprobación
-- **[P1] USD 70.48 gastados en el período sin compras** · ya conocida · detectada 2026-12-03T23:46-03:00 · veces: 7 · confianza media · impacto: Gasto sin retorno verificable. · acción: Antes de reactivar gasto, probar el checkout de punta a punta y revisar la oferta (ver experimentos).
-- **[P1] Tráfico sin ventas: 0 pedidos en 365 días** · ya conocida · detectada 2026-10-17T14:21-03:00 · veces: 109 · confianza alta (hecho) / media (causa) · impacto: Todo gasto en anuncios es improductivo hasta resolverlo. · acción: EXP-001 (compra de prueba) antes de cualquier gasto nuevo; después EXP-002 y EXP-003. · requiere aprobación
-- **[P1] Posible cobro en pesos del monto en dólares con Mercado Pago** · ya conocida · detectada 2026-10-17T23:46-03:00 · veces: 108 · confianza baja · impacto: Bloquea o arruina las ventas en Argentina. · acción: Compra real con Mercado Pago (reembolsable). Si cobra en ARS, desactivarlo. · requiere aprobación
-- **[P1] Hay gasto o campañas activas durante la pausa intencional** · ya conocida · detectada 2026-11-30T15:46-03:00 · veces: 17 · confianza alta · impacto: Gasto no aprobado. · acción: Confirmar con el dueño quién lo activó y si estaba aprobado. · requiere aprobación
-- **[P1] XS-003 activa otra vez y ya pasó los USD 50 de la regla de corte, sin compras** · ya conocida · detectada 2026-12-03T23:46-03:00 · veces: 7 · confianza alta · impacto: Cada día activa suma hasta ~USD 30 sin evidencia de que el checkout funcione. · acción: El dueño decide: pausar según la regla, o seguir con un límite nuevo explícito. Antes, la compra de prueba. El monitor no pausa ni modifica nada sin aprobación expresa. · requiere aprobación
-- **[P2] Políticas reescritas para la XS-003 (03/12); falta identificar al vendedor** · ya conocida · detectada 2026-10-17T23:46-03:00 · veces: 108 · confianza alta (hecho) / baja (riesgo legal) · impacto: Menor que antes: las políticas existen y son coherentes con el producto. · acción: Revisar con un profesional si hace falta identificar al vendedor y suavizar la condición de 'sin uso'. · requiere aprobación
-- **[P2] La cuenta publicitaria tiene 2 píxeles con el mismo nombre** · ya conocida · detectada 2026-10-28T15:46-03:00 · veces: 76 · confianza media · impacto: Optimización y medición rotas cuando vuelvan las campañas. · acción: En Events Manager: ver cuál de los dos recibe eventos de flubberhomme.com y usar solo ese en los conjuntos. No borrar nada sin revisar. · requiere aprobación
-- **[P2] Campaña XS-003 reactivada el 03/12 con 4 anuncios copiados** · ya conocida · detectada 2026-11-30T15:46-03:00 · veces: 17 · confianza alta (hecho) / baja (quién la creó) · impacto: Gasto real nuevo; el límite aprobado en la configuración era USD 0 (pausa) o USD 6/día en fase 1. El presupuesto cargado (30.000 ARS/día) supera ese límite. · acción: El dueño confirma que la reactivación es intencional y el presupuesto que quiere. · requiere aprobación
-- **[P2] La XS-003 volvió a frenar el 04/12 con todo activo** · ya conocida · detectada 2026-12-04T15:46-03:00 · veces: 5 · confianza media · impacto: La entrega intermitente impide que Meta aprenda y concentra el gasto en pocos días. · acción: El dueño revisa en Ads Manager el límite de gasto de la cuenta, Facturación y el estado de los anuncios.
-- **[P2] El gasto fuerte del 26/11 fue antes de que existiera la ficha activa del producto** · ya conocida · detectada 2026-11-30T15:46-03:00 · veces: 17 · confianza baja · impacto: Explicaría 107 visitas con 1 solo agregado al carrito. · acción: El dueño confirma la URL de destino de los anuncios y abre la ficha desde un celular.
-- **[P2] 3 checkouts de la campaña XS-003, sin compra** · ya conocida · detectada 2026-12-01T15:46-03:00 · veces: 14 · confianza baja · impacto: Si el checkout falla, todo el gasto de la campaña se pierde. · acción: Hacer la compra de prueba (EXP-001) antes de que la campaña llegue a USD 50.
-- **[P2] La tienda pasó de un solo producto (XS-003) a cuatro activos, con un tema nuevo** · ya conocida · detectada 2026-12-02T23:46-03:00 · veces: 10 · confianza alta (hecho) / media (intención) · impacto: Cambia el foco del monitor: los hallazgos y la competencia de ScalpCare dejan de ser prioritarios. · acción: El dueño confirma que XS-003 es el producto principal y que el tema nuevo está listo para clientes. Con eso, el registro de competencia pasa a hidrolavadoras inalámbricas.
-- **[P2] Tres productos nuevos publicados sin costo cargado ni compra de prueba** · ya conocida · detectada 2026-12-05T07:46-03:00 · veces: 3 · confianza alta (hecho) / media (intención) · impacto: Riesgo de margen mal medido y de vender sin poder cumplir (envío, plazos, política) si llegan pedidos. · acción: Cargar el costo de cada variante, confirmar proveedor y plazos de envío a EE. UU., revisar que las políticas cubran estos productos y hacer una compra de prueba antes de pautarlos.
+- **[P1] USD 70.48 gastados en el período sin compras** · ya conocida · detectada 2026-12-03T23:46-03:00 · veces: 8 · confianza media · impacto: Gasto sin retorno verificable. · acción: Antes de reactivar gasto, probar el checkout de punta a punta y revisar la oferta (ver experimentos).
+- **[P1] Tráfico sin ventas: 0 pedidos en 365 días** · ya conocida · detectada 2026-10-17T14:21-03:00 · veces: 110 · confianza alta (hecho) / media (causa) · impacto: Todo gasto en anuncios es improductivo hasta resolverlo. · acción: EXP-001 (compra de prueba) antes de cualquier gasto nuevo; después EXP-002 y EXP-003. · requiere aprobación
+- **[P1] Posible cobro en pesos del monto en dólares con Mercado Pago** · ya conocida · detectada 2026-10-17T23:46-03:00 · veces: 109 · confianza baja · impacto: Bloquea o arruina las ventas en Argentina. · acción: Compra real con Mercado Pago (reembolsable). Si cobra en ARS, desactivarlo. · requiere aprobación
+- **[P1] Hay gasto o campañas activas durante la pausa intencional** · ya conocida · detectada 2026-11-30T15:46-03:00 · veces: 18 · confianza alta · impacto: Gasto no aprobado. · acción: Confirmar con el dueño quién lo activó y si estaba aprobado. · requiere aprobación
+- **[P1] XS-003 activa otra vez y ya pasó los USD 50 de la regla de corte, sin compras** · ya conocida · detectada 2026-12-03T23:46-03:00 · veces: 8 · confianza alta · impacto: Cada día activa suma hasta ~USD 30 sin evidencia de que el checkout funcione. · acción: El dueño decide: pausar según la regla, o seguir con un límite nuevo explícito. Antes, la compra de prueba. El monitor no pausa ni modifica nada sin aprobación expresa. · requiere aprobación
+- **[P2] Políticas reescritas para la XS-003 (03/12); falta identificar al vendedor** · ya conocida · detectada 2026-10-17T23:46-03:00 · veces: 109 · confianza alta (hecho) / baja (riesgo legal) · impacto: Menor que antes: las políticas existen y son coherentes con el producto. · acción: Revisar con un profesional si hace falta identificar al vendedor y suavizar la condición de 'sin uso'. · requiere aprobación
+- **[P2] La cuenta publicitaria tiene 2 píxeles con el mismo nombre** · ya conocida · detectada 2026-10-28T15:46-03:00 · veces: 77 · confianza media · impacto: Optimización y medición rotas cuando vuelvan las campañas. · acción: En Events Manager: ver cuál de los dos recibe eventos de flubberhomme.com y usar solo ese en los conjuntos. No borrar nada sin revisar. · requiere aprobación
+- **[P2] Campaña XS-003 reactivada el 03/12 con 4 anuncios copiados** · ya conocida · detectada 2026-11-30T15:46-03:00 · veces: 18 · confianza alta (hecho) / baja (quién la creó) · impacto: Gasto real nuevo; el límite aprobado en la configuración era USD 0 (pausa) o USD 6/día en fase 1. El presupuesto cargado (30.000 ARS/día) supera ese límite. · acción: El dueño confirma que la reactivación es intencional y el presupuesto que quiere. · requiere aprobación
+- **[P2] La XS-003 volvió a frenar el 04/12 con todo activo** · ya conocida · detectada 2026-12-04T15:46-03:00 · veces: 6 · confianza media · impacto: La entrega intermitente impide que Meta aprenda y concentra el gasto en pocos días. · acción: El dueño revisa en Ads Manager el límite de gasto de la cuenta, Facturación y el estado de los anuncios.
+- **[P2] El gasto fuerte del 26/11 fue antes de que existiera la ficha activa del producto** · ya conocida · detectada 2026-11-30T15:46-03:00 · veces: 18 · confianza baja · impacto: Explicaría 107 visitas con 1 solo agregado al carrito. · acción: El dueño confirma la URL de destino de los anuncios y abre la ficha desde un celular.
+- **[P2] 3 checkouts de la campaña XS-003, sin compra** · ya conocida · detectada 2026-12-01T15:46-03:00 · veces: 15 · confianza baja · impacto: Si el checkout falla, todo el gasto de la campaña se pierde. · acción: Hacer la compra de prueba (EXP-001) antes de que la campaña llegue a USD 50.
+- **[P2] La tienda pasó de un solo producto (XS-003) a cuatro activos, con un tema nuevo** · ya conocida · detectada 2026-12-02T23:46-03:00 · veces: 11 · confianza alta (hecho) / media (intención) · impacto: Cambia el foco del monitor: los hallazgos y la competencia de ScalpCare dejan de ser prioritarios. · acción: El dueño confirma que XS-003 es el producto principal y que el tema nuevo está listo para clientes. Con eso, el registro de competencia pasa a hidrolavadoras inalámbricas.
+- **[P2] Tres productos nuevos publicados sin costo cargado ni compra de prueba** · ya conocida · detectada 2026-12-05T07:46-03:00 · veces: 4 · confianza alta (hecho) / media (intención) · impacto: Riesgo de margen mal medido y de vender sin poder cumplir (envío, plazos, política) si llegan pedidos. · acción: Cargar el costo de cada variante, confirmar proveedor y plazos de envío a EE. UU., revisar que las políticas cubran estos productos y hacer una compra de prueba antes de pautarlos.
+- RESUELTA: Gasto del 2026-12-05 muy por encima de lo habitual (abierta desde 2026-12-05T15:46-03:00)
 
 ## K. Decisiones pendientes (requieren aprobación expresa)
 
@@ -274,12 +273,11 @@ Nota: las sesiones de Shopify incluyen tráfico orgánico y directo; el paso Met
 
 ## L. Estado de la ejecución
 
-- Inicio: 2026-12-05T23:46:34-03:00 · Fin del análisis: 2026-12-05T23:46:56-03:00
-- Completado: Escalafy: reporte por campaña y catálogo
+- Inicio: 2026-12-06T07:46:23-03:00 · Fin del análisis: 2026-12-06T07:47:02-03:00
+- Completado: Escalafy: dashboard con período previo, reporte por campaña y por anuncio, catálogo
 - Completado: Shopify: pedidos (0), productos y costos, políticas, #D1 (OPEN) y tema principal
-- Parcial: Desglose por anuncio: se reutilizó el de las 10:30 UTC del 05/12
 - Parcial: Competencia: no toca en esta ejecución (próxima 06/12 15:46)
 - Falló: Shopify: embudo de sesiones no disponible
 - Falló: Biblioteca de anuncios de Meta: bloqueada por la red
-- Próxima ejecución programada: 2026-12-06 07:46 (America/Argentina/Buenos_Aires) — tarea trig_01W98gbW1v5HysUuvdqXiFXe
-- Snapshot: data/snapshots/2026-12-05T23-46-03-00.json
+- Próxima ejecución programada: 2026-12-06 15:46 (America/Argentina/Buenos_Aires) — tarea trig_01W98gbW1v5HysUuvdqXiFXe
+- Snapshot: data/snapshots/2026-12-06T07-46-03-00.json
