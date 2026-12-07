@@ -15,9 +15,9 @@
     "value": 70.4802,
     "source": "regla",
     "first_seen": "2026-12-03T23:46-03:00",
-    "occurrences": 9,
+    "occurrences": 10,
     "status": "abierta",
-    "last_seen": "2026-12-06T15:46-03:00"
+    "last_seen": "2026-12-06T23:46-03:00"
   },
   "8e71a9a45d79": {
     "fingerprint": "8e71a9a45d79",
@@ -224,9 +224,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-17T14:21-03:00",
-    "occurrences": 111,
+    "occurrences": 112,
     "status": "abierta",
-    "last_seen": "2026-12-06T15:46-03:00"
+    "last_seen": "2026-12-06T23:46-03:00"
   },
   "d26d8144ca22": {
     "key": "trust-guarantee-gap",
@@ -307,9 +307,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-17T23:46-03:00",
-    "occurrences": 110,
+    "occurrences": 111,
     "status": "abierta",
-    "last_seen": "2026-12-06T15:46-03:00"
+    "last_seen": "2026-12-06T23:46-03:00"
   },
   "22f9e5d57bc7": {
     "key": "refund-policy-legal",
@@ -327,9 +327,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-17T23:46-03:00",
-    "occurrences": 110,
+    "occurrences": 111,
     "status": "abierta",
-    "last_seen": "2026-12-06T15:46-03:00"
+    "last_seen": "2026-12-06T23:46-03:00"
   },
   "58ac1ee3d240": {
     "fingerprint": "58ac1ee3d240",
@@ -389,9 +389,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-28T15:46-03:00",
-    "occurrences": 78,
+    "occurrences": 79,
     "status": "abierta",
-    "last_seen": "2026-12-06T15:46-03:00"
+    "last_seen": "2026-12-06T23:46-03:00"
   },
   "b354b77a1305": {
     "key": "new-product-cuadernos-live",
@@ -451,9 +451,9 @@
     "value": 70.4802,
     "source": "regla",
     "first_seen": "2026-11-30T15:46-03:00",
-    "occurrences": 19,
+    "occurrences": 20,
     "status": "abierta",
-    "last_seen": "2026-12-06T15:46-03:00"
+    "last_seen": "2026-12-06T23:46-03:00"
   },
   "d56fc470fb93": {
     "key": "xs003-campaign-launched",
@@ -471,16 +471,16 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-11-30T15:46-03:00",
-    "occurrences": 19,
+    "occurrences": 20,
     "status": "abierta",
-    "last_seen": "2026-12-06T15:46-03:00"
+    "last_seen": "2026-12-06T23:46-03:00"
   },
   "44100ed85541": {
     "key": "xs003-delivery-stalled",
     "category": "anomalia",
     "priority": "P2",
     "title": "La XS-003 entrega un día sí y otro no, con todo activo",
-    "evidence": "06/12 hasta las 18:30 UTC: USD 0, 30.000 de 30.000 ARS sin gastar. 05/12 completo: USD 13,65 (casi todo en 'Patio · ES · Video'). Patrón: días de gasto fuerte (26/11, 01/12, 03/12, 05/12) alternados con días casi sin entrega (27–29/11, 02/12, 04/12, 06/12). Campaña, conjunto y 21 anuncios en ACTIVE.",
+    "evidence": "06/12 casi completo (sincronización 07/12 02:30 UTC): USD 0, 30.000 de 30.000 ARS sin gastar. 05/12: USD 13,65. Patrón: días de gasto fuerte (26/11, 01/12, 03/12, 05/12) alternados con días casi sin entrega (27–29/11, 02/12, 04/12, 06/12). Campaña, conjunto y 21 anuncios en ACTIVE.",
     "diagnosis": "HIPÓTESIS (sin verificar desde la nube): límite de gasto de la cuenta, problema de pago o anuncios en revisión. El patrón de un día sí y uno no sugiere un límite o un cobro pendiente.",
     "confidence": "media",
     "impact": "La entrega intermitente impide que Meta aprenda y concentra el gasto en pocos días.",
@@ -491,9 +491,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-04T15:46-03:00",
-    "occurrences": 7,
+    "occurrences": 8,
     "status": "abierta",
-    "last_seen": "2026-12-06T15:46-03:00"
+    "last_seen": "2026-12-06T23:46-03:00"
   },
   "e58d86f6bb82": {
     "key": "xs003-landing-before-product",
@@ -511,9 +511,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-11-30T15:46-03:00",
-    "occurrences": 19,
+    "occurrences": 20,
     "status": "abierta",
-    "last_seen": "2026-12-06T15:46-03:00"
+    "last_seen": "2026-12-06T23:46-03:00"
   },
   "39d6e568dddd": {
     "fingerprint": "39d6e568dddd",
@@ -594,9 +594,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-01T15:46-03:00",
-    "occurrences": 16,
+    "occurrences": 17,
     "status": "abierta",
-    "last_seen": "2026-12-06T15:46-03:00"
+    "last_seen": "2026-12-06T23:46-03:00"
   },
   "284cb2283d7b": {
     "key": "xs003-stop-rule-reached",
@@ -635,9 +635,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-02T23:46-03:00",
-    "occurrences": 12,
+    "occurrences": 13,
     "status": "abierta",
-    "last_seen": "2026-12-06T15:46-03:00"
+    "last_seen": "2026-12-06T23:46-03:00"
   },
   "9f10c7ff6716": {
     "fingerprint": "9f10c7ff6716",
@@ -676,9 +676,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-03T23:46-03:00",
-    "occurrences": 9,
+    "occurrences": 10,
     "status": "abierta",
-    "last_seen": "2026-12-06T15:46-03:00"
+    "last_seen": "2026-12-06T23:46-03:00"
   },
   "34529f3ce201": {
     "key": "new-products-published-dec05",
@@ -696,9 +696,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-05T07:46-03:00",
-    "occurrences": 5,
+    "occurrences": 6,
     "status": "abierta",
-    "last_seen": "2026-12-06T15:46-03:00"
+    "last_seen": "2026-12-06T23:46-03:00"
   },
   "13c98d1e567f": {
     "fingerprint": "13c98d1e567f",
@@ -720,5 +720,25 @@
     "status": "resuelta",
     "last_seen": "2026-12-05T23:46-03:00",
     "resolved_at": "2026-12-06T07:46-03:00"
+  },
+  "95a83187141d": {
+    "key": "new-campaigns-paused-dec06",
+    "category": "anomalia",
+    "priority": "P2",
+    "title": "Cuatro campañas nuevas creadas en pausa para los productos nuevos",
+    "evidence": "Catálogo de Escalafy (sincronización 07/12 02:30 UTC): 'FH V2 · 4 productos · Ventas (PAUSA · revisar)', 'Flubberhomme | Auto curler | Estados Unidos | Ventas web', 'Flubberhomme | Kids camera | Estados Unidos | Ventas web' y 'Flubberhomme | Retro camera | Estados Unidos | Ventas web', todas PAUSED, sin presupuesto a nivel campaña y sin gasto. No estaban en el catálogo anterior.",
+    "diagnosis": "INFERENCIA: el dueño prepara la pauta de los tres productos nuevos (y una campaña conjunta de 4 productos). Los tres productos siguen sin costo cargado en Shopify y sin compra de prueba; la XS-003 ya pasó la regla de corte sin ventas.",
+    "confidence": "alta (hecho) / media (intención)",
+    "impact": "Si se activan, el gasto diario podría multiplicarse por encima de los USD 6/día y USD 180/mes aprobados en la fase 1.",
+    "action": "Antes de activarlas: definir presupuesto total aprobado, cargar costos, hacer la compra de prueba y resolver por qué la XS-003 no vende. El monitor no activa ni modifica nada.",
+    "needs_approval": true,
+    "fingerprint": "95a83187141d",
+    "source": "analista",
+    "rule": "analista",
+    "object": "",
+    "first_seen": "2026-12-06T23:46-03:00",
+    "occurrences": 1,
+    "status": "abierta",
+    "last_seen": "2026-12-06T23:46-03:00"
   }
 }
