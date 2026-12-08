@@ -1940,5 +1940,23 @@
       "meta_ad_library": "blocked",
       "meta_ads_manager_pixel_facturacion": "partial"
     }
+  },
+  {
+    "run_id": "2026-12-08T07:46-03:00",
+    "started_at": "2026-12-08T07:46:41-03:00",
+    "finished_at": "2026-12-08T07:47:09-03:00",
+    "report": "2026-12-08T07-46-03-00.md",
+    "alerts_open": 15,
+    "alerts_notify": [
+      "[P1] Escalafy lleva 32 horas sin actualizar los datos de Meta, con la XS-003 activa (escalada P2→P1)"
+    ],
+    "resolved": [],
+    "sources": {
+      "escalafy": "partial",
+      "shopify": "partial",
+      "competencia_web": "partial",
+      "meta_ad_library": "blocked",
+      "meta_ads_manager_pixel_facturacion": "partial"
+    }
   }
 ]
