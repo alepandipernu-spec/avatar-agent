@@ -1958,5 +1958,21 @@
       "meta_ad_library": "blocked",
       "meta_ads_manager_pixel_facturacion": "partial"
     }
+  },
+  {
+    "run_id": "2026-12-08T15:46-03:00",
+    "started_at": "2026-12-08T15:46:33-03:00",
+    "finished_at": "2026-12-08T15:47:03-03:00",
+    "report": "2026-12-08T15-46-03-00.md",
+    "alerts_open": 15,
+    "alerts_notify": [],
+    "resolved": [],
+    "sources": {
+      "escalafy": "partial",
+      "shopify": "partial",
+      "competencia_web": "partial",
+      "meta_ad_library": "blocked",
+      "meta_ads_manager_pixel_facturacion": "partial"
+    }
   }
 ]
