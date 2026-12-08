@@ -15,9 +15,9 @@
     "value": 70.4802,
     "source": "regla",
     "first_seen": "2026-12-03T23:46-03:00",
-    "occurrences": 12,
+    "occurrences": 13,
     "status": "abierta",
-    "last_seen": "2026-12-07T15:46-03:00"
+    "last_seen": "2026-12-07T23:46-03:00"
   },
   "8e71a9a45d79": {
     "fingerprint": "8e71a9a45d79",
@@ -224,9 +224,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-17T14:21-03:00",
-    "occurrences": 114,
+    "occurrences": 115,
     "status": "abierta",
-    "last_seen": "2026-12-07T15:46-03:00"
+    "last_seen": "2026-12-07T23:46-03:00"
   },
   "d26d8144ca22": {
     "key": "trust-guarantee-gap",
@@ -307,9 +307,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-17T23:46-03:00",
-    "occurrences": 113,
+    "occurrences": 114,
     "status": "abierta",
-    "last_seen": "2026-12-07T15:46-03:00"
+    "last_seen": "2026-12-07T23:46-03:00"
   },
   "22f9e5d57bc7": {
     "key": "refund-policy-legal",
@@ -327,9 +327,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-17T23:46-03:00",
-    "occurrences": 113,
+    "occurrences": 114,
     "status": "abierta",
-    "last_seen": "2026-12-07T15:46-03:00"
+    "last_seen": "2026-12-07T23:46-03:00"
   },
   "58ac1ee3d240": {
     "fingerprint": "58ac1ee3d240",
@@ -389,9 +389,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-28T15:46-03:00",
-    "occurrences": 81,
+    "occurrences": 82,
     "status": "abierta",
-    "last_seen": "2026-12-07T15:46-03:00"
+    "last_seen": "2026-12-07T23:46-03:00"
   },
   "b354b77a1305": {
     "key": "new-product-cuadernos-live",
@@ -418,22 +418,21 @@
     "key": "escalafy-meta-sync-stale",
     "category": "anomalia",
     "priority": "P2",
-    "title": "Escalafy no sincroniza Meta desde el 16/10",
-    "evidence": "get_ads_report 09/11 y 10/11 07:47: last_synced_at sigue en 2026-10-16T02:30Z (provisional_from 2026-10-14). El token de Meta figura OK (09/11 18:47 UTC). El catálogo (0 objetos activos) y el gasto en 0 desde el 15/10 salen de esa misma sincronización.",
-    "diagnosis": "PROBABLE: Escalafy deja de sincronizar cuando la cuenta no tiene actividad, o la sincronización falló. Si alguien reactivara campañas, el monitor no lo vería. No verificado.",
-    "confidence": "media",
-    "impact": "El monitor no puede confirmar que el gasto siga en 0 ni que no haya objetos activos.",
-    "action": "Mirar en Ads Manager que no haya nada activo ni gasto desde el 15/10, y en Escalafy (Integraciones) si la sincronización de Meta figura al día. Forzar una resincronización es una acción del dueño.",
-    "needs_approval": true,
+    "title": "Escalafy lleva 24 horas sin actualizar los datos de Meta",
+    "evidence": "last_synced_at de Meta = 2026-12-07T02:30:40Z en las consultas de 07:46, 15:46 y 23:46 del 07/12; el token de la cuenta figuraba OK a las 18:46 UTC. El catálogo de campañas tampoco cambió.",
+    "diagnosis": "INFERENCIA: demora o falla de la sincronización de Escalafy, no del token. Mientras dure, el monitor no ve el gasto del 07/12.",
+    "confidence": "alta (hecho) / baja (causa)",
+    "impact": "El monitor no ve el gasto del 07/12 de la XS-003 (activa, USD 20,48 por encima de la regla de corte, 30.000 ARS/día). Si la campaña entregó, el gasto real ya es mayor que el informado.",
+    "action": "Revisar el gasto del 07/12 directamente en Ads Manager y, si sigue sin actualizarse, pedir una resincronización en Escalafy (Integraciones). El monitor no toca la conexión.",
+    "needs_approval": false,
     "fingerprint": "cad834c128f7",
     "source": "analista",
     "rule": "analista",
     "object": "",
-    "first_seen": "2026-11-09T07:47-03:00",
-    "occurrences": 4,
-    "status": "resuelta",
-    "last_seen": "2026-11-10T07:47-03:00",
-    "resolved_at": "2026-11-10T15:46-03:00"
+    "first_seen": "2026-12-07T23:46-03:00",
+    "occurrences": 1,
+    "status": "abierta",
+    "last_seen": "2026-12-07T23:46-03:00"
   },
   "89d3f6d03522": {
     "fingerprint": "89d3f6d03522",
@@ -451,9 +450,9 @@
     "value": 70.4802,
     "source": "regla",
     "first_seen": "2026-11-30T15:46-03:00",
-    "occurrences": 22,
+    "occurrences": 23,
     "status": "abierta",
-    "last_seen": "2026-12-07T15:46-03:00"
+    "last_seen": "2026-12-07T23:46-03:00"
   },
   "d56fc470fb93": {
     "key": "xs003-campaign-launched",
@@ -471,9 +470,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-11-30T15:46-03:00",
-    "occurrences": 22,
+    "occurrences": 23,
     "status": "abierta",
-    "last_seen": "2026-12-07T15:46-03:00"
+    "last_seen": "2026-12-07T23:46-03:00"
   },
   "44100ed85541": {
     "key": "xs003-delivery-stalled",
@@ -491,9 +490,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-04T15:46-03:00",
-    "occurrences": 10,
+    "occurrences": 11,
     "status": "abierta",
-    "last_seen": "2026-12-07T15:46-03:00"
+    "last_seen": "2026-12-07T23:46-03:00"
   },
   "e58d86f6bb82": {
     "key": "xs003-landing-before-product",
@@ -511,9 +510,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-11-30T15:46-03:00",
-    "occurrences": 22,
+    "occurrences": 23,
     "status": "abierta",
-    "last_seen": "2026-12-07T15:46-03:00"
+    "last_seen": "2026-12-07T23:46-03:00"
   },
   "39d6e568dddd": {
     "fingerprint": "39d6e568dddd",
@@ -594,9 +593,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-01T15:46-03:00",
-    "occurrences": 19,
+    "occurrences": 20,
     "status": "abierta",
-    "last_seen": "2026-12-07T15:46-03:00"
+    "last_seen": "2026-12-07T23:46-03:00"
   },
   "284cb2283d7b": {
     "key": "xs003-stop-rule-reached",
@@ -635,9 +634,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-02T23:46-03:00",
-    "occurrences": 15,
+    "occurrences": 16,
     "status": "abierta",
-    "last_seen": "2026-12-07T15:46-03:00"
+    "last_seen": "2026-12-07T23:46-03:00"
   },
   "9f10c7ff6716": {
     "fingerprint": "9f10c7ff6716",
@@ -676,9 +675,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-03T23:46-03:00",
-    "occurrences": 12,
+    "occurrences": 13,
     "status": "abierta",
-    "last_seen": "2026-12-07T15:46-03:00"
+    "last_seen": "2026-12-07T23:46-03:00"
   },
   "34529f3ce201": {
     "key": "new-products-published-dec05",
@@ -696,9 +695,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-05T07:46-03:00",
-    "occurrences": 8,
+    "occurrences": 9,
     "status": "abierta",
-    "last_seen": "2026-12-07T15:46-03:00"
+    "last_seen": "2026-12-07T23:46-03:00"
   },
   "13c98d1e567f": {
     "fingerprint": "13c98d1e567f",
@@ -737,8 +736,8 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-06T23:46-03:00",
-    "occurrences": 3,
+    "occurrences": 4,
     "status": "abierta",
-    "last_seen": "2026-12-07T15:46-03:00"
+    "last_seen": "2026-12-07T23:46-03:00"
   }
 }
