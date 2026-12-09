@@ -2006,5 +2006,26 @@
       "meta_ad_library": "blocked",
       "meta_ads_manager_pixel_facturacion": "partial"
     }
+  },
+  {
+    "run_id": "2026-12-09T15:46-03:00",
+    "started_at": "2026-12-09T15:46:41-03:00",
+    "finished_at": "2026-12-09T15:48:02-03:00",
+    "report": "2026-12-09T15-46-03-00.md",
+    "alerts_open": 14,
+    "alerts_notify": [
+      "[P1] Se activaron anuncios de los 3 productos nuevos dentro de la campaña XS-003 (nueva)"
+    ],
+    "resolved": [
+      "Escalafy lleva 56 horas sin actualizar los datos de Meta, con la XS-003 activa",
+      "Cuatro campañas nuevas creadas en pausa para los productos nuevos"
+    ],
+    "sources": {
+      "escalafy": "ok",
+      "shopify": "partial",
+      "competencia_web": "ok",
+      "meta_ad_library": "blocked",
+      "meta_ads_manager_pixel_facturacion": "partial"
+    }
   }
 ]
