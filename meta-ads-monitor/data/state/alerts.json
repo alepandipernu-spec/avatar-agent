@@ -5,19 +5,19 @@
     "object": "account",
     "priority": "P1",
     "category": "debilidad",
-    "title": "USD 71.28 gastados en el período sin compras",
-    "evidence": "Gasto Meta USD 71.28; compras Shopify 0; compras atribuidas por Meta 0.",
+    "title": "USD 91.17 gastados en el período sin compras",
+    "evidence": "Gasto Meta USD 91.17; compras Shopify 0; compras atribuidas por Meta 0.",
     "diagnosis": "El embudo no llega a compra. No alcanza para culpar al anuncio: también pueden fallar oferta, precio, confianza o checkout.",
     "confidence": "media",
     "impact": "Gasto sin retorno verificable.",
     "action": "Antes de reactivar gasto, probar el checkout de punta a punta y revisar la oferta (ver experimentos).",
     "needs_approval": false,
-    "value": 71.2764,
+    "value": 91.1721,
     "source": "regla",
     "first_seen": "2026-12-03T23:46-03:00",
-    "occurrences": 18,
+    "occurrences": 19,
     "status": "abierta",
-    "last_seen": "2026-12-09T15:46-03:00"
+    "last_seen": "2026-12-09T23:46-03:00"
   },
   "8e71a9a45d79": {
     "fingerprint": "8e71a9a45d79",
@@ -224,9 +224,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-17T14:21-03:00",
-    "occurrences": 120,
+    "occurrences": 121,
     "status": "abierta",
-    "last_seen": "2026-12-09T15:46-03:00"
+    "last_seen": "2026-12-09T23:46-03:00"
   },
   "d26d8144ca22": {
     "key": "trust-guarantee-gap",
@@ -307,9 +307,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-17T23:46-03:00",
-    "occurrences": 119,
+    "occurrences": 120,
     "status": "abierta",
-    "last_seen": "2026-12-09T15:46-03:00"
+    "last_seen": "2026-12-09T23:46-03:00"
   },
   "22f9e5d57bc7": {
     "key": "refund-policy-legal",
@@ -327,9 +327,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-17T23:46-03:00",
-    "occurrences": 119,
+    "occurrences": 120,
     "status": "abierta",
-    "last_seen": "2026-12-09T15:46-03:00"
+    "last_seen": "2026-12-09T23:46-03:00"
   },
   "58ac1ee3d240": {
     "fingerprint": "58ac1ee3d240",
@@ -389,9 +389,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-28T15:46-03:00",
-    "occurrences": 87,
+    "occurrences": 88,
     "status": "abierta",
-    "last_seen": "2026-12-09T15:46-03:00"
+    "last_seen": "2026-12-09T23:46-03:00"
   },
   "b354b77a1305": {
     "key": "new-product-cuadernos-live",
@@ -442,18 +442,18 @@
     "priority": "P1",
     "category": "anomalia",
     "title": "Hay gasto o campañas activas durante la pausa intencional",
-    "evidence": "Pausa decidida el 2026-10-17. Campañas activas: 1. Gasto desde esa fecha: USD 71.28.",
+    "evidence": "Pausa decidida el 2026-10-17. Campañas activas: 1. Gasto desde esa fecha: USD 91.17.",
     "diagnosis": "Alguien reactivó algo o hay una campaña que no se pausó. Contradice la decisión del dueño.",
     "confidence": "alta",
     "impact": "Gasto no aprobado.",
     "action": "Confirmar con el dueño quién lo activó y si estaba aprobado.",
     "needs_approval": true,
-    "value": 71.2764,
+    "value": 91.1721,
     "source": "regla",
     "first_seen": "2026-11-30T15:46-03:00",
-    "occurrences": 28,
+    "occurrences": 29,
     "status": "abierta",
-    "last_seen": "2026-12-09T15:46-03:00"
+    "last_seen": "2026-12-09T23:46-03:00"
   },
   "d56fc470fb93": {
     "key": "xs003-campaign-launched",
@@ -471,9 +471,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-11-30T15:46-03:00",
-    "occurrences": 28,
+    "occurrences": 29,
     "status": "abierta",
-    "last_seen": "2026-12-09T15:46-03:00"
+    "last_seen": "2026-12-09T23:46-03:00"
   },
   "44100ed85541": {
     "key": "xs003-delivery-stalled",
@@ -492,8 +492,9 @@
     "object": "",
     "first_seen": "2026-12-04T15:46-03:00",
     "occurrences": 16,
-    "status": "abierta",
-    "last_seen": "2026-12-09T15:46-03:00"
+    "status": "resuelta",
+    "last_seen": "2026-12-09T15:46-03:00",
+    "resolved_at": "2026-12-09T23:46-03:00"
   },
   "e58d86f6bb82": {
     "key": "xs003-landing-before-product",
@@ -511,9 +512,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-11-30T15:46-03:00",
-    "occurrences": 28,
+    "occurrences": 29,
     "status": "abierta",
-    "last_seen": "2026-12-09T15:46-03:00"
+    "last_seen": "2026-12-09T23:46-03:00"
   },
   "39d6e568dddd": {
     "fingerprint": "39d6e568dddd",
@@ -594,9 +595,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-01T15:46-03:00",
-    "occurrences": 25,
+    "occurrences": 26,
     "status": "abierta",
-    "last_seen": "2026-12-09T15:46-03:00"
+    "last_seen": "2026-12-09T23:46-03:00"
   },
   "284cb2283d7b": {
     "key": "xs003-stop-rule-reached",
@@ -635,9 +636,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-02T23:46-03:00",
-    "occurrences": 21,
+    "occurrences": 22,
     "status": "abierta",
-    "last_seen": "2026-12-09T15:46-03:00"
+    "last_seen": "2026-12-09T23:46-03:00"
   },
   "9f10c7ff6716": {
     "fingerprint": "9f10c7ff6716",
@@ -665,10 +666,10 @@
     "category": "anomalia",
     "priority": "P1",
     "title": "XS-003 sigue activa y ya pasó los USD 50 de la regla de corte, sin compras",
-    "evidence": "Gasto total conocido de la campaña: USD 71,28 (06/12, 07/12 y 08/12: USD 0; 09/12 hasta las 18:40 UTC: USD 0,80). Acumulado: 321 visitas, 6 agregados al carrito, 3 checkouts, 0 compras. Supera en USD 21,28 la regla 'USD 50 con ≥ 3 checkouts y 0 compras → pausar y revisar checkout/pago'.",
+    "evidence": "Gasto total de la campaña: USD 91,17 (09/12: USD 20,69, de los cuales USD 9,54 en anuncios de la XS-003 y USD 11,16 en los productos nuevos). Acumulado: 341 visitas, 6 agregados al carrito, 3 checkouts, 0 compras. Supera en USD 41,17 la regla 'USD 50 con ≥ 3 checkouts y 0 compras → pausar y revisar checkout/pago'.",
     "diagnosis": "HECHO: la condición de la regla de corte se cumple completa. INFERENCIA: si el dueño cambió ficha, carrito y políticas, puede querer probar la versión nueva; aun así la compra de prueba sigue sin hacerse y no hay ninguna venta en el historial de la tienda.",
     "confidence": "alta",
-    "impact": "Cada día activa suma hasta ~USD 30 sin evidencia de que el checkout funcione.",
+    "impact": "Con el presupuesto usado completo, cada día activa suma ~USD 20 sin evidencia de que el checkout funcione.",
     "action": "El dueño decide: pausar según la regla, o seguir con un límite nuevo explícito. Antes, la compra de prueba. El monitor no pausa ni modifica nada sin aprobación expresa.",
     "needs_approval": true,
     "fingerprint": "ac15d9d73fdf",
@@ -676,9 +677,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-03T23:46-03:00",
-    "occurrences": 18,
+    "occurrences": 19,
     "status": "abierta",
-    "last_seen": "2026-12-09T15:46-03:00"
+    "last_seen": "2026-12-09T23:46-03:00"
   },
   "34529f3ce201": {
     "key": "new-products-published-dec05",
@@ -696,9 +697,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-05T07:46-03:00",
-    "occurrences": 14,
+    "occurrences": 15,
     "status": "abierta",
-    "last_seen": "2026-12-09T15:46-03:00"
+    "last_seen": "2026-12-09T23:46-03:00"
   },
   "13c98d1e567f": {
     "fingerprint": "13c98d1e567f",
@@ -746,11 +747,11 @@
     "key": "new-product-adsets-active-in-xs003",
     "category": "anomalia",
     "priority": "P1",
-    "title": "Se activaron anuncios de los 3 productos nuevos dentro de la campaña XS-003",
-    "evidence": "Catálogo de Escalafy (sincronización 09/12 18:40 UTC): dentro de la campaña XS-003 (ACTIVE, 30.000 ARS/día a nivel campaña) aparecen 3 conjuntos nuevos en ACTIVE — 'CAM · Retro camera · US (nuevo)', 'KID · Kids camera · US (nuevo)' y 'RIZ · Auto curler · US (nuevo)' — con 6 anuncios activos (FH V2 · CAM · HOOK/VS, KID · GIFT/HOOK, RIZ · Flexible/VS). Las 4 campañas nuevas pasaron de PAUSED a ACTIVE, pero sus 7 conjuntos (15.000 ARS/día cada uno) siguen en PAUSED. Hasta las 18:40 UTC los anuncios nuevos no registran gasto; el gasto del 09/12 (USD 0,80) es de los anuncios de la XS-003.",
+    "title": "Los anuncios de los 3 productos nuevos ya gastan dentro de la campaña XS-003: USD 11,16 el 09/12 con 1 clic",
+    "evidence": "Sincronización 10/12 02:40 UTC. El 09/12 la campaña XS-003 gastó USD 20,69 (presupuesto de 30.000 ARS usado completo). De eso, USD 11,16 fueron a los 3 conjuntos nuevos — Retro camera USD 5,00 (74 impresiones, 1 clic), Auto curler USD 3,27 (48 impresiones, 0 clics), Kids camera USD 2,88 (18 impresiones, 0 clics) — y USD 9,54 a los anuncios de la XS-003 (2.005 impresiones, 22 visitas). Los anuncios nuevos pagan unos USD 80 cada mil impresiones contra ~USD 4,75 de la XS-003. Las 4 campañas nuevas siguen en ACTIVE con sus 7 conjuntos en PAUSED.",
     "diagnosis": "HECHO: el cambio no lo hizo el monitor. INFERENCIA: el dueño empezó a pautar los productos nuevos compartiendo el presupuesto de la XS-003. Esos tres productos siguen sin costo cargado en Shopify, sin compra de prueba, y la campaña donde se agregaron ya pasó la regla de corte sin ventas.",
     "confidence": "alta (hecho) / media (intención)",
-    "impact": "El presupuesto de 30.000 ARS/día (≈ USD 20/día) ya supera los USD 6/día aprobados en la fase 1; ahora se reparte entre 4 productos sin margen calculable para 3 de ellos. Si se activan los conjuntos de las campañas nuevas, se suman hasta 105.000 ARS/día más.",
+    "impact": "El gasto del 09/12 (USD 20,69) es más de 3 veces el tope aprobado de USD 6/día. Más de la mitad se fue a productos sin costo cargado, sin compra de prueba y con entrega casi nula (140 impresiones en total).",
     "action": "El dueño confirma si fue intencional y fija un tope total. Antes de que gasten: cargar costos de los 3 productos, hacer la compra de prueba y decidir qué pasa con la XS-003. El monitor no pausa ni modifica nada.",
     "needs_approval": true,
     "fingerprint": "832a7058b950",
@@ -758,8 +759,28 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-09T15:46-03:00",
+    "occurrences": 2,
+    "status": "abierta",
+    "last_seen": "2026-12-09T23:46-03:00"
+  },
+  "ed1cd18228e9": {
+    "fingerprint": "ed1cd18228e9",
+    "rule": "daily_spend_spike",
+    "object": "2026-12-09",
+    "priority": "P0",
+    "category": "anomalia",
+    "title": "Gasto del 2026-12-09 muy por encima de lo habitual",
+    "evidence": "USD 20.69 vs mediana USD 6.78.",
+    "diagnosis": "Cambio de presupuesto o campaña nueva.",
+    "confidence": "alta",
+    "impact": "Gasto no previsto.",
+    "action": "Verificar cambios recientes en Ads Manager.",
+    "needs_approval": true,
+    "value": 20.6919,
+    "source": "regla",
+    "first_seen": "2026-12-09T23:46-03:00",
     "occurrences": 1,
     "status": "abierta",
-    "last_seen": "2026-12-09T15:46-03:00"
+    "last_seen": "2026-12-09T23:46-03:00"
   }
 }

@@ -2027,5 +2027,27 @@
       "meta_ad_library": "blocked",
       "meta_ads_manager_pixel_facturacion": "partial"
     }
+  },
+  {
+    "run_id": "2026-12-09T23:46-03:00",
+    "started_at": "2026-12-09T23:46:25-03:00",
+    "finished_at": "2026-12-09T23:47:03-03:00",
+    "report": "2026-12-09T23-46-03-00.md",
+    "alerts_open": 14,
+    "alerts_notify": [
+      "[P1] USD 91.17 gastados en el período sin compras (cambio material)",
+      "[P1] Hay gasto o campañas activas durante la pausa intencional (cambio material)",
+      "[P0] Gasto del 2026-12-09 muy por encima de lo habitual (nueva)"
+    ],
+    "resolved": [
+      "La XS-003 casi no entrega desde el 06/12, con todo activo"
+    ],
+    "sources": {
+      "escalafy": "ok",
+      "shopify": "partial",
+      "competencia_web": "partial",
+      "meta_ad_library": "blocked",
+      "meta_ads_manager_pixel_facturacion": "partial"
+    }
   }
 ]
