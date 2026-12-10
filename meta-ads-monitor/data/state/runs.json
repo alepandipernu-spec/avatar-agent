@@ -2067,5 +2067,23 @@
       "meta_ad_library": "blocked",
       "meta_ads_manager_pixel_facturacion": "partial"
     }
+  },
+  {
+    "run_id": "2026-12-10T15:46-03:00",
+    "started_at": "2026-12-10T15:46:33-03:00",
+    "finished_at": "2026-12-10T15:47:25-03:00",
+    "report": "2026-12-10T15-46-03-00.md",
+    "alerts_open": 13,
+    "alerts_notify": [
+      "[P0] Dos días seguidos gastando ~USD 21/día (tope USD 6): más de la mitad en los 3 productos nuevos, con 2 visitas (escalada P1→P0)"
+    ],
+    "resolved": [],
+    "sources": {
+      "escalafy": "ok",
+      "shopify": "partial",
+      "competencia_web": "partial",
+      "meta_ad_library": "blocked",
+      "meta_ads_manager_pixel_facturacion": "partial"
+    }
   }
 ]
