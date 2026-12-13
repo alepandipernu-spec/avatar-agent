@@ -2199,5 +2199,23 @@
       "meta_ad_library": "blocked",
       "meta_ads_manager_pixel_facturacion": "partial"
     }
+  },
+  {
+    "run_id": "2026-12-13T07:46-03:00",
+    "started_at": "2026-12-13T07:46:30-03:00",
+    "finished_at": "2026-12-13T07:47:19-03:00",
+    "report": "2026-12-13T07-46-03-00.md",
+    "alerts_open": 13,
+    "alerts_notify": [],
+    "resolved": [
+      "Sin entrega desde la mañana del 11/12 (USD 0 en todo el 12/12 según sincronización de las 23:30), pero los 3 conjuntos nuevos siguen ACTIVE: USD 34,36 en 3 días con 3 visitas"
+    ],
+    "sources": {
+      "escalafy": "ok",
+      "shopify": "partial",
+      "competencia_web": "partial",
+      "meta_ad_library": "blocked",
+      "meta_ads_manager_pixel_facturacion": "partial"
+    }
   }
 ]
