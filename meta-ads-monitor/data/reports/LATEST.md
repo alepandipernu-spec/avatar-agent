@@ -1,21 +1,21 @@
-# Flubberhome · Meta Ads Monitor · 2026-12-13T15:46-03:00
+# Flubberhome · Meta Ads Monitor · 2026-12-13T23:46-03:00
 
 Período: 2026-11-14 → 2026-12-13 · comparado con 2026-10-15 → 2026-11-13 · moneda USD · zona America/Argentina/Buenos_Aires · modo read_only
 
 ## A. Resumen ejecutivo
 
-- Escalafy no trae datos de Meta desde las 23:30 del 12/12 (más de 16 h), aunque el token está OK: no se sabe si XS-003 volvió a gastar hoy. La campaña (30.000 ARS/día), sus 3 conjuntos nuevos y sus 6 anuncios siguen ACTIVE.
+- Escalafy lleva 24 h sin traer datos de Meta (última sincronización 12/12 23:30 hora de Buenos Aires): no se sabe si XS-003 volvió a gastar. La campaña (30.000 ARS/día) y sus 3 conjuntos nuevos siguen ACTIVE. Se abre un P2 por la sincronización.
 - Gasto de Meta en 30 días (14/11–13/12) USD 126,57 con 3 checkouts y 0 compras (USD 76,57 por encima de la regla de corte). Tienda sin cambios: 0 pedidos.
-- Competencia sin cambios: Gadnic, Lena Vegetal y Aurevia con los mismos precios y stock.
-- Alertas abiertas: 13 (5 P0/P1). Nuevas o con cambio en esta ejecución: 0. Resueltas: 0.
+- Competencia no revisada en esta ejecución; próxima revisión 14/12 15:46.
+- Alertas abiertas: 14 (5 P0/P1). Nuevas o con cambio en esta ejecución: 1. Resueltas: 0.
 
 ## B. Estado técnico
 
 | Fuente | Estado | Detalle |
 | --- | --- | --- |
-| escalafy | partial | La última sincronización de Meta sigue siendo 13/12 02:30 UTC (más de 16 h sin sincronizar). Tablero 14/11–13/12, reporte por conjunto con días (11–13/12), catálogo de campañas, conjuntos y anuncios activos, cuentas (token OK a las 18:46 UTC) y activos (2 píxeles, 0 páginas, IG 17841447093080625). |
+| escalafy | partial | La última sincronización de Meta sigue siendo 13/12 02:30 UTC (24 h sin sincronizar). Tablero 14/11–13/12, reporte por conjunto con días (11–13/12) y catálogo de campañas y conjuntos activos. |
 | shopify | partial | Pedidos (0), productos (sin cambios), políticas, #D1 (OPEN) y tema principal 'FH 05-12 Productos aparte (revisar)' (sin cambios) leídos. El embudo de sesiones sigue sin poder leerse. |
-| competencia_web | ok | Gadnic (Bidcom), Lena Vegetal y Aurevia (Farmatodo) leídos con Exa. |
+| competencia_web | partial | Sin revisión en esta ejecución; próxima 14/12 15:46. |
 | meta_ad_library | blocked | facebook.com no resuelve desde la nube (política de red). |
 | meta_ads_manager_pixel_facturacion | partial | Activos vía Escalafy 13/12 (token OK, 2 píxeles 'FLUBBERHOMME PIXEL', 0 páginas, IG 17841447093080625 en 200 creatividades). Estado de revisión de anuncios, facturación y límite de gasto sin acceso. |
 
@@ -37,9 +37,9 @@ Período: 2026-11-14 → 2026-12-13 · comparado con 2026-10-15 → 2026-11-13 �
 - 02/12 23:46: 612 sesiones, 10 con carrito y 19 al checkout en el período (+56, +3 y +2 desde las 15:46) sin gasto en Meta; coinciden con el cambio de tema y de productos (probablemente pruebas del dueño). No confirmado.
 - 04/12 23:46: embudo de Shopify no disponible (herramienta de analítica sin conectar); sesiones, carritos y checkouts quedan como no disponibles en esta ejecución.
 - 10/12: el período previo (12/10–10/11) no trae agregados al carrito ni checkouts de Meta en el dashboard: quedan como no disponibles.
-- 13/12 15:46: embudo de Shopify no disponible por vigésima séptima ejecución seguida; sesiones de ambos períodos quedan como no disponibles.
-- 13/12 15:46: Escalafy no sincroniza Meta desde 13/12 02:30 UTC (más de 16 h) aunque el token responde OK; el 13/12 queda sin datos y no se puede saber si la entrega se reanudó hoy.
-- 13/12 15:46: período anterior (15/10–13/11) en 0; cifras provisionales desde el 11/12.
+- 13/12 23:46: embudo de Shopify no disponible por vigésima octava ejecución seguida; sesiones de ambos períodos quedan como no disponibles.
+- 13/12 23:46: Escalafy no sincroniza Meta desde 13/12 02:30 UTC (24 h); el 13/12 queda sin datos y se abre un hallazgo P2 por la falta de sincronización.
+- 13/12 23:46: período anterior (15/10–13/11) en 0; cifras provisionales desde el 11/12.
 - Métricas no disponibles en esta ejecución: frecuencia por anuncio, CTR de enlace nativo de Meta, retención de video 25/50/75/95%, ventana de atribución, estado de revisión de anuncios, estado de facturación, historial de cambios de configuración, desglose por ubicación, dispositivo, edad.
 
 ## C. Rendimiento publicitario
@@ -136,6 +136,7 @@ Nota: las sesiones de Shopify incluyen tráfico orgánico y directo; el paso Met
 - [P2] El gasto fuerte del 26/11 fue antes de que existiera la ficha activa del producto — Evidencia: USD 11,75 y 102 visitas el 26/11. La ficha activa 'Hidrolavadora inalámbrica XS-003' se creó el 27/11 15:51 UTC; la anterior (24/11) sigue en DRAFT. El tema principal 'Flubberhome — 01 Cubeta · revisión privada' se guardó el 26/11 15:01 UTC. Diagnóstico: INFERENCIA: si los anuncios llevaban a la ficha del producto, el 26/11 los visitantes pudieron encontrar una página no disponible o un tema a medio publicar. No se pudo ver la URL de destino de los anuncios. Confianza: baja. Acción: El dueño confirma la URL de destino de los anuncios y abre la ficha desde un celular.
 - [P2] La cuenta publicitaria tiene 2 píxeles con el mismo nombre — Evidencia: Escalafy (lectura en vivo de Meta, 28/10): "FLUBBERHOMME PIXEL" id 1619735073111741 y "FLUBBERHOMME PIXEL" id 1992478898822629. Diagnóstico: Si la tienda manda eventos a uno y las campañas optimizan con el otro, Meta no ve las compras ni los carritos. Podría explicar parte del desfase de carritos entre Meta y Shopify. No verificado: no se puede ver desde acá qué píxel está instalado en Shopify ni cuál usan los conjuntos. Confianza: media. Acción: En Events Manager: ver cuál de los dos recibe eventos de flubberhomme.com y usar solo ese en los conjuntos. No borrar nada sin revisar. (requiere aprobación)
 - [P2] Tres productos nuevos publicados sin costo cargado ni compra de prueba — Evidencia: 05/12 04:29 UTC: 'Retro Screen-Free Digital Camera' (USD 69,90), 'Kids Digital Camera 1080P HD' (USD 59,90) y 'Cordless Automatic Hair Curler' (USD 49,90) pasaron a ACTIVE y están publicados en la tienda online. Sin costo unitario en Shopify, sin seguimiento de inventario (0 unidades). Ningún anuncio de Meta apunta a ellos todavía. 05/12 ~13:00 UTC: la cámara retro y el rizador se volvieron a editar; siguen sin costo. Diagnóstico: INFERENCIA: el dueño amplía el catálogo más allá de la XS-003. Sin costo cargado, Escalafy calculará margen y ganancia inflados si se venden; no hay evidencia de compra de prueba ni de proveedor confirmado. Confianza: alta (hecho) / media (intención). Acción: Cargar el costo de cada variante, confirmar proveedor y plazos de envío a EE. UU., revisar que las políticas cubran estos productos y hacer una compra de prueba antes de pautarlos.
+- [P2] Escalafy lleva 24 h sin sincronizar Meta: no se ve si XS-003 volvió a gastar — Evidencia: last_synced_at de Meta = 13/12 02:30 UTC en las ejecuciones de 13/12 07:46, 15:46 y 23:46. El token de Meta respondió OK a las 18:46 UTC del 13/12. Mientras tanto la campaña XS-003 (30.000 ARS/día) y sus 3 conjuntos nuevos siguen ACTIVE según la última foto. Diagnóstico: Sin sincronización, el monitor no puede detectar si la entrega se reanudó ni cuánto gasta. La causa no se ve desde aquí (demora de Escalafy o problema de la integración). Confianza: alta. Acción: Mirar el gasto de hoy directamente en el Administrador de anuncios de Meta y, en Escalafy (Integraciones), revisar el estado de la sincronización de Meta. No se cambia nada sin tu aprobación. (requiere aprobación)
 - [P2] Entrega intermitente: el gasto se prende y se apaga — Evidencia: 12 de 30 días con gasto; 6 cortes en el período. Diagnóstico: Pausas manuales frecuentes, límite de gasto alcanzado o pagos rechazados. Cada corte reinicia el aprendizaje. Confianza: media. Acción: Revisar el historial de actividad y Facturación en Ads Manager.
 
 **OPORTUNIDAD**
@@ -144,78 +145,7 @@ Nota: las sesiones de Shopify incluyen tráfico orgánico y directo; el paso Met
 
 ## F. Inteligencia competitiva
 
-**Gadnic (vía Bidcom)** (cambió) · bidcom.com.ar · mercado AR · verificado 2026-12-13
-- Precio/oferta: No visible en la página consultada; ya no figura 'preventa'. Envío en el día en AMBA, envío gratis a todo el país, 10 disponibles.
-- Propuesta: Marca local conocida; 3 modos + luz infrarroja, temporizador 10 min, depósito <6 ml, USB-C, 1400 mAh.
-- Mensajes: Rutina doméstica; sin promesas de crecimiento en el texto leído. Garantía de fábrica 12 meses.
-- Formatos: No obtenido (sin acceso a la Biblioteca de anuncios).
-- Hecho observado: Ofrece 12 meses de garantía y envío gratis.
-- Hecho observado: Ficha técnica completa y medible (batería, potencia, tiempos).
-- Hecho observado: 22/10: desapareció el aviso de preventa; agrega 'envío en el día en AMBA'.
-- Hecho observado: 30/10: la página muestra '12 meses de garantía de fábrica', '1 vendidos', temporizador de 10 min, batería 1400 mAh (~3 h) y depósito de menos de 6 ml; precio sigue sin aparecer en el extracto.
-- Hecho observado: 02/11: pasó de '1 vendidos' a '2 vendidos'; sigue con 12 meses de garantía, envío gratis y 10 disponibles; precio no visible en el extracto.
-- Hecho observado: 05/11: pasó de '2 vendidos' (02/11) a '10 vendidos' con calificación 4.5; ahora dice 'Envío a todo el país' (ya no 'gratis') y la línea de 12 meses de garantía no apareció en el extracto. Precio sigue sin verse.
-- Hecho observado: 08/11: pasó de '10 vendidos' (05/11) a '21 vendidos', calificación 4.5, 10 disponibles; precio sigue sin verse en el extracto.
-- Hecho observado: 11/11: pasó de '21 vendidos' (08/11) a '23 vendidos'; 4.5, 10 disponibles, envío en el día en AMBA; precio sin verse en el extracto.
-- Hecho observado: 14/11: sigue en '23 vendidos', 4.5, 10 disponibles; vuelve a verse 'Garantía: 12 meses'. Precio sin verse en el extracto.
-- Hecho observado: 30/11: ficha en Bidcom accesible; 23 vendidos, 4,5 estrellas, 10 disponibles, envío en el día en AMBA. Precio no visible en el extracto.
-- Hecho observado: 04/12: sin cambios visibles: 23 vendidos, 4,5 estrellas, 10 disponibles; precio no visible en el extracto.
-- Hecho observado: 07/12: sin cambios visibles: 23 vendidos, 4,5 estrellas, 10 disponibles, envío en el día en AMBA; precio no visible en el extracto.
-- Hecho observado: 10/12: sin cambios visibles: 23 vendidos, 4,5 estrellas, 10 disponibles, envío en el día en AMBA; precio no visible en el extracto; describe masaje + luz infrarroja + depósito de menos de 6 ml sin prometer crecimiento.
-- Hecho observado: 13/12: sin cambios visibles: 23 vendidos, 4,5 estrellas, 10 disponibles, envío en el día en AMBA, garantía 12 meses; precio no visible en el extracto; describe masaje + luz infrarroja + depósito sin prometer crecimiento.
-- Inferencia: Compite en confianza de marca local y garantía, no en precio.
-- Inferencia: Una marca local ofrece 12 meses de garantía y envío gratis a todo el país; ScalpCare hoy no muestra garantía en la ficha.
-- Hipótesis: La garantía larga es un argumento que Flubberhome no puede igualar hoy.
-- No obtenible: Anuncios activos, presupuesto, ventas.
-- Fuentes: https://home-test.bidcom.com.ar/masajeador-capilar/masajeador-capilar-electrico-gadnic-con-luz-infrarroja-3-modos-deposito-para-liquidos-1400-mah-5w-tipo-c
-
-**Lena Vegetal** (cambió) · lenacosmetica.com.ar · mercado AR · verificado 2026-12-13
-- Precio/oferta: ARS 25.600 (tachado ARS 32.000, '20% OFF'); ARS 20.480 con transferencia (20% off); 3 cuotas sin interés. Envío gratis desde ARS 60.000.
-- Propuesta: Kit masajeador + tónico de romero y salvia (60 ml).
-- Mensajes: 'Control caída', 'frena la caída', 'estimula el crecimiento', 'activar el chi'.
-- Formatos: No obtenido.
-- Hecho observado: Vende el aparato junto con un tónico propio.
-- Hecho observado: Descuento extra por transferencia (20%).
-- Hecho observado: 22/10: la página muestra a la vez 'Sin stock' y 'Solo quedan 3 en stock' con botón de compra; el estado real no se puede determinar.
-- Hecho observado: La página dice '+70 vendidos' (dato del vendedor, no verificado).
-- Hecho observado: 30/10: sin cambio de precio (ARS 25.600, tachado ARS 32.000); suma urgencia por stock ('¡Solo quedan 3 en stock!', 'es el último') y cupón BIENVENIDA 10%.
-- Hecho observado: 02/11: sin cambios (ARS 25.600, tachado ARS 32.000; 'Solo quedan 3 en stock').
-- Hecho observado: 05/11: sin cambios (ARS 25.600, tachado ARS 32.000).
-- Hecho observado: 08/11: sin cambios de precio (ARS 25.600, tachado ARS 32.000); muestra '+70 vendidos'. La plantilla incluye el texto 'Sin stock', pero no se puede confirmar si aplica a este producto.
-- Hecho observado: 11/11: el extracto leído cortó antes del precio; no se pudo verificar (último dato: ARS 25.600 el 08/11).
-- Hecho observado: 14/11: precio igual (ARS 25.600, tachado ARS 32.000; ARS 20.480 por transferencia); '+70 vendidos' y ahora '¡Solo quedan 3 en stock!'; ofrece cupón 'BIENVENIDA' 10% off.
-- Hecho observado: 30/11: la ficha muestra el aviso de sin stock para agregar al carrito; envío gratis desde ARS 60.000. Precio no visible en el extracto.
-- Hecho observado: 04/12: sigue mostrando el aviso de sin stock para agregar al carrito; precio no visible.
-- Hecho observado: 07/12: sin cambios: ARS 25.600 (tachado 32.000, 20% OFF), ARS 20.480 por transferencia, +70 vendidos; la página sigue mostrando a la vez "sin stock" y "solo quedan 3".
-- Hecho observado: 10/12: sin cambios: ARS 25.600 (tachado 32.000, 20% OFF), ARS 20.480 por transferencia, +70 vendidos; sigue mostrando a la vez "sin stock" y "solo quedan 3".
-- Hecho observado: 13/12: sin cambios: ARS 25.600 (tachado 32.000, 20% OFF), ARS 20.480 por transferencia, "¡Solo quedan 3 en stock!"; el tónico sigue diciendo que "frena la caída" y "estimula el crecimiento".
-- Inferencia: El bundle con líquido resuelve la pregunta '¿qué le pongo al depósito?'.
-- Hipótesis: Un kit con tónico podría subir el valor percibido; requiere proveedor y verificar claims.
-- No obtenible: Anuncios, ventas.
-- Fuentes: https://www.lenacosmetica.com.ar/productos/scalp-masajeador-capilar-tonico-capilar-control-caida/
-
-**AUREVIA (en Farmatodo)** (cambió) · farmatodo.com.co · mercado CO · verificado 2026-12-13
-- Precio/oferta: COP 89.900, sin precio tachado visible; 8 unidades; despacho 4–5 días.
-- Propuesta: Venta dentro de una cadena de farmacias (confianza del canal).
-- Mensajes: 'Rejuvenecedor de folículos', 'ideal para frenar la caída'.
-- Formatos: No obtenido.
-- Hecho observado: Producto similar vendido en farmacia en Colombia.
-- Hecho observado: 22/10: el precio subió de COP 37.425 (lista 49.900) a COP 89.900.
-- Hecho observado: 30/10: sin cambios (COP 89.900, 8 unidades, despacho 4–5 días, sin reseñas).
-- Hecho observado: 02/11: sin cambios (COP 89.900, 8 unidades, sin reseñas).
-- Hecho observado: 05/11: sin cambios (COP 89.900, 8 unidades, sin reseñas).
-- Hecho observado: 08/11: precio igual (COP 89.900); pasó de 8 a 7 unidades disponibles; sigue sin reseñas.
-- Hecho observado: 11/11: sin cambios (COP 89.900, 7 unidades, sin reseñas).
-- Hecho observado: 14/11: sin cambios (COP 89.900, 7 unidades, sin reseñas).
-- Hecho observado: 30/11: sin cambios de precio (COP 89.900, 7 unidades, despacho 4–5 días).
-- Hecho observado: 04/12: sin cambios (COP 89.900, 7 unidades, despacho 4–5 días).
-- Hecho observado: 07/12: sin cambios (COP 89.900, 7 unidades, despacho 4–5 días, sin reseñas).
-- Hecho observado: 10/12: sin cambios: COP 89.900, 7 unidades, despacho 4–5 días, sin reseñas; sigue diciendo "ideal para frenar la caída".
-- Hecho observado: 13/12: sin cambios: COP 89.900, 7 unidades, despacho 4–5 días, sin reseñas; sigue diciendo "ideal para frenar la caída".
-- Inferencia: En CO el canal farmacia da confianza que una tienda nueva no tiene.
-- No obtenible: Anuncios, ventas.
-- Fuentes: https://www.farmatodo.com.co/producto/500031920-rejuvenecedor-de-foliculos-capilares-y-aplicador-de-tonico-aurevia-caja-x-1
-
+- No se examinaron competidores en esta ejecución.
 - Patrón: HECHO: 7 de las 9 fichas del registro muestran precio tachado o '% OFF' (Gadnic y los genéricos de Amazon no); en Argentina además hay 10–20% de descuento por transferencia.
 - Patrón: HECHO: la mayoría promete anticaída o crecimiento; solo Gadnic y los genéricos de Amazon se quedan en masaje y aplicación.
 - Patrón: HECHO: los que más destacan confianza la apoyan en garantía (12 meses, 1 año, 120 días) o en el canal (farmacia, marca local).
@@ -318,19 +248,20 @@ Nota: las sesiones de Shopify incluyen tráfico orgánico y directo; el paso Met
 
 ## J. Alertas
 
-- **[P1] USD 126.57 gastados en el período sin compras** · ya conocida · detectada 2026-12-03T23:46-03:00 · veces: 30 · confianza media · impacto: Gasto sin retorno verificable. · acción: Antes de reactivar gasto, probar el checkout de punta a punta y revisar la oferta (ver experimentos).
-- **[P1] Tráfico sin ventas: 0 pedidos en 365 días** · ya conocida · detectada 2026-10-17T14:21-03:00 · veces: 132 · confianza alta (hecho) / media (causa) · impacto: Todo gasto en anuncios es improductivo hasta resolverlo. · acción: EXP-001 (compra de prueba) antes de cualquier gasto nuevo; después EXP-002 y EXP-003. · requiere aprobación
-- **[P1] Posible cobro en pesos del monto en dólares con Mercado Pago** · ya conocida · detectada 2026-10-17T23:46-03:00 · veces: 131 · confianza baja · impacto: Bloquea o arruina las ventas en Argentina. · acción: Compra real con Mercado Pago (reembolsable). Si cobra en ARS, desactivarlo. · requiere aprobación
-- **[P1] Hay gasto o campañas activas durante la pausa intencional** · ya conocida · detectada 2026-11-30T15:46-03:00 · veces: 40 · confianza alta · impacto: Gasto no aprobado. · acción: Confirmar con el dueño quién lo activó y si estaba aprobado. · requiere aprobación
-- **[P1] XS-003 sigue activa y ya pasó los USD 50 de la regla de corte, sin compras** · ya conocida · detectada 2026-12-03T23:46-03:00 · veces: 30 · confianza alta · impacto: Cada día activa suma ~USD 20–28 sin evidencia de que el checkout funcione. · acción: El dueño decide: pausar según la regla, o seguir con un límite nuevo explícito. Antes, la compra de prueba. El monitor no pausa ni modifica nada sin aprobación expresa. · requiere aprobación
-- **[P2] Entrega intermitente: el gasto se prende y se apaga** · ya conocida · detectada 2026-12-12T07:46-03:00 · veces: 5 · confianza media · impacto: Los resultados no son comparables entre días y Meta no sale de aprendizaje. · acción: Revisar el historial de actividad y Facturación en Ads Manager.
-- **[P2] Políticas reescritas para la XS-003 (03/12); falta identificar al vendedor** · ya conocida · detectada 2026-10-17T23:46-03:00 · veces: 131 · confianza alta (hecho) / baja (riesgo legal) · impacto: Menor que antes: las políticas existen y son coherentes con el producto. · acción: Revisar con un profesional si hace falta identificar al vendedor y suavizar la condición de 'sin uso'. · requiere aprobación
-- **[P2] La cuenta publicitaria tiene 2 píxeles con el mismo nombre** · ya conocida · detectada 2026-10-28T15:46-03:00 · veces: 99 · confianza media · impacto: Optimización y medición rotas cuando vuelvan las campañas. · acción: En Events Manager: ver cuál de los dos recibe eventos de flubberhomme.com y usar solo ese en los conjuntos. No borrar nada sin revisar. · requiere aprobación
-- **[P2] Campaña XS-003 reactivada el 03/12 con 4 anuncios copiados** · ya conocida · detectada 2026-11-30T15:46-03:00 · veces: 40 · confianza alta (hecho) / baja (quién la creó) · impacto: Gasto real nuevo; el límite aprobado en la configuración era USD 0 (pausa) o USD 6/día en fase 1. El presupuesto cargado (30.000 ARS/día) supera ese límite. · acción: El dueño confirma que la reactivación es intencional y el presupuesto que quiere. · requiere aprobación
-- **[P2] El gasto fuerte del 26/11 fue antes de que existiera la ficha activa del producto** · ya conocida · detectada 2026-11-30T15:46-03:00 · veces: 40 · confianza baja · impacto: Explicaría 107 visitas con 1 solo agregado al carrito. · acción: El dueño confirma la URL de destino de los anuncios y abre la ficha desde un celular.
-- **[P2] 3 checkouts de la campaña XS-003, sin compra** · ya conocida · detectada 2026-12-01T15:46-03:00 · veces: 37 · confianza baja · impacto: Si el checkout falla, todo el gasto de la campaña se pierde. · acción: Hacer la compra de prueba (EXP-001) antes de que la campaña llegue a USD 50.
-- **[P2] La tienda pasó de un solo producto (XS-003) a cuatro activos, con un tema nuevo** · ya conocida · detectada 2026-12-02T23:46-03:00 · veces: 33 · confianza alta (hecho) / media (intención) · impacto: Cambia el foco del monitor: los hallazgos y la competencia de ScalpCare dejan de ser prioritarios. · acción: El dueño confirma que XS-003 es el producto principal y que el tema nuevo está listo para clientes. Con eso, el registro de competencia pasa a hidrolavadoras inalámbricas.
-- **[P2] Tres productos nuevos publicados sin costo cargado ni compra de prueba** · ya conocida · detectada 2026-12-05T07:46-03:00 · veces: 26 · confianza alta (hecho) / media (intención) · impacto: Riesgo de margen mal medido y de vender sin poder cumplir (envío, plazos, política) si llegan pedidos. · acción: Cargar el costo de cada variante, confirmar proveedor y plazos de envío a EE. UU., revisar que las políticas cubran estos productos y hacer una compra de prueba antes de pautarlos.
+- **[P1] USD 126.57 gastados en el período sin compras** · ya conocida · detectada 2026-12-03T23:46-03:00 · veces: 31 · confianza media · impacto: Gasto sin retorno verificable. · acción: Antes de reactivar gasto, probar el checkout de punta a punta y revisar la oferta (ver experimentos).
+- **[P1] Tráfico sin ventas: 0 pedidos en 365 días** · ya conocida · detectada 2026-10-17T14:21-03:00 · veces: 133 · confianza alta (hecho) / media (causa) · impacto: Todo gasto en anuncios es improductivo hasta resolverlo. · acción: EXP-001 (compra de prueba) antes de cualquier gasto nuevo; después EXP-002 y EXP-003. · requiere aprobación
+- **[P1] Posible cobro en pesos del monto en dólares con Mercado Pago** · ya conocida · detectada 2026-10-17T23:46-03:00 · veces: 132 · confianza baja · impacto: Bloquea o arruina las ventas en Argentina. · acción: Compra real con Mercado Pago (reembolsable). Si cobra en ARS, desactivarlo. · requiere aprobación
+- **[P1] Hay gasto o campañas activas durante la pausa intencional** · ya conocida · detectada 2026-11-30T15:46-03:00 · veces: 41 · confianza alta · impacto: Gasto no aprobado. · acción: Confirmar con el dueño quién lo activó y si estaba aprobado. · requiere aprobación
+- **[P1] XS-003 sigue activa y ya pasó los USD 50 de la regla de corte, sin compras** · ya conocida · detectada 2026-12-03T23:46-03:00 · veces: 31 · confianza alta · impacto: Cada día activa suma ~USD 20–28 sin evidencia de que el checkout funcione. · acción: El dueño decide: pausar según la regla, o seguir con un límite nuevo explícito. Antes, la compra de prueba. El monitor no pausa ni modifica nada sin aprobación expresa. · requiere aprobación
+- **[P2] Entrega intermitente: el gasto se prende y se apaga** · ya conocida · detectada 2026-12-12T07:46-03:00 · veces: 6 · confianza media · impacto: Los resultados no son comparables entre días y Meta no sale de aprendizaje. · acción: Revisar el historial de actividad y Facturación en Ads Manager.
+- **[P2] Políticas reescritas para la XS-003 (03/12); falta identificar al vendedor** · ya conocida · detectada 2026-10-17T23:46-03:00 · veces: 132 · confianza alta (hecho) / baja (riesgo legal) · impacto: Menor que antes: las políticas existen y son coherentes con el producto. · acción: Revisar con un profesional si hace falta identificar al vendedor y suavizar la condición de 'sin uso'. · requiere aprobación
+- **[P2] La cuenta publicitaria tiene 2 píxeles con el mismo nombre** · ya conocida · detectada 2026-10-28T15:46-03:00 · veces: 100 · confianza media · impacto: Optimización y medición rotas cuando vuelvan las campañas. · acción: En Events Manager: ver cuál de los dos recibe eventos de flubberhomme.com y usar solo ese en los conjuntos. No borrar nada sin revisar. · requiere aprobación
+- **[P2] Escalafy lleva 24 h sin sincronizar Meta: no se ve si XS-003 volvió a gastar** · reabierta · detectada 2026-12-13T23:46-03:00 · veces: 1 · confianza alta · impacto: Gasto sin vigilancia: un día de entrega normal ronda USD 20–28. · acción: Mirar el gasto de hoy directamente en el Administrador de anuncios de Meta y, en Escalafy (Integraciones), revisar el estado de la sincronización de Meta. No se cambia nada sin tu aprobación. · requiere aprobación
+- **[P2] Campaña XS-003 reactivada el 03/12 con 4 anuncios copiados** · ya conocida · detectada 2026-11-30T15:46-03:00 · veces: 41 · confianza alta (hecho) / baja (quién la creó) · impacto: Gasto real nuevo; el límite aprobado en la configuración era USD 0 (pausa) o USD 6/día en fase 1. El presupuesto cargado (30.000 ARS/día) supera ese límite. · acción: El dueño confirma que la reactivación es intencional y el presupuesto que quiere. · requiere aprobación
+- **[P2] El gasto fuerte del 26/11 fue antes de que existiera la ficha activa del producto** · ya conocida · detectada 2026-11-30T15:46-03:00 · veces: 41 · confianza baja · impacto: Explicaría 107 visitas con 1 solo agregado al carrito. · acción: El dueño confirma la URL de destino de los anuncios y abre la ficha desde un celular.
+- **[P2] 3 checkouts de la campaña XS-003, sin compra** · ya conocida · detectada 2026-12-01T15:46-03:00 · veces: 38 · confianza baja · impacto: Si el checkout falla, todo el gasto de la campaña se pierde. · acción: Hacer la compra de prueba (EXP-001) antes de que la campaña llegue a USD 50.
+- **[P2] La tienda pasó de un solo producto (XS-003) a cuatro activos, con un tema nuevo** · ya conocida · detectada 2026-12-02T23:46-03:00 · veces: 34 · confianza alta (hecho) / media (intención) · impacto: Cambia el foco del monitor: los hallazgos y la competencia de ScalpCare dejan de ser prioritarios. · acción: El dueño confirma que XS-003 es el producto principal y que el tema nuevo está listo para clientes. Con eso, el registro de competencia pasa a hidrolavadoras inalámbricas.
+- **[P2] Tres productos nuevos publicados sin costo cargado ni compra de prueba** · ya conocida · detectada 2026-12-05T07:46-03:00 · veces: 27 · confianza alta (hecho) / media (intención) · impacto: Riesgo de margen mal medido y de vender sin poder cumplir (envío, plazos, política) si llegan pedidos. · acción: Cargar el costo de cada variante, confirmar proveedor y plazos de envío a EE. UU., revisar que las políticas cubran estos productos y hacer una compra de prueba antes de pautarlos.
 
 ## K. Decisiones pendientes (requieren aprobación expresa)
 
@@ -345,12 +276,12 @@ Nota: las sesiones de Shopify incluyen tráfico orgánico y directo; el paso Met
 
 ## L. Estado de la ejecución
 
-- Inicio: 2026-12-13T15:46:32-03:00 · Fin del análisis: 2026-12-13T15:47:08-03:00
-- Completado: Escalafy: tablero, reporte por conjunto con días, catálogo de campañas, conjuntos y anuncios, cuentas y activos
+- Inicio: 2026-12-13T23:46:34-03:00 · Fin del análisis: 2026-12-13T23:47:01-03:00
+- Completado: Escalafy: tablero, reporte por conjunto con días, catálogo de campañas y conjuntos
 - Completado: Shopify: pedidos (0), productos y costos, políticas, #D1 (OPEN) y tema principal
-- Completado: Competencia: Gadnic, Lena Vegetal, Aurevia
 - Parcial: Escalafy: sin sincronización de Meta desde 13/12 02:30 UTC
+- Parcial: Competencia: no toca en esta ejecución (próxima 14/12 15:46)
 - Falló: Shopify: embudo de sesiones no disponible
 - Falló: Biblioteca de anuncios de Meta: bloqueada por la red
-- Próxima ejecución programada: 2026-12-13 23:46 (America/Argentina/Buenos_Aires) — tarea trig_01W98gbW1v5HysUuvdqXiFXe
-- Snapshot: data/snapshots/2026-12-13T15-46-03-00.json
+- Próxima ejecución programada: 2026-12-14 07:46 (America/Argentina/Buenos_Aires) — tarea trig_01W98gbW1v5HysUuvdqXiFXe
+- Snapshot: data/snapshots/2026-12-13T23-46-03-00.json
