@@ -15,9 +15,9 @@
     "value": 126.5744,
     "source": "regla",
     "first_seen": "2026-12-03T23:46-03:00",
-    "occurrences": 54,
+    "occurrences": 55,
     "status": "abierta",
-    "last_seen": "2026-12-21T15:46-03:00"
+    "last_seen": "2026-12-21T23:46-03:00"
   },
   "8e71a9a45d79": {
     "fingerprint": "8e71a9a45d79",
@@ -77,9 +77,9 @@
     "value": 6,
     "source": "regla",
     "first_seen": "2026-12-12T07:46-03:00",
-    "occurrences": 29,
+    "occurrences": 30,
     "status": "abierta",
-    "last_seen": "2026-12-21T15:46-03:00"
+    "last_seen": "2026-12-21T23:46-03:00"
   },
   "48c5633c7eca": {
     "fingerprint": "48c5633c7eca",
@@ -223,9 +223,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-17T14:21-03:00",
-    "occurrences": 156,
+    "occurrences": 157,
     "status": "abierta",
-    "last_seen": "2026-12-21T15:46-03:00"
+    "last_seen": "2026-12-21T23:46-03:00"
   },
   "d26d8144ca22": {
     "key": "trust-guarantee-gap",
@@ -306,9 +306,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-17T23:46-03:00",
-    "occurrences": 155,
+    "occurrences": 156,
     "status": "abierta",
-    "last_seen": "2026-12-21T15:46-03:00"
+    "last_seen": "2026-12-21T23:46-03:00"
   },
   "22f9e5d57bc7": {
     "key": "refund-policy-legal",
@@ -326,9 +326,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-17T23:46-03:00",
-    "occurrences": 155,
+    "occurrences": 156,
     "status": "abierta",
-    "last_seen": "2026-12-21T15:46-03:00"
+    "last_seen": "2026-12-21T23:46-03:00"
   },
   "58ac1ee3d240": {
     "fingerprint": "58ac1ee3d240",
@@ -388,9 +388,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-10-28T15:46-03:00",
-    "occurrences": 123,
+    "occurrences": 124,
     "status": "abierta",
-    "last_seen": "2026-12-21T15:46-03:00"
+    "last_seen": "2026-12-21T23:46-03:00"
   },
   "b354b77a1305": {
     "key": "new-product-cuadernos-live",
@@ -417,8 +417,8 @@
     "key": "escalafy-meta-sync-stale",
     "category": "anomalia",
     "priority": "P1",
-    "title": "Escalafy lleva 208 h sin sincronizar Meta: casi nueve días sin ver el gasto de XS-003, que sigue ACTIVE",
-    "evidence": "last_synced_at de Meta = 13/12 02:30 UTC en todas las ejecuciones desde 13/12 07:46 hasta 21/12 15:46 (208 h). El token de Meta respondió OK a las 18:46 UTC del 21/12, así que la conexión existe pero la sincronización no corre. La campaña XS-003 (30.000 ARS/día) y sus 3 conjuntos nuevos siguen ACTIVE según la última foto. Los días 13/12 a 21/12 quedan sin datos (null).",
+    "title": "Escalafy lleva 216 h sin sincronizar Meta: nueve días sin ver el gasto de XS-003, que sigue ACTIVE",
+    "evidence": "last_synced_at de Meta = 13/12 02:30 UTC en todas las ejecuciones desde 13/12 07:46 hasta 21/12 23:46 (216 h). El token de Meta respondió OK a las 02:46 UTC del 22/12, así que la conexión existe pero la sincronización no corre. La campaña XS-003 (30.000 ARS/día) y sus 3 conjuntos nuevos siguen ACTIVE según la última foto. Los días 13/12 a 21/12 quedan sin datos (null).",
     "diagnosis": "Sin sincronización, el monitor no puede detectar si la entrega se reanudó ni cuánto gasta. La causa no se ve desde aquí (demora de Escalafy o problema de la integración).",
     "confidence": "alta",
     "impact": "Gasto sin vigilancia: si la entrega se reanudó, pueden ser USD 180–230 en nueve días sin que el monitor lo vea.",
@@ -429,9 +429,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-13T23:46-03:00",
-    "occurrences": 24,
+    "occurrences": 25,
     "status": "abierta",
-    "last_seen": "2026-12-21T15:46-03:00"
+    "last_seen": "2026-12-21T23:46-03:00"
   },
   "89d3f6d03522": {
     "fingerprint": "89d3f6d03522",
@@ -449,9 +449,9 @@
     "value": 126.5744,
     "source": "regla",
     "first_seen": "2026-11-30T15:46-03:00",
-    "occurrences": 64,
+    "occurrences": 65,
     "status": "abierta",
-    "last_seen": "2026-12-21T15:46-03:00"
+    "last_seen": "2026-12-21T23:46-03:00"
   },
   "d56fc470fb93": {
     "key": "xs003-campaign-launched",
@@ -469,9 +469,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-11-30T15:46-03:00",
-    "occurrences": 64,
+    "occurrences": 65,
     "status": "abierta",
-    "last_seen": "2026-12-21T15:46-03:00"
+    "last_seen": "2026-12-21T23:46-03:00"
   },
   "44100ed85541": {
     "key": "xs003-delivery-stalled",
@@ -510,9 +510,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-11-30T15:46-03:00",
-    "occurrences": 64,
+    "occurrences": 65,
     "status": "abierta",
-    "last_seen": "2026-12-21T15:46-03:00"
+    "last_seen": "2026-12-21T23:46-03:00"
   },
   "39d6e568dddd": {
     "fingerprint": "39d6e568dddd",
@@ -593,9 +593,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-01T15:46-03:00",
-    "occurrences": 61,
+    "occurrences": 62,
     "status": "abierta",
-    "last_seen": "2026-12-21T15:46-03:00"
+    "last_seen": "2026-12-21T23:46-03:00"
   },
   "284cb2283d7b": {
     "key": "xs003-stop-rule-reached",
@@ -634,9 +634,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-02T23:46-03:00",
-    "occurrences": 57,
+    "occurrences": 58,
     "status": "abierta",
-    "last_seen": "2026-12-21T15:46-03:00"
+    "last_seen": "2026-12-21T23:46-03:00"
   },
   "9f10c7ff6716": {
     "fingerprint": "9f10c7ff6716",
@@ -675,9 +675,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-03T23:46-03:00",
-    "occurrences": 54,
+    "occurrences": 55,
     "status": "abierta",
-    "last_seen": "2026-12-21T15:46-03:00"
+    "last_seen": "2026-12-21T23:46-03:00"
   },
   "34529f3ce201": {
     "key": "new-products-published-dec05",
@@ -695,9 +695,9 @@
     "rule": "analista",
     "object": "",
     "first_seen": "2026-12-05T07:46-03:00",
-    "occurrences": 50,
+    "occurrences": 51,
     "status": "abierta",
-    "last_seen": "2026-12-21T15:46-03:00"
+    "last_seen": "2026-12-21T23:46-03:00"
   },
   "13c98d1e567f": {
     "fingerprint": "13c98d1e567f",
