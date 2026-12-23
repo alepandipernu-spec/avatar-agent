@@ -2669,5 +2669,21 @@
       "meta_ad_library": "blocked",
       "meta_ads_manager_pixel_facturacion": "partial"
     }
+  },
+  {
+    "run_id": "2026-12-22T23:46-03:00",
+    "started_at": "2026-12-22T23:46:40-03:00",
+    "finished_at": "2026-12-22T23:47:24-03:00",
+    "report": "2026-12-22T23-46-03-00.md",
+    "alerts_open": 14,
+    "alerts_notify": [],
+    "resolved": [],
+    "sources": {
+      "escalafy": "partial",
+      "shopify": "partial",
+      "competencia_web": "partial",
+      "meta_ad_library": "blocked",
+      "meta_ads_manager_pixel_facturacion": "partial"
+    }
   }
 ]
